@@ -1,0 +1,44 @@
+[
+  {
+    "id": "S01",
+    "title": "[4, 1, 7, 3] dizisinin elemanlarını baştan sona gezen ve her elemanı ekrana yazdıran bir algoritma yazın.",
+    "duration": 3,
+    "value": 6,
+    "topic": "Diziler"
+  },
+  {
+    "id": "S02",
+    "title": "Boş olmayan bir sayı dizisindeki en büyük sayıyı bulan bir algoritma yazın.",
+    "duration": 5,
+    "value": 8,
+    "topic": "Diziler"
+  },
+  {
+    "id": "S03",
+    "title": "[2, 5, 8, 12, 16, 23, 38] dizisinde 16 sayısını ikili arama ile bulun. Her adımda baktığınız orta elemanı ve aramaya devam ettiğiniz bölümü gösterin.",
+    "duration": 6,
+    "value": 8,
+    "topic": "Arama"
+  },
+  {
+    "id": "S04",
+    "title": "[7, 2, 5, 1] dizisini Merge Sort ile küçükten büyüğe sıralayın. Bölme ve birleştirme adımlarını gösterin, zaman karmaşıklığını açıklayın.",
+    "duration": 8,
+    "value": 9,
+    "topic": "Sıralama"
+  },
+  {
+    "id": "S05",
+    "title": "Süreleri sırasıyla 6, 5 ve 5 dakika, eğitsel değerleri sırasıyla 9, 7 ve 7 olan üç soru için sınav süresi 10 dakikadır. Değer/süre oranına göre Greedy seçimini yapın. Daha yüksek toplam değer sağlayan bir seçim varsa gösterin ve Greedy'nin bu seçimi neden bulamadığını açıklayın.",
+    "duration": 10,
+    "value": 10,
+    "topic": "Greedy"
+  },
+  {
+    "id": "S06",
+    "title": "Süreleri sırasıyla 2, 3 ve 4 dakika, eğitsel değerleri sırasıyla 3, 4 ve 5 olan üç soru için sınav süresi 5 dakikadır. 0/1 Knapsack dinamik programlama tablosunu oluşturun. Tablodan geri izleme yaparak seçilen soruları ve toplam eğitsel değeri gösterin.",
+    "duration": 12,
+    "value": 10,
+    "topic": "Dinamik Programlama"
+  }
+]
