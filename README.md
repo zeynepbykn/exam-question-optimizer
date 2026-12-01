@@ -1,152 +1,290 @@
-# exam-question-optimizer
-Python ve Streamlit kullanılarak; Merge Sort , Greedy ve 0/1 Knapsack (0/1) algoritmalarından yararlanan bir sınav sorusu seçme ve optimizasyon sistemi.
 # Exam Question Optimizer
 
 ![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white)
 ![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?logo=streamlit&logoColor=white)
 ![Status](https://img.shields.io/badge/Status-In%20Development-orange)
 
-## Proje Hakkında
+## 📌 Proje Hakkında
 
 Exam Question Optimizer, Algoritmalar dersi kapsamında
 geliştirilen bir sınav sorusu seçme ve optimizasyon
 uygulamasıdır.
 
-Projenin amacı, belirli bir sınav süresi içerisinde
-toplam eğitsel değeri mümkün olduğunca yüksek olan
-bir soru paketi oluşturmaktır.
+Projenin amacı, belirli bir sınav süresi içerisinde toplam
+eğitsel değeri mümkün olduğunca yüksek olan bir soru
+paketi oluşturmaktır.
 
-Projede Greedy ve Dynamic Programming yaklaşımları
-aynı problem üzerinde uygulanarak doğruluk, çalışma
+Greedy (Açgözlü) ve Dynamic Programming (Dinamik Programlama)
+yaklaşımları aynı problem üzerinde uygulanarak çalışma
 süresi, bellek kullanımı ve çözüm kalitesi açısından
 karşılaştırılacaktır.
 
-## Problem Tanımı
+Uygulama, Python programlama dili ve Streamlit kullanıcı
+arayüzü kullanılarak geliştirilecektir.
+
+## 🎯 Projenin Amaçları
+
+- Gerçek bir optimizasyon problemini algoritmik olarak çözmek.
+- Merge Sort, Greedy ve 0/1 Knapsack algoritmalarını uygulamak.
+- Farklı algoritmik yaklaşımları karşılaştırmak.
+- Zaman ve bellek karmaşıklıklarını incelemek.
+- Deneysel performans analizi gerçekleştirmek.
+- Kullanıcı dostu ve etkileşimli bir arayüz geliştirmek.
+
+## 📋 Problem Tanımı
 
 Her soru aşağıdaki özelliklere sahiptir:
 
-- Benzersiz soru ID'si
-- Soru başlığı
-- Tahmini çözüm süresi (dakika)
-- Eğitsel değer
-- Konu bilgisi
+| Özellik | Açıklama |
+|---|---|
+| ID | Benzersiz soru kimliği |
+| Title | Soru başlığı |
+| Duration | Tahmini çözüm süresi (dakika) |
+| Value | Eğitsel değer |
+| Topic | Sorunun ait olduğu konu |
 
-Kullanıcı tarafından belirlenen toplam sınav süresi
-aşılmadan, toplam eğitsel değeri yüksek olan bir soru
-paketinin oluşturulması hedeflenmektedir.
+Kullanıcı tarafından belirlenen sınav süresi aşılmadan,
+toplam eğitsel değeri maksimum yapan bir soru paketinin
+oluşturulması hedeflenmektedir.
 
-Her soru en fazla bir kez seçilebilir.
-Süre ve değer pozitif tam sayılardır.
+### Problem Kısıtları
 
-## Kullanılan Algoritmalar
+- Her soru en fazla bir kez seçilebilir.
+- Toplam çözüm süresi sınav süresini aşamaz.
+- Soru süreleri ve eğitsel değerleri pozitif tam sayıdır.
+- Her sorunun benzersiz bir ID değeri bulunmalıdır.
+- Konu bilgisi gösterilir ancak ilk sürümde konu kotası uygulanmaz.
+
+## 🧠 Kullanılan Algoritmalar
 
 ### 1. Merge Sort
 
-Soruları eğitsel değer / çözüm süresi oranına göre
-büyükten küçüğe sıralamak için kullanılacaktır.
+Sorular, eğitsel değer / çözüm süresi oranına göre
+büyükten küçüğe sıralanacaktır.
+
+Sıralama algoritması hazır sıralama fonksiyonları
+kullanılmadan geliştirilecektir.
 
 - Zaman karmaşıklığı: O(n log n)
 - Ek bellek karmaşıklığı: O(n)
 
 ### 2. Greedy Algorithm
 
-Merge Sort ile sıralanan sorular arasından kalan
-sınav süresine sığan sorular seçilecektir.
+Merge Sort ile sıralanan sorular sırayla incelenerek
+kalan sınav süresine sığan sorular seçilecektir.
 
-- Seçim aşaması: O(n)
+Süre sınırına sığmayan bir soru atlanacak ve diğer
+soruların incelenmesine devam edilecektir.
+
+- Seçim aşamasının zaman karmaşıklığı: O(n)
 - Sıralama dahil zaman karmaşıklığı: O(n log n)
-- Ek bellek karmaşıklığı: O(n)
+- Sıralama dahil ek bellek karmaşıklığı: O(n)
 
-Greedy yaklaşımı her durumda optimal sonucu
-garanti etmez.
+Greedy yaklaşımı her durumda optimal sonucu garanti etmez.
 
-### 3. 0/1 Knapsack
+### 3. 0/1 Knapsack — Dynamic Programming
 
-Dinamik programlama kullanılarak süre sınırını
-aşmadan toplam eğitsel değeri maksimum yapan
+Dinamik programlama yaklaşımı kullanılarak sınav süresi
+sınırını aşmadan toplam eğitsel değeri maksimum yapan
 soru paketi bulunacaktır.
 
-Seçilen sorular geri izleme yöntemiyle belirlenecektir.
+Dinamik programlama tablosu oluşturulacak ve geri izleme
+(backtracking) yöntemiyle seçilen sorular belirlenecektir.
 
 - Zaman karmaşıklığı: O(nT)
 - Bellek karmaşıklığı: O(nT)
 
-Burada n soru sayısını, T ise dakika cinsinden
-toplam sınav süresini ifade etmektedir.
+Burada:
 
-## Planlanan Özellikler
+- n: Toplam soru sayısı
+- T: Dakika cinsinden sınav süresi
 
-- [ ] Kullanıcı tarafından soru havuzu oluşturma
-- [ ] Soru girişlerinin doğrulanması
-- [ ] Sınav süresinin belirlenmesi
-- [ ] Merge Sort algoritmasının uygulanması
-- [ ] Greedy ile soru paketi oluşturma
-- [ ] 0/1 Knapsack ile optimal paket oluşturma
-- [ ] Seçilen soruların listelenmesi
-- [ ] Algoritma sonuçlarının karşılaştırılması
-- [ ] Çalışma süresi ve bellek analizi
-- [ ] Deney sonuçlarının grafiklerle gösterilmesi
-- [ ] Streamlit kullanıcı arayüzü
+Belirlenen problem kısıtları altında optimal çözüm
+garanti edilmektedir.
 
-## Kullanılacak Teknolojiler
+## 📊 Algoritmaların Karşılaştırılması
 
-- Python
-- Streamlit
-- Pandas
-- Matplotlib
-- Git ve GitHub
+| Özellik | Greedy + Merge Sort | 0/1 Knapsack |
+|---|---|---|
+| Yaklaşım | Açgözlü | Dinamik programlama |
+| Optimal çözüm garantisi | Hayır | Evet |
+| Zaman karmaşıklığı | O(n log n) | O(nT) |
+| Bellek karmaşıklığı | O(n) | O(nT) |
 
-## Performans Analizi
+## 🖥️ Kullanıcı Arayüzü
 
-Algoritmalar farklı büyüklüklerdeki aynı soru
-havuzları üzerinde test edilecektir.
+Streamlit kullanılarak geliştirilecek arayüzde kullanıcı:
+
+- Soru havuzu oluşturabilecek.
+- Soru bilgilerini girebilecek.
+- Eklenen soruları görüntüleyebilecek.
+- Sınav süresini belirleyebilecek.
+- Her iki algoritmayı çalıştırabilecek.
+- Oluşturulan soru paketlerini karşılaştırabilecek.
+- Seçilen soruları ve performans metriklerini inceleyebilecek.
+
+## 🔄 Uygulama Akışı
+
+```mermaid
+flowchart TD
+    A[Kullanıcı] --> B[Soru Giriş Ekranı]
+    B --> C[Soru Havuzu ve Sınav Süresi]
+    C --> D[Merge Sort]
+    C --> E[0/1 Knapsack]
+    D --> F[Greedy Seçimi]
+    E --> G[Geri İzleme]
+    F --> H[Sonuç Karşılaştırma Ekranı]
+    G --> H
+    H --> I[Performans Analizi]
+```
+
+## 📈 Deneysel Performans Analizi
+
+Algoritmalar farklı büyüklüklerdeki aynı soru havuzları
+ve aynı sınav süresi sınırları kullanılarak test edilecektir.
 
 Karşılaştırma kriterleri:
 
-- Toplam eğitsel değer
-- Toplam kullanılan süre
-- Seçilen soru sayısı
 - Algoritmanın çalışma süresi
 - Bellek kullanımı
+- Toplam eğitsel değer
+- Toplam kullanılan sınav süresi
+- Seçilen soru sayısı
 - Greedy sonucunun optimal sonuçtan yüzde uzaklığı
 
-## Proje Ekibi
+Greedy algoritmasının çalışma süresine Merge Sort,
+Knapsack algoritmasının çalışma süresine ise geri izleme
+işlemi dahil edilecektir.
+
+Deneyler tekrarlı olarak gerçekleştirilecek ve elde edilen
+sonuçlar tablo ve grafiklerle sunulacaktır.
+
+## 🛠️ Kullanılacak Teknolojiler
+
+| Teknoloji | Kullanım Amacı |
+|---|---|
+| Python | Algoritmaların geliştirilmesi |
+| Streamlit | Kullanıcı arayüzü |
+| Pandas | Veri ve deney tabloları |
+| Matplotlib | Deney grafikleri |
+| time | Çalışma süresi ölçümü |
+| tracemalloc | Bellek kullanımı ölçümü |
+| Git | Versiyon kontrolü |
+| GitHub | Ortak proje geliştirme |
+
+## 📁 Planlanan Proje Dosya Yapısı
+
+```text
+exam-question-optimizer/
+│
+├── algorithms/
+│   ├── __init__.py
+│   ├── merge_sort.py
+│   ├── greedy.py
+│   └── knapsack.py
+│
+├── ui/
+│   ├── __init__.py
+│   ├── question_input.py
+│   └── results.py
+│
+├── data/
+│   └── sample_questions.json
+│
+├── experiments/
+│   ├── generate_data.py
+│   ├── benchmark.py
+│   └── visualize.py
+│
+├── tests/
+│   ├── test_merge_sort.py
+│   ├── test_greedy.py
+│   └── test_knapsack.py
+│
+├── docs/
+│   ├── report.pdf
+│   └── presentation.pptx
+│
+├── models.py
+├── app.py
+├── requirements.txt
+├── .gitignore
+└── README.md
+```
+
+## 👥 Proje Ekibi ve Görev Dağılımı
 
 ### Zeynep
 
-- Merge Sort algoritması
-- Greedy algoritması
-- Soru giriş ekranı
-- Veri doğrulama
-- Deney verilerinin hazırlanması
+- 0/1 Knapsack algoritmasının geliştirilmesi
+- Dinamik programlama tablosunun oluşturulması
+- Geri izleme ile seçilen soruların belirlenmesi
+- Knapsack algoritmasının doğruluk testleri
+- Streamlit sonuç karşılaştırma ekranı
+- Karşılaştırma metriklerinin hesaplanması
+- Deney ve performans ölçüm kodunun geliştirilmesi
+- Çalışma süresi ve bellek ölçümlerinin gerçekleştirilmesi
+- Deney sonuçlarının kaydedilmesi
+- Dinamik programlama karmaşıklık analizi
+- İlgili rapor bölümlerinin hazırlanması
+- Sunum slaytlarının birleştirilmesi
+
+### Sude
+
+- Merge Sort algoritmasının geliştirilmesi
+- Greedy algoritmasının geliştirilmesi
+- Ortak soru veri modelinin hazırlanması
+- Merge Sort ve Greedy doğruluk testleri
+- Streamlit soru giriş ekranı
+- Kullanıcı girdilerinin doğrulanması
+- Örnek soru havuzlarının hazırlanması
+- Deney verilerinin üretilmesi
 - Deney grafiklerinin oluşturulması
+- Merge Sort ve Greedy karmaşıklık analizi
+- İlgili rapor bölümlerinin hazırlanması
+- Arayüzün ve raporun birleştirilmesi
 
-### Zyepın
+### Ortak Sorumluluklar
 
-- 0/1 Knapsack algoritması
-- Dinamik programlama ve geri izleme
-- Sonuç karşılaştırma ekranı
-- Performans ölçümleri
-- Karşılaştırma metrikleri
+- Proje kapsamının belirlenmesi
+- Ortak veri modelinin kararlaştırılması
+- Algoritmaların uygulamaya entegre edilmesi
+- Doğruluk ve entegrasyon testleri
+- Deney sonuçlarının yorumlanması
+- Raporun sonuç bölümünün hazırlanması
+- Son teslim kontrolleri
+- Proje sunumu ve demo
 
-## Proje Takvimi
+## 📅 Proje Takvimi
 
-| Tarih | Hedef |
-|---|---|
-| 1-5 Aralık | Algoritmaların geliştirilmesi |
-| 6-9 Aralık | Testler ve doğruluk kontrolleri |
-| 10-14 Aralık | Streamlit arayüzü ve entegrasyon |
-| 15-18 Aralık | Deneyler ve performans analizi |
-| 19-21 Aralık | Rapor ve sunum hazırlığı |
-| 22-23 Aralık | Son kontroller ve prova |
-| 24 Aralık | Proje sunumu |
+| Tarih | Zeynep | Sude |
+|---|---|---|
+| 1–5 Aralık | Knapsack ve geri izleme | Merge Sort ve Greedy |
+| 6–9 Aralık | DP testleri | Greedy testleri ve örnek veriler |
+| 10–14 Aralık | Sonuç karşılaştırma ekranı | Soru giriş ekranı ve entegrasyon |
+| 15–18 Aralık | Performans ölçümleri | Deney verileri ve grafikler |
+| 19–21 Aralık | Rapor bölümleri ve sunum | Rapor bölümleri ve raporun birleştirilmesi |
+| 22–23 Aralık | Son kontroller ve prova | Son kontroller ve prova |
+| 24 Aralık | Proje sunumu | Proje sunumu |
 
-## Proje Durumu
 
-Proje geliştirme aşamasındadır.
-Kurulum ve çalıştırma talimatları, uygulamanın
-ilk çalışan sürümü tamamlandığında eklenecektir.
+## ⚙️ Kurulum ve Çalıştırma
+
+Proje şu anda geliştirme aşamasındadır.
+
+Kurulum ve çalıştırma talimatları, uygulamanın ilk
+çalışan sürümü tamamlandığında eklenecektir.
+
+## 📌 Proje Durumu
+
+🚧 Geliştirme aşamasında (In Development)
+
+- Proje tamamlanma hedefi: 21 Aralık 2026
+- Son kontroller ve prova: 22–23 Aralık 2026
+- Proje sunumu: 24 Aralık 2026
 
 ---
 
-Algoritmalar Dersi Projesi | 2026
+**Algoritmalar Dersi Projesi — 2026**
+
+Developed by Zeynep & Sude
