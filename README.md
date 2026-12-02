@@ -159,6 +159,69 @@ işlemi dahil edilecektir.
 Deneyler tekrarlı olarak gerçekleştirilecek ve elde edilen
 sonuçlar tablo ve grafiklerle sunulacaktır.
 
+### Soru havuzları ve deney koşulları
+
+`data/sample_questions.json`, uygulama demosu ve elle kontrol edilebilen
+örnekler için hazırlanmış 20 özgün sınav sorusu içerir. Çözüm süreleri
+dakika cinsinden tahmindir. Eğitsel değerler aşağıdaki ortak ölçeğe göre
+verilmiştir. Algoritma uygulama, çözümü açıklama ve yöntemleri karşılaştırma
+becerileri sınavın öğrenme hedefleri olarak kabul edilmiştir.
+
+| Ölçüt | Puan aralığı | Değerlendirme |
+|---|---|---|
+| Konunun önemi | 1–4 | Öğrenme hedefleriyle ilişkisinin gücü |
+| Beceriyi uygulama | 0–3 | Hatırlama, adım uygulama, algoritma veya analiz üretme |
+| Cevabın gösterdiği bilgi | 0–3 | Öğrencinin düşüncesini, gerekçesini ve sınır durumlarını göstermesi |
+
+Bu puanlar proje için yapılmış gerekçeli değerlendirmelerdir. Süre tahminleri
+ve puanlar öğrenci uygulamalarıyla henüz ölçülmemiştir.
+
+| Soru | Önem | Uygulama | Bilgi | Toplam değer | Gerekçe |
+|---|---|---|---|---|---|
+| S01 | 3 | 1 | 2 | 6 | Temel dizi dolaşımını kısa bir uygulamayla gösterir. |
+| S02 | 4 | 2 | 2 | 8 | Dizi tarama ve en büyük değeri izleme becerisini ölçer. |
+| S03 | 4 | 2 | 2 | 8 | İkili aramanın adımlarını uygulamayı ölçer. |
+| S04 | 4 | 2 | 3 | 9 | Bölme ve birleştirme adımlarıyla karmaşıklık gerekçesini birlikte ister. |
+| S05 | 4 | 3 | 3 | 10 | Greedy seçimini daha iyi bir paketle karşılaştırıp nedenini açıklatır. |
+| S06 | 4 | 3 | 3 | 10 | DP tablosunu üretme ve geri izlemeyi birlikte ölçer. |
+| S07 | 4 | 2 | 2 | 8 | Koşullu sayma algoritması ve boş dizi durumunu kapsar. |
+| S08 | 4 | 2 | 2 | 8 | Doğrusal aramayı ve bulunamama durumunu uygulatır. |
+| S09 | 4 | 2 | 2 | 8 | Başarısız aramada aralık daraltma ve sonlanmayı izletir. |
+| S10 | 4 | 3 | 3 | 10 | Birleştirme algoritması ve eşit elemanların sırası için gerekçe ister. |
+| S11 | 4 | 2 | 3 | 9 | Bağıntıdan hareketle seviye ve iş miktarı açıklamasını ölçer. |
+| S12 | 4 | 2 | 2 | 8 | Tek ve iç içe döngülerin işlem sayılarını karşılaştırır. |
+| S13 | 4 | 2 | 2 | 8 | Greedy seçimi, kalan süre ve atlama işlemlerini uygulatır. |
+| S14 | 4 | 3 | 3 | 10 | Eşit oranlarda başlangıç sırasının sonuç üzerindeki etkisini analiz ettirir. |
+| S15 | 4 | 3 | 3 | 10 | DP durumu, geçişi ve sınır koşulları için gerekçe ister. |
+| S16 | 4 | 2 | 2 | 8 | Her sorunun en fazla bir kez seçilmesi kuralını uygulatır. |
+| S17 | 4 | 2 | 2 | 8 | Verilmiş bir DP tablosundan seçimleri geri bulmayı ölçer. |
+| S18 | 4 | 2 | 3 | 9 | Tablo boyutuyla zaman ve bellek artışını ilişkilendirir. |
+| S19 | 3 | 2 | 2 | 7 | Yüzde sapma hesabını ve yorumunu ölçer. |
+| S20 | 4 | 3 | 3 | 10 | Karşılaştırılabilir ve tekrarlanabilir deney tasarımı ister. |
+
+`data/generated_questions.json`, performans deneyleri için üretilmiş
+1.000 yapay kayıt içerir. Başlıklar "Deney sorusu 1" biçimindedir.
+Süreler 1–20 dakika, değerler 1–10 aralığından bağımsız ve eşit olasılıkla
+seçilen tam sayılardır. Konu etiketleri de rastgele seçilir.
+`experiments/generate_data.py`, yerel bir rastgele sayı üreteci ve varsayılan
+`seed=42` kullanır. Aynı Python ortamında aynı soru sayısı ve tohumla aynı
+havuz tekrar üretilebilir.
+
+Proje klasöründen örnek üretim komutu aşağıdadır. Soru sayısı değiştirilerek
+100, 1.000, 5.000, 10.000 ve 50.000 kayıt hazırlanabilir. Her büyüklük için
+farklı çıktı adı kullanılarak deney havuzları saklanır.
+
+```shell
+python -m experiments.generate_data --count 5000 --seed 42 --output data/questions_5000.json
+```
+
+Her karşılaştırmada Greedy ve Knapsack aynı soru havuzuyla, aynı sırada ve
+aynı sınav süresi sınırıyla çalıştırılmalıdır. Kullanılan soru sayısı,
+tohum, sınav süresi, Python sürümü, bilgisayar özellikleri ve tekrar sayısı
+deney sonuçlarıyla birlikte kaydedilmelidir. Yapay verilerdeki çözüm kalitesi,
+verilen sayısal değerlerin ne kadar iyi optimize edildiğini gösterir.
+Gerçek soru havuzunun eğitsel değerlendirmesi 4+3+3 ölçeğine dayanır.
+
 ## 🛠️ Kullanılacak Teknolojiler
 
 | Teknoloji | Kullanım Amacı |

@@ -40,5 +40,103 @@
     "duration": 12,
     "value": 10,
     "topic": "Dinamik Programlama"
+  },
+  {
+    "id": "S07",
+    "title": "Boş olabilen bir tam sayı dizisindeki çift sayıların sayısını bulan bir algoritma yazın. Boş dizi için döndüreceği sonucu belirtin.",
+    "duration": 5,
+    "value": 8,
+    "topic": "Diziler"
+  },
+  {
+    "id": "S08",
+    "title": "Bir sayı dizisinde verilen hedef değerin ilk geçtiği indeksi bulan doğrusal arama algoritması yazın. Hedef bulunamazsa -1 döndürün.",
+    "duration": 5,
+    "value": 8,
+    "topic": "Arama"
+  },
+  {
+    "id": "S09",
+    "title": "[1, 4, 6, 9, 13] dizisinde 7 sayısını ikili arama ile arayın. Arama aralığının her adımda nasıl değiştiğini ve aramanın nasıl sonlandığını gösterin.",
+    "duration": 6,
+    "value": 8,
+    "topic": "Arama"
+  },
+  {
+    "id": "S10",
+    "title": "Küçükten büyüğe sıralı [1, 5, 8] ve [2, 5, 9] dizilerini tek bir sıralı dizide birleştiren algoritma yazın. Eşit elemanlarda sol dizideki elemanı önce alın ve bu kuralın neden yararlı olduğunu açıklayın.",
+    "duration": 8,
+    "value": 10,
+    "topic": "Sıralama"
+  },
+  {
+    "id": "S11",
+    "title": "Merge Sort için T(n) = 2T(n/2) + n bağıntısını kullanarak zaman karmaşıklığını bulun. Bölme seviyelerinin sayısını ve her seviyedeki toplam işi açıklayın. n değerinin 2'nin kuvveti olduğunu varsayın.",
+    "duration": 8,
+    "value": 9,
+    "topic": "Karmaşıklık Analizi"
+  },
+  {
+    "id": "S12",
+    "title": "n elemanlı bir diziyi bir kez gezen döngünün zaman karmaşıklığını belirleyin. Her biri n kez çalışan iç içe iki döngünün karmaşıklığıyla karşılaştırıp gerekçenizi açıklayın.",
+    "duration": 5,
+    "value": 8,
+    "topic": "Karmaşıklık Analizi"
+  },
+  {
+    "id": "S13",
+    "title": "Süreleri 6, 5 ve 4 dakika, eğitsel değerleri 9, 7 ve 4 olan sorulara 10 dakikalık sınav için değer/süre oranına göre Greedy uygulayın. Her seçimden sonra kalan süreyi ve atlanan soruları gösterin.",
+    "duration": 7,
+    "value": 8,
+    "topic": "Greedy"
+  },
+  {
+    "id": "S14",
+    "title": "İki sorunun değer/süre oranı eşitse ilk listedeki sıralarını koruyan bir seçim kuralı kullanıyorsunuz. Süreleri 2 ve 4 dakika, değerleri 4 ve 8 olan sorularda 4 dakikalık sınır için iki farklı başlangıç sırasının Greedy sonucunu hesaplayın ve farkı açıklayın.",
+    "duration": 8,
+    "value": 10,
+    "topic": "Greedy"
+  },
+  {
+    "id": "S15",
+    "title": "0/1 Knapsack probleminde DP[i][t] durumunun anlamını tanımlayın. i'nci sorunun seçilmesi ve seçilmemesi durumlarını kullanarak geçiş bağıntısını yazın, başlangıç değerlerini ve sorunun süreye sığmadığı durumu açıklayın.",
+    "duration": 10,
+    "value": 10,
+    "topic": "Dinamik Programlama"
+  },
+  {
+    "id": "S16",
+    "title": "Tek bir sorunun süresi 2 dakika, değeri 3 ve süre sınırı 4 dakikadır. 0/1 Knapsack probleminde en yüksek toplam değeri bulun. Aynı soruyu tekrar seçmenin neden kurala aykırı olduğunu açıklayın.",
+    "duration": 4,
+    "value": 8,
+    "topic": "Dinamik Programlama"
+  },
+  {
+    "id": "S17",
+    "title": "Süreleri 2 ve 3 dakika, değerleri 3 ve 4 olan sorular için süre sınırı 3 dakikadır. Oluşturulan DP tablosunda son satır [0, 0, 3, 4], bir önceki satır [0, 0, 3, 3] ve başlangıç satırı [0, 0, 0, 0] şeklindedir. Geri izleme adımlarını göstererek seçilen soruyu bulun.",
+    "duration": 6,
+    "value": 8,
+    "topic": "Dinamik Programlama"
+  },
+  {
+    "id": "S18",
+    "title": "0/1 Knapsack algoritmasının O(nT) zaman ve bellek kullanımını açıklayın. Soru sayısı iki katına çıktığında ve süre sınırı sabit kaldığında tablodaki hücre sayısının yaklaşık nasıl değişeceğini belirtin.",
+    "duration": 6,
+    "value": 9,
+    "topic": "Karmaşıklık Analizi"
+  },
+  {
+    "id": "S19",
+    "title": "Greedy'nin toplam eğitsel değeri 18, Knapsack'ın bulduğu en yüksek değer 20 olsun. (Optimal değer - Greedy değeri) / optimal değer x 100 bağıntısıyla yüzde sapmayı hesaplayın ve sonucun anlamını açıklayın.",
+    "duration": 4,
+    "value": 7,
+    "topic": "Performans Analizi"
+  },
+  {
+    "id": "S20",
+    "title": "Greedy ve Knapsack'ın çalışma sürelerini karşılaştırmak için tekrarlanabilir bir deney tasarlayın. Ortak soru havuzu, ortak süre sınırı, rastgelelik tohumu, tekrar sayısı ve süre ölçümüne dahil edeceğiniz işlemleri açıklayın.",
+    "duration": 10,
+    "value": 10,
+    "topic": "Performans Analizi"
   }
 ]
