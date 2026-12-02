@@ -5,6 +5,9 @@ from .merge_sort import merge_sort
 
 def greedy(questions: list[Question], time_limit: int) -> SelectionResult:
     """Değer/süre sırasına göre kalan süreye sığan soruları seçer."""
+    if time_limit < 0:
+        raise ValueError("Sınav süresi negatif olamaz.")
+
     selected_questions: list[Question] = []
     total_duration = 0
     total_value = 0

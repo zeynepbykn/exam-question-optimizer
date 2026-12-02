@@ -5,6 +5,14 @@ from models import Question, SelectionResult
 
 
 class GreedyTests(TestCase):
+    def test_rejects_negative_time_limit(self):
+        question = Question("S01", "Soru 1", 5, 8, "Diziler")
+
+        for questions in ([], [question]):
+            with self.subTest(questions=questions):
+                with self.assertRaisesRegex(ValueError, "Sınav süresi negatif olamaz"):
+                    greedy(questions, time_limit=-1)
+
     def test_skips_questions_that_do_not_fit_and_continues(self):
         first = Question("S01", "Soru 1", 6, 9, "Diziler")
         skipped = Question("S02", "Soru 2", 5, 7, "Diziler")
