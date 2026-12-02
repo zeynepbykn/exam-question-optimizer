@@ -6,6 +6,9 @@ def knapsack(
     time_limit: int
 ) -> SelectionResult:
 
+    if time_limit < 0:
+        raise ValueError("Sınav süresi negatif olamaz.")
+
     # Toplam soru sayısını al.
     n = len(questions)
 

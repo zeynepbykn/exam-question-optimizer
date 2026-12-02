@@ -30,6 +30,18 @@ class TestKnapsack(unittest.TestCase):
         self.assertEqual(result.total_duration, 0)
         self.assertEqual(result.total_value, 0)
 
+    def test_negative_time(self):
+        questions = [
+            Question("S01", "Merge Sort", 5, 7, "Sıralama")
+        ]
+
+        for pool in ([], questions):
+            with self.subTest(pool=pool):
+                with self.assertRaisesRegex(
+                    ValueError, r"^Sınav süresi negatif olamaz\.$"
+                ):
+                    knapsack(pool, -1)
+
     def test_zero_time(self):
         # Sınav süresi sıfır olduğunda soru seçilmemeli.
         questions = [
