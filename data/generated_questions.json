@@ -1,0 +1,7002 @@
+[
+  {
+    "id": "D00001",
+    "title": "Deney sorusu 1",
+    "duration": 4,
+    "value": 1,
+    "topic": "Sıralama"
+  },
+  {
+    "id": "D00002",
+    "title": "Deney sorusu 2",
+    "duration": 8,
+    "value": 4,
+    "topic": "Arama"
+  },
+  {
+    "id": "D00003",
+    "title": "Deney sorusu 3",
+    "duration": 4,
+    "value": 9,
+    "topic": "Diziler"
+  },
+  {
+    "id": "D00004",
+    "title": "Deney sorusu 4",
+    "duration": 19,
+    "value": 7,
+    "topic": "Diziler"
+  },
+  {
+    "id": "D00005",
+    "title": "Deney sorusu 5",
+    "duration": 1,
+    "value": 2,
+    "topic": "Arama"
+  },
+  {
+    "id": "D00006",
+    "title": "Deney sorusu 6",
+    "duration": 8,
+    "value": 9,
+    "topic": "Dinamik Programlama"
+  },
+  {
+    "id": "D00007",
+    "title": "Deney sorusu 7",
+    "duration": 1,
+    "value": 9,
+    "topic": "Arama"
+  },
+  {
+    "id": "D00008",
+    "title": "Deney sorusu 8",
+    "duration": 18,
+    "value": 7,
+    "topic": "Arama"
+  },
+  {
+    "id": "D00009",
+    "title": "Deney sorusu 9",
+    "duration": 15,
+    "value": 10,
+    "topic": "Sıralama"
+  },
+  {
+    "id": "D00010",
+    "title": "Deney sorusu 10",
+    "duration": 1,
+    "value": 3,
+    "topic": "Greedy"
+  },
+  {
+    "id": "D00011",
+    "title": "Deney sorusu 11",
+    "duration": 11,
+    "value": 5,
+    "topic": "Arama"
+  },
+  {
+    "id": "D00012",
+    "title": "Deney sorusu 12",
+    "duration": 7,
+    "value": 6,
+    "topic": "Diziler"
+  },
+  {
+    "id": "D00013",
+    "title": "Deney sorusu 13",
+    "duration": 3,
+    "value": 7,
+    "topic": "Diziler"
+  },
+  {
+    "id": "D00014",
+    "title": "Deney sorusu 14",
+    "duration": 12,
+    "value": 6,
+    "topic": "Dinamik Programlama"
+  },
+  {
+    "id": "D00015",
+    "title": "Deney sorusu 15",
+    "duration": 9,
+    "value": 1,
+    "topic": "Greedy"
+  },
+  {
+    "id": "D00016",
+    "title": "Deney sorusu 16",
+    "duration": 18,
+    "value": 2,
+    "topic": "Greedy"
+  },
+  {
+    "id": "D00017",
+    "title": "Deney sorusu 17",
+    "duration": 3,
+    "value": 9,
+    "topic": "Sıralama"
+  },
+  {
+    "id": "D00018",
+    "title": "Deney sorusu 18",
+    "duration": 20,
+    "value": 6,
+    "topic": "Dinamik Programlama"
+  },
+  {
+    "id": "D00019",
+    "title": "Deney sorusu 19",
+    "duration": 7,
+    "value": 2,
+    "topic": "Diziler"
+  },
+  {
+    "id": "D00020",
+    "title": "Deney sorusu 20",
+    "duration": 8,
+    "value": 5,
+    "topic": "Diziler"
+  },
+  {
+    "id": "D00021",
+    "title": "Deney sorusu 21",
+    "duration": 8,
+    "value": 2,
+    "topic": "Greedy"
+  },
+  {
+    "id": "D00022",
+    "title": "Deney sorusu 22",
+    "duration": 9,
+    "value": 8,
+    "topic": "Sıralama"
+  },
+  {
+    "id": "D00023",
+    "title": "Deney sorusu 23",
+    "duration": 6,
+    "value": 6,
+    "topic": "Sıralama"
+  },
+  {
+    "id": "D00024",
+    "title": "Deney sorusu 24",
+    "duration": 7,
+    "value": 5,
+    "topic": "Diziler"
+  },
+  {
+    "id": "D00025",
+    "title": "Deney sorusu 25",
+    "duration": 20,
+    "value": 3,
+    "topic": "Dinamik Programlama"
+  },
+  {
+    "id": "D00026",
+    "title": "Deney sorusu 26",
+    "duration": 8,
+    "value": 3,
+    "topic": "Greedy"
+  },
+  {
+    "id": "D00027",
+    "title": "Deney sorusu 27",
+    "duration": 13,
+    "value": 5,
+    "topic": "Dinamik Programlama"
+  },
+  {
+    "id": "D00028",
+    "title": "Deney sorusu 28",
+    "duration": 8,
+    "value": 6,
+    "topic": "Diziler"
+  },
+  {
+    "id": "D00029",
+    "title": "Deney sorusu 29",
+    "duration": 8,
+    "value": 1,
+    "topic": "Sıralama"
+  },
+  {
+    "id": "D00030",
+    "title": "Deney sorusu 30",
+    "duration": 13,
+    "value": 5,
+    "topic": "Diziler"
+  },
+  {
+    "id": "D00031",
+    "title": "Deney sorusu 31",
+    "duration": 7,
+    "value": 10,
+    "topic": "Sıralama"
+  },
+  {
+    "id": "D00032",
+    "title": "Deney sorusu 32",
+    "duration": 7,
+    "value": 8,
+    "topic": "Greedy"
+  },
+  {
+    "id": "D00033",
+    "title": "Deney sorusu 33",
+    "duration": 15,
+    "value": 3,
+    "topic": "Sıralama"
+  },
+  {
+    "id": "D00034",
+    "title": "Deney sorusu 34",
+    "duration": 5,
+    "value": 4,
+    "topic": "Dinamik Programlama"
+  },
+  {
+    "id": "D00035",
+    "title": "Deney sorusu 35",
+    "duration": 18,
+    "value": 5,
+    "topic": "Dinamik Programlama"
+  },
+  {
+    "id": "D00036",
+    "title": "Deney sorusu 36",
+    "duration": 14,
+    "value": 10,
+    "topic": "Greedy"
+  },
+  {
+    "id": "D00037",
+    "title": "Deney sorusu 37",
+    "duration": 12,
+    "value": 4,
+    "topic": "Arama"
+  },
+  {
+    "id": "D00038",
+    "title": "Deney sorusu 38",
+    "duration": 17,
+    "value": 8,
+    "topic": "Diziler"
+  },
+  {
+    "id": "D00039",
+    "title": "Deney sorusu 39",
+    "duration": 2,
+    "value": 2,
+    "topic": "Arama"
+  },
+  {
+    "id": "D00040",
+    "title": "Deney sorusu 40",
+    "duration": 6,
+    "value": 7,
+    "topic": "Dinamik Programlama"
+  },
+  {
+    "id": "D00041",
+    "title": "Deney sorusu 41",
+    "duration": 3,
+    "value": 7,
+    "topic": "Greedy"
+  },
+  {
+    "id": "D00042",
+    "title": "Deney sorusu 42",
+    "duration": 20,
+    "value": 8,
+    "topic": "Dinamik Programlama"
+  },
+  {
+    "id": "D00043",
+    "title": "Deney sorusu 43",
+    "duration": 9,
+    "value": 9,
+    "topic": "Diziler"
+  },
+  {
+    "id": "D00044",
+    "title": "Deney sorusu 44",
+    "duration": 4,
+    "value": 9,
+    "topic": "Sıralama"
+  },
+  {
+    "id": "D00045",
+    "title": "Deney sorusu 45",
+    "duration": 11,
+    "value": 2,
+    "topic": "Sıralama"
+  },
+  {
+    "id": "D00046",
+    "title": "Deney sorusu 46",
+    "duration": 14,
+    "value": 3,
+    "topic": "Greedy"
+  },
+  {
+    "id": "D00047",
+    "title": "Deney sorusu 47",
+    "duration": 1,
+    "value": 5,
+    "topic": "Dinamik Programlama"
+  },
+  {
+    "id": "D00048",
+    "title": "Deney sorusu 48",
+    "duration": 6,
+    "value": 9,
+    "topic": "Diziler"
+  },
+  {
+    "id": "D00049",
+    "title": "Deney sorusu 49",
+    "duration": 10,
+    "value": 9,
+    "topic": "Dinamik Programlama"
+  },
+  {
+    "id": "D00050",
+    "title": "Deney sorusu 50",
+    "duration": 7,
+    "value": 3,
+    "topic": "Sıralama"
+  },
+  {
+    "id": "D00051",
+    "title": "Deney sorusu 51",
+    "duration": 6,
+    "value": 9,
+    "topic": "Dinamik Programlama"
+  },
+  {
+    "id": "D00052",
+    "title": "Deney sorusu 52",
+    "duration": 1,
+    "value": 10,
+    "topic": "Sıralama"
+  },
+  {
+    "id": "D00053",
+    "title": "Deney sorusu 53",
+    "duration": 16,
+    "value": 1,
+    "topic": "Diziler"
+  },
+  {
+    "id": "D00054",
+    "title": "Deney sorusu 54",
+    "duration": 12,
+    "value": 5,
+    "topic": "Arama"
+  },
+  {
+    "id": "D00055",
+    "title": "Deney sorusu 55",
+    "duration": 2,
+    "value": 4,
+    "topic": "Dinamik Programlama"
+  },
+  {
+    "id": "D00056",
+    "title": "Deney sorusu 56",
+    "duration": 3,
+    "value": 2,
+    "topic": "Greedy"
+  },
+  {
+    "id": "D00057",
+    "title": "Deney sorusu 57",
+    "duration": 3,
+    "value": 9,
+    "topic": "Arama"
+  },
+  {
+    "id": "D00058",
+    "title": "Deney sorusu 58",
+    "duration": 5,
+    "value": 8,
+    "topic": "Dinamik Programlama"
+  },
+  {
+    "id": "D00059",
+    "title": "Deney sorusu 59",
+    "duration": 6,
+    "value": 5,
+    "topic": "Dinamik Programlama"
+  },
+  {
+    "id": "D00060",
+    "title": "Deney sorusu 60",
+    "duration": 20,
+    "value": 7,
+    "topic": "Arama"
+  },
+  {
+    "id": "D00061",
+    "title": "Deney sorusu 61",
+    "duration": 18,
+    "value": 4,
+    "topic": "Sıralama"
+  },
+  {
+    "id": "D00062",
+    "title": "Deney sorusu 62",
+    "duration": 13,
+    "value": 6,
+    "topic": "Greedy"
+  },
+  {
+    "id": "D00063",
+    "title": "Deney sorusu 63",
+    "duration": 17,
+    "value": 8,
+    "topic": "Diziler"
+  },
+  {
+    "id": "D00064",
+    "title": "Deney sorusu 64",
+    "duration": 8,
+    "value": 4,
+    "topic": "Diziler"
+  },
+  {
+    "id": "D00065",
+    "title": "Deney sorusu 65",
+    "duration": 11,
+    "value": 1,
+    "topic": "Dinamik Programlama"
+  },
+  {
+    "id": "D00066",
+    "title": "Deney sorusu 66",
+    "duration": 18,
+    "value": 4,
+    "topic": "Dinamik Programlama"
+  },
+  {
+    "id": "D00067",
+    "title": "Deney sorusu 67",
+    "duration": 8,
+    "value": 1,
+    "topic": "Diziler"
+  },
+  {
+    "id": "D00068",
+    "title": "Deney sorusu 68",
+    "duration": 2,
+    "value": 4,
+    "topic": "Diziler"
+  },
+  {
+    "id": "D00069",
+    "title": "Deney sorusu 69",
+    "duration": 2,
+    "value": 6,
+    "topic": "Diziler"
+  },
+  {
+    "id": "D00070",
+    "title": "Deney sorusu 70",
+    "duration": 17,
+    "value": 4,
+    "topic": "Sıralama"
+  },
+  {
+    "id": "D00071",
+    "title": "Deney sorusu 71",
+    "duration": 16,
+    "value": 4,
+    "topic": "Dinamik Programlama"
+  },
+  {
+    "id": "D00072",
+    "title": "Deney sorusu 72",
+    "duration": 5,
+    "value": 10,
+    "topic": "Dinamik Programlama"
+  },
+  {
+    "id": "D00073",
+    "title": "Deney sorusu 73",
+    "duration": 16,
+    "value": 4,
+    "topic": "Greedy"
+  },
+  {
+    "id": "D00074",
+    "title": "Deney sorusu 74",
+    "duration": 14,
+    "value": 4,
+    "topic": "Diziler"
+  },
+  {
+    "id": "D00075",
+    "title": "Deney sorusu 75",
+    "duration": 4,
+    "value": 7,
+    "topic": "Sıralama"
+  },
+  {
+    "id": "D00076",
+    "title": "Deney sorusu 76",
+    "duration": 14,
+    "value": 7,
+    "topic": "Greedy"
+  },
+  {
+    "id": "D00077",
+    "title": "Deney sorusu 77",
+    "duration": 2,
+    "value": 2,
+    "topic": "Diziler"
+  },
+  {
+    "id": "D00078",
+    "title": "Deney sorusu 78",
+    "duration": 13,
+    "value": 6,
+    "topic": "Diziler"
+  },
+  {
+    "id": "D00079",
+    "title": "Deney sorusu 79",
+    "duration": 8,
+    "value": 4,
+    "topic": "Arama"
+  },
+  {
+    "id": "D00080",
+    "title": "Deney sorusu 80",
+    "duration": 18,
+    "value": 8,
+    "topic": "Arama"
+  },
+  {
+    "id": "D00081",
+    "title": "Deney sorusu 81",
+    "duration": 14,
+    "value": 3,
+    "topic": "Sıralama"
+  },
+  {
+    "id": "D00082",
+    "title": "Deney sorusu 82",
+    "duration": 15,
+    "value": 4,
+    "topic": "Diziler"
+  },
+  {
+    "id": "D00083",
+    "title": "Deney sorusu 83",
+    "duration": 15,
+    "value": 9,
+    "topic": "Diziler"
+  },
+  {
+    "id": "D00084",
+    "title": "Deney sorusu 84",
+    "duration": 2,
+    "value": 9,
+    "topic": "Diziler"
+  },
+  {
+    "id": "D00085",
+    "title": "Deney sorusu 85",
+    "duration": 3,
+    "value": 4,
+    "topic": "Arama"
+  },
+  {
+    "id": "D00086",
+    "title": "Deney sorusu 86",
+    "duration": 14,
+    "value": 8,
+    "topic": "Greedy"
+  },
+  {
+    "id": "D00087",
+    "title": "Deney sorusu 87",
+    "duration": 7,
+    "value": 7,
+    "topic": "Diziler"
+  },
+  {
+    "id": "D00088",
+    "title": "Deney sorusu 88",
+    "duration": 6,
+    "value": 7,
+    "topic": "Diziler"
+  },
+  {
+    "id": "D00089",
+    "title": "Deney sorusu 89",
+    "duration": 13,
+    "value": 5,
+    "topic": "Greedy"
+  },
+  {
+    "id": "D00090",
+    "title": "Deney sorusu 90",
+    "duration": 10,
+    "value": 7,
+    "topic": "Dinamik Programlama"
+  },
+  {
+    "id": "D00091",
+    "title": "Deney sorusu 91",
+    "duration": 16,
+    "value": 3,
+    "topic": "Arama"
+  },
+  {
+    "id": "D00092",
+    "title": "Deney sorusu 92",
+    "duration": 10,
+    "value": 4,
+    "topic": "Diziler"
+  },
+  {
+    "id": "D00093",
+    "title": "Deney sorusu 93",
+    "duration": 19,
+    "value": 9,
+    "topic": "Diziler"
+  },
+  {
+    "id": "D00094",
+    "title": "Deney sorusu 94",
+    "duration": 11,
+    "value": 1,
+    "topic": "Diziler"
+  },
+  {
+    "id": "D00095",
+    "title": "Deney sorusu 95",
+    "duration": 19,
+    "value": 8,
+    "topic": "Dinamik Programlama"
+  },
+  {
+    "id": "D00096",
+    "title": "Deney sorusu 96",
+    "duration": 17,
+    "value": 3,
+    "topic": "Diziler"
+  },
+  {
+    "id": "D00097",
+    "title": "Deney sorusu 97",
+    "duration": 17,
+    "value": 2,
+    "topic": "Arama"
+  },
+  {
+    "id": "D00098",
+    "title": "Deney sorusu 98",
+    "duration": 3,
+    "value": 10,
+    "topic": "Diziler"
+  },
+  {
+    "id": "D00099",
+    "title": "Deney sorusu 99",
+    "duration": 8,
+    "value": 7,
+    "topic": "Diziler"
+  },
+  {
+    "id": "D00100",
+    "title": "Deney sorusu 100",
+    "duration": 19,
+    "value": 4,
+    "topic": "Dinamik Programlama"
+  },
+  {
+    "id": "D00101",
+    "title": "Deney sorusu 101",
+    "duration": 20,
+    "value": 1,
+    "topic": "Dinamik Programlama"
+  },
+  {
+    "id": "D00102",
+    "title": "Deney sorusu 102",
+    "duration": 3,
+    "value": 7,
+    "topic": "Dinamik Programlama"
+  },
+  {
+    "id": "D00103",
+    "title": "Deney sorusu 103",
+    "duration": 19,
+    "value": 9,
+    "topic": "Sıralama"
+  },
+  {
+    "id": "D00104",
+    "title": "Deney sorusu 104",
+    "duration": 9,
+    "value": 4,
+    "topic": "Sıralama"
+  },
+  {
+    "id": "D00105",
+    "title": "Deney sorusu 105",
+    "duration": 8,
+    "value": 5,
+    "topic": "Greedy"
+  },
+  {
+    "id": "D00106",
+    "title": "Deney sorusu 106",
+    "duration": 5,
+    "value": 5,
+    "topic": "Greedy"
+  },
+  {
+    "id": "D00107",
+    "title": "Deney sorusu 107",
+    "duration": 11,
+    "value": 2,
+    "topic": "Diziler"
+  },
+  {
+    "id": "D00108",
+    "title": "Deney sorusu 108",
+    "duration": 15,
+    "value": 10,
+    "topic": "Dinamik Programlama"
+  },
+  {
+    "id": "D00109",
+    "title": "Deney sorusu 109",
+    "duration": 4,
+    "value": 2,
+    "topic": "Dinamik Programlama"
+  },
+  {
+    "id": "D00110",
+    "title": "Deney sorusu 110",
+    "duration": 7,
+    "value": 9,
+    "topic": "Sıralama"
+  },
+  {
+    "id": "D00111",
+    "title": "Deney sorusu 111",
+    "duration": 5,
+    "value": 6,
+    "topic": "Diziler"
+  },
+  {
+    "id": "D00112",
+    "title": "Deney sorusu 112",
+    "duration": 8,
+    "value": 6,
+    "topic": "Sıralama"
+  },
+  {
+    "id": "D00113",
+    "title": "Deney sorusu 113",
+    "duration": 6,
+    "value": 8,
+    "topic": "Dinamik Programlama"
+  },
+  {
+    "id": "D00114",
+    "title": "Deney sorusu 114",
+    "duration": 10,
+    "value": 10,
+    "topic": "Dinamik Programlama"
+  },
+  {
+    "id": "D00115",
+    "title": "Deney sorusu 115",
+    "duration": 1,
+    "value": 9,
+    "topic": "Sıralama"
+  },
+  {
+    "id": "D00116",
+    "title": "Deney sorusu 116",
+    "duration": 4,
+    "value": 3,
+    "topic": "Sıralama"
+  },
+  {
+    "id": "D00117",
+    "title": "Deney sorusu 117",
+    "duration": 4,
+    "value": 2,
+    "topic": "Dinamik Programlama"
+  },
+  {
+    "id": "D00118",
+    "title": "Deney sorusu 118",
+    "duration": 5,
+    "value": 5,
+    "topic": "Sıralama"
+  },
+  {
+    "id": "D00119",
+    "title": "Deney sorusu 119",
+    "duration": 20,
+    "value": 4,
+    "topic": "Sıralama"
+  },
+  {
+    "id": "D00120",
+    "title": "Deney sorusu 120",
+    "duration": 7,
+    "value": 5,
+    "topic": "Dinamik Programlama"
+  },
+  {
+    "id": "D00121",
+    "title": "Deney sorusu 121",
+    "duration": 16,
+    "value": 5,
+    "topic": "Diziler"
+  },
+  {
+    "id": "D00122",
+    "title": "Deney sorusu 122",
+    "duration": 3,
+    "value": 7,
+    "topic": "Sıralama"
+  },
+  {
+    "id": "D00123",
+    "title": "Deney sorusu 123",
+    "duration": 2,
+    "value": 1,
+    "topic": "Sıralama"
+  },
+  {
+    "id": "D00124",
+    "title": "Deney sorusu 124",
+    "duration": 5,
+    "value": 5,
+    "topic": "Arama"
+  },
+  {
+    "id": "D00125",
+    "title": "Deney sorusu 125",
+    "duration": 15,
+    "value": 9,
+    "topic": "Greedy"
+  },
+  {
+    "id": "D00126",
+    "title": "Deney sorusu 126",
+    "duration": 18,
+    "value": 1,
+    "topic": "Diziler"
+  },
+  {
+    "id": "D00127",
+    "title": "Deney sorusu 127",
+    "duration": 3,
+    "value": 3,
+    "topic": "Dinamik Programlama"
+  },
+  {
+    "id": "D00128",
+    "title": "Deney sorusu 128",
+    "duration": 2,
+    "value": 6,
+    "topic": "Dinamik Programlama"
+  },
+  {
+    "id": "D00129",
+    "title": "Deney sorusu 129",
+    "duration": 18,
+    "value": 3,
+    "topic": "Greedy"
+  },
+  {
+    "id": "D00130",
+    "title": "Deney sorusu 130",
+    "duration": 5,
+    "value": 1,
+    "topic": "Sıralama"
+  },
+  {
+    "id": "D00131",
+    "title": "Deney sorusu 131",
+    "duration": 12,
+    "value": 1,
+    "topic": "Sıralama"
+  },
+  {
+    "id": "D00132",
+    "title": "Deney sorusu 132",
+    "duration": 7,
+    "value": 4,
+    "topic": "Diziler"
+  },
+  {
+    "id": "D00133",
+    "title": "Deney sorusu 133",
+    "duration": 12,
+    "value": 9,
+    "topic": "Greedy"
+  },
+  {
+    "id": "D00134",
+    "title": "Deney sorusu 134",
+    "duration": 20,
+    "value": 3,
+    "topic": "Arama"
+  },
+  {
+    "id": "D00135",
+    "title": "Deney sorusu 135",
+    "duration": 6,
+    "value": 3,
+    "topic": "Greedy"
+  },
+  {
+    "id": "D00136",
+    "title": "Deney sorusu 136",
+    "duration": 1,
+    "value": 3,
+    "topic": "Sıralama"
+  },
+  {
+    "id": "D00137",
+    "title": "Deney sorusu 137",
+    "duration": 14,
+    "value": 4,
+    "topic": "Sıralama"
+  },
+  {
+    "id": "D00138",
+    "title": "Deney sorusu 138",
+    "duration": 6,
+    "value": 2,
+    "topic": "Greedy"
+  },
+  {
+    "id": "D00139",
+    "title": "Deney sorusu 139",
+    "duration": 2,
+    "value": 8,
+    "topic": "Arama"
+  },
+  {
+    "id": "D00140",
+    "title": "Deney sorusu 140",
+    "duration": 7,
+    "value": 8,
+    "topic": "Sıralama"
+  },
+  {
+    "id": "D00141",
+    "title": "Deney sorusu 141",
+    "duration": 10,
+    "value": 4,
+    "topic": "Arama"
+  },
+  {
+    "id": "D00142",
+    "title": "Deney sorusu 142",
+    "duration": 1,
+    "value": 4,
+    "topic": "Greedy"
+  },
+  {
+    "id": "D00143",
+    "title": "Deney sorusu 143",
+    "duration": 11,
+    "value": 5,
+    "topic": "Diziler"
+  },
+  {
+    "id": "D00144",
+    "title": "Deney sorusu 144",
+    "duration": 9,
+    "value": 6,
+    "topic": "Dinamik Programlama"
+  },
+  {
+    "id": "D00145",
+    "title": "Deney sorusu 145",
+    "duration": 13,
+    "value": 9,
+    "topic": "Sıralama"
+  },
+  {
+    "id": "D00146",
+    "title": "Deney sorusu 146",
+    "duration": 1,
+    "value": 2,
+    "topic": "Sıralama"
+  },
+  {
+    "id": "D00147",
+    "title": "Deney sorusu 147",
+    "duration": 6,
+    "value": 10,
+    "topic": "Sıralama"
+  },
+  {
+    "id": "D00148",
+    "title": "Deney sorusu 148",
+    "duration": 2,
+    "value": 2,
+    "topic": "Dinamik Programlama"
+  },
+  {
+    "id": "D00149",
+    "title": "Deney sorusu 149",
+    "duration": 14,
+    "value": 6,
+    "topic": "Sıralama"
+  },
+  {
+    "id": "D00150",
+    "title": "Deney sorusu 150",
+    "duration": 14,
+    "value": 10,
+    "topic": "Dinamik Programlama"
+  },
+  {
+    "id": "D00151",
+    "title": "Deney sorusu 151",
+    "duration": 4,
+    "value": 7,
+    "topic": "Dinamik Programlama"
+  },
+  {
+    "id": "D00152",
+    "title": "Deney sorusu 152",
+    "duration": 7,
+    "value": 5,
+    "topic": "Diziler"
+  },
+  {
+    "id": "D00153",
+    "title": "Deney sorusu 153",
+    "duration": 14,
+    "value": 1,
+    "topic": "Dinamik Programlama"
+  },
+  {
+    "id": "D00154",
+    "title": "Deney sorusu 154",
+    "duration": 18,
+    "value": 4,
+    "topic": "Sıralama"
+  },
+  {
+    "id": "D00155",
+    "title": "Deney sorusu 155",
+    "duration": 14,
+    "value": 2,
+    "topic": "Sıralama"
+  },
+  {
+    "id": "D00156",
+    "title": "Deney sorusu 156",
+    "duration": 20,
+    "value": 6,
+    "topic": "Diziler"
+  },
+  {
+    "id": "D00157",
+    "title": "Deney sorusu 157",
+    "duration": 10,
+    "value": 9,
+    "topic": "Sıralama"
+  },
+  {
+    "id": "D00158",
+    "title": "Deney sorusu 158",
+    "duration": 14,
+    "value": 6,
+    "topic": "Greedy"
+  },
+  {
+    "id": "D00159",
+    "title": "Deney sorusu 159",
+    "duration": 10,
+    "value": 9,
+    "topic": "Arama"
+  },
+  {
+    "id": "D00160",
+    "title": "Deney sorusu 160",
+    "duration": 7,
+    "value": 7,
+    "topic": "Greedy"
+  },
+  {
+    "id": "D00161",
+    "title": "Deney sorusu 161",
+    "duration": 6,
+    "value": 10,
+    "topic": "Dinamik Programlama"
+  },
+  {
+    "id": "D00162",
+    "title": "Deney sorusu 162",
+    "duration": 10,
+    "value": 7,
+    "topic": "Dinamik Programlama"
+  },
+  {
+    "id": "D00163",
+    "title": "Deney sorusu 163",
+    "duration": 1,
+    "value": 5,
+    "topic": "Sıralama"
+  },
+  {
+    "id": "D00164",
+    "title": "Deney sorusu 164",
+    "duration": 7,
+    "value": 7,
+    "topic": "Dinamik Programlama"
+  },
+  {
+    "id": "D00165",
+    "title": "Deney sorusu 165",
+    "duration": 20,
+    "value": 6,
+    "topic": "Greedy"
+  },
+  {
+    "id": "D00166",
+    "title": "Deney sorusu 166",
+    "duration": 15,
+    "value": 8,
+    "topic": "Arama"
+  },
+  {
+    "id": "D00167",
+    "title": "Deney sorusu 167",
+    "duration": 17,
+    "value": 8,
+    "topic": "Arama"
+  },
+  {
+    "id": "D00168",
+    "title": "Deney sorusu 168",
+    "duration": 3,
+    "value": 5,
+    "topic": "Dinamik Programlama"
+  },
+  {
+    "id": "D00169",
+    "title": "Deney sorusu 169",
+    "duration": 20,
+    "value": 6,
+    "topic": "Diziler"
+  },
+  {
+    "id": "D00170",
+    "title": "Deney sorusu 170",
+    "duration": 8,
+    "value": 5,
+    "topic": "Arama"
+  },
+  {
+    "id": "D00171",
+    "title": "Deney sorusu 171",
+    "duration": 7,
+    "value": 3,
+    "topic": "Diziler"
+  },
+  {
+    "id": "D00172",
+    "title": "Deney sorusu 172",
+    "duration": 2,
+    "value": 4,
+    "topic": "Greedy"
+  },
+  {
+    "id": "D00173",
+    "title": "Deney sorusu 173",
+    "duration": 20,
+    "value": 2,
+    "topic": "Greedy"
+  },
+  {
+    "id": "D00174",
+    "title": "Deney sorusu 174",
+    "duration": 14,
+    "value": 10,
+    "topic": "Arama"
+  },
+  {
+    "id": "D00175",
+    "title": "Deney sorusu 175",
+    "duration": 13,
+    "value": 8,
+    "topic": "Greedy"
+  },
+  {
+    "id": "D00176",
+    "title": "Deney sorusu 176",
+    "duration": 8,
+    "value": 3,
+    "topic": "Diziler"
+  },
+  {
+    "id": "D00177",
+    "title": "Deney sorusu 177",
+    "duration": 4,
+    "value": 7,
+    "topic": "Arama"
+  },
+  {
+    "id": "D00178",
+    "title": "Deney sorusu 178",
+    "duration": 6,
+    "value": 9,
+    "topic": "Greedy"
+  },
+  {
+    "id": "D00179",
+    "title": "Deney sorusu 179",
+    "duration": 2,
+    "value": 9,
+    "topic": "Arama"
+  },
+  {
+    "id": "D00180",
+    "title": "Deney sorusu 180",
+    "duration": 4,
+    "value": 8,
+    "topic": "Arama"
+  },
+  {
+    "id": "D00181",
+    "title": "Deney sorusu 181",
+    "duration": 15,
+    "value": 9,
+    "topic": "Dinamik Programlama"
+  },
+  {
+    "id": "D00182",
+    "title": "Deney sorusu 182",
+    "duration": 20,
+    "value": 6,
+    "topic": "Greedy"
+  },
+  {
+    "id": "D00183",
+    "title": "Deney sorusu 183",
+    "duration": 20,
+    "value": 9,
+    "topic": "Greedy"
+  },
+  {
+    "id": "D00184",
+    "title": "Deney sorusu 184",
+    "duration": 18,
+    "value": 8,
+    "topic": "Arama"
+  },
+  {
+    "id": "D00185",
+    "title": "Deney sorusu 185",
+    "duration": 16,
+    "value": 8,
+    "topic": "Sıralama"
+  },
+  {
+    "id": "D00186",
+    "title": "Deney sorusu 186",
+    "duration": 8,
+    "value": 5,
+    "topic": "Dinamik Programlama"
+  },
+  {
+    "id": "D00187",
+    "title": "Deney sorusu 187",
+    "duration": 16,
+    "value": 4,
+    "topic": "Sıralama"
+  },
+  {
+    "id": "D00188",
+    "title": "Deney sorusu 188",
+    "duration": 15,
+    "value": 2,
+    "topic": "Sıralama"
+  },
+  {
+    "id": "D00189",
+    "title": "Deney sorusu 189",
+    "duration": 8,
+    "value": 5,
+    "topic": "Sıralama"
+  },
+  {
+    "id": "D00190",
+    "title": "Deney sorusu 190",
+    "duration": 11,
+    "value": 9,
+    "topic": "Diziler"
+  },
+  {
+    "id": "D00191",
+    "title": "Deney sorusu 191",
+    "duration": 5,
+    "value": 3,
+    "topic": "Arama"
+  },
+  {
+    "id": "D00192",
+    "title": "Deney sorusu 192",
+    "duration": 13,
+    "value": 3,
+    "topic": "Arama"
+  },
+  {
+    "id": "D00193",
+    "title": "Deney sorusu 193",
+    "duration": 3,
+    "value": 7,
+    "topic": "Greedy"
+  },
+  {
+    "id": "D00194",
+    "title": "Deney sorusu 194",
+    "duration": 11,
+    "value": 9,
+    "topic": "Greedy"
+  },
+  {
+    "id": "D00195",
+    "title": "Deney sorusu 195",
+    "duration": 14,
+    "value": 1,
+    "topic": "Arama"
+  },
+  {
+    "id": "D00196",
+    "title": "Deney sorusu 196",
+    "duration": 14,
+    "value": 7,
+    "topic": "Dinamik Programlama"
+  },
+  {
+    "id": "D00197",
+    "title": "Deney sorusu 197",
+    "duration": 1,
+    "value": 10,
+    "topic": "Greedy"
+  },
+  {
+    "id": "D00198",
+    "title": "Deney sorusu 198",
+    "duration": 16,
+    "value": 1,
+    "topic": "Sıralama"
+  },
+  {
+    "id": "D00199",
+    "title": "Deney sorusu 199",
+    "duration": 10,
+    "value": 7,
+    "topic": "Greedy"
+  },
+  {
+    "id": "D00200",
+    "title": "Deney sorusu 200",
+    "duration": 18,
+    "value": 9,
+    "topic": "Dinamik Programlama"
+  },
+  {
+    "id": "D00201",
+    "title": "Deney sorusu 201",
+    "duration": 8,
+    "value": 8,
+    "topic": "Arama"
+  },
+  {
+    "id": "D00202",
+    "title": "Deney sorusu 202",
+    "duration": 9,
+    "value": 7,
+    "topic": "Greedy"
+  },
+  {
+    "id": "D00203",
+    "title": "Deney sorusu 203",
+    "duration": 1,
+    "value": 7,
+    "topic": "Sıralama"
+  },
+  {
+    "id": "D00204",
+    "title": "Deney sorusu 204",
+    "duration": 13,
+    "value": 3,
+    "topic": "Greedy"
+  },
+  {
+    "id": "D00205",
+    "title": "Deney sorusu 205",
+    "duration": 5,
+    "value": 10,
+    "topic": "Dinamik Programlama"
+  },
+  {
+    "id": "D00206",
+    "title": "Deney sorusu 206",
+    "duration": 1,
+    "value": 7,
+    "topic": "Dinamik Programlama"
+  },
+  {
+    "id": "D00207",
+    "title": "Deney sorusu 207",
+    "duration": 19,
+    "value": 1,
+    "topic": "Diziler"
+  },
+  {
+    "id": "D00208",
+    "title": "Deney sorusu 208",
+    "duration": 14,
+    "value": 3,
+    "topic": "Greedy"
+  },
+  {
+    "id": "D00209",
+    "title": "Deney sorusu 209",
+    "duration": 6,
+    "value": 1,
+    "topic": "Sıralama"
+  },
+  {
+    "id": "D00210",
+    "title": "Deney sorusu 210",
+    "duration": 13,
+    "value": 6,
+    "topic": "Arama"
+  },
+  {
+    "id": "D00211",
+    "title": "Deney sorusu 211",
+    "duration": 15,
+    "value": 6,
+    "topic": "Sıralama"
+  },
+  {
+    "id": "D00212",
+    "title": "Deney sorusu 212",
+    "duration": 13,
+    "value": 5,
+    "topic": "Greedy"
+  },
+  {
+    "id": "D00213",
+    "title": "Deney sorusu 213",
+    "duration": 9,
+    "value": 2,
+    "topic": "Greedy"
+  },
+  {
+    "id": "D00214",
+    "title": "Deney sorusu 214",
+    "duration": 1,
+    "value": 9,
+    "topic": "Diziler"
+  },
+  {
+    "id": "D00215",
+    "title": "Deney sorusu 215",
+    "duration": 12,
+    "value": 4,
+    "topic": "Diziler"
+  },
+  {
+    "id": "D00216",
+    "title": "Deney sorusu 216",
+    "duration": 2,
+    "value": 1,
+    "topic": "Arama"
+  },
+  {
+    "id": "D00217",
+    "title": "Deney sorusu 217",
+    "duration": 7,
+    "value": 1,
+    "topic": "Dinamik Programlama"
+  },
+  {
+    "id": "D00218",
+    "title": "Deney sorusu 218",
+    "duration": 5,
+    "value": 4,
+    "topic": "Arama"
+  },
+  {
+    "id": "D00219",
+    "title": "Deney sorusu 219",
+    "duration": 16,
+    "value": 2,
+    "topic": "Dinamik Programlama"
+  },
+  {
+    "id": "D00220",
+    "title": "Deney sorusu 220",
+    "duration": 7,
+    "value": 8,
+    "topic": "Sıralama"
+  },
+  {
+    "id": "D00221",
+    "title": "Deney sorusu 221",
+    "duration": 12,
+    "value": 3,
+    "topic": "Dinamik Programlama"
+  },
+  {
+    "id": "D00222",
+    "title": "Deney sorusu 222",
+    "duration": 20,
+    "value": 2,
+    "topic": "Arama"
+  },
+  {
+    "id": "D00223",
+    "title": "Deney sorusu 223",
+    "duration": 10,
+    "value": 2,
+    "topic": "Dinamik Programlama"
+  },
+  {
+    "id": "D00224",
+    "title": "Deney sorusu 224",
+    "duration": 1,
+    "value": 5,
+    "topic": "Dinamik Programlama"
+  },
+  {
+    "id": "D00225",
+    "title": "Deney sorusu 225",
+    "duration": 13,
+    "value": 7,
+    "topic": "Arama"
+  },
+  {
+    "id": "D00226",
+    "title": "Deney sorusu 226",
+    "duration": 3,
+    "value": 10,
+    "topic": "Arama"
+  },
+  {
+    "id": "D00227",
+    "title": "Deney sorusu 227",
+    "duration": 4,
+    "value": 5,
+    "topic": "Dinamik Programlama"
+  },
+  {
+    "id": "D00228",
+    "title": "Deney sorusu 228",
+    "duration": 4,
+    "value": 10,
+    "topic": "Diziler"
+  },
+  {
+    "id": "D00229",
+    "title": "Deney sorusu 229",
+    "duration": 12,
+    "value": 9,
+    "topic": "Greedy"
+  },
+  {
+    "id": "D00230",
+    "title": "Deney sorusu 230",
+    "duration": 12,
+    "value": 2,
+    "topic": "Dinamik Programlama"
+  },
+  {
+    "id": "D00231",
+    "title": "Deney sorusu 231",
+    "duration": 11,
+    "value": 1,
+    "topic": "Greedy"
+  },
+  {
+    "id": "D00232",
+    "title": "Deney sorusu 232",
+    "duration": 16,
+    "value": 2,
+    "topic": "Greedy"
+  },
+  {
+    "id": "D00233",
+    "title": "Deney sorusu 233",
+    "duration": 12,
+    "value": 8,
+    "topic": "Arama"
+  },
+  {
+    "id": "D00234",
+    "title": "Deney sorusu 234",
+    "duration": 14,
+    "value": 3,
+    "topic": "Dinamik Programlama"
+  },
+  {
+    "id": "D00235",
+    "title": "Deney sorusu 235",
+    "duration": 9,
+    "value": 10,
+    "topic": "Dinamik Programlama"
+  },
+  {
+    "id": "D00236",
+    "title": "Deney sorusu 236",
+    "duration": 16,
+    "value": 8,
+    "topic": "Greedy"
+  },
+  {
+    "id": "D00237",
+    "title": "Deney sorusu 237",
+    "duration": 19,
+    "value": 5,
+    "topic": "Sıralama"
+  },
+  {
+    "id": "D00238",
+    "title": "Deney sorusu 238",
+    "duration": 8,
+    "value": 2,
+    "topic": "Sıralama"
+  },
+  {
+    "id": "D00239",
+    "title": "Deney sorusu 239",
+    "duration": 15,
+    "value": 4,
+    "topic": "Greedy"
+  },
+  {
+    "id": "D00240",
+    "title": "Deney sorusu 240",
+    "duration": 19,
+    "value": 10,
+    "topic": "Greedy"
+  },
+  {
+    "id": "D00241",
+    "title": "Deney sorusu 241",
+    "duration": 11,
+    "value": 1,
+    "topic": "Greedy"
+  },
+  {
+    "id": "D00242",
+    "title": "Deney sorusu 242",
+    "duration": 11,
+    "value": 3,
+    "topic": "Greedy"
+  },
+  {
+    "id": "D00243",
+    "title": "Deney sorusu 243",
+    "duration": 7,
+    "value": 6,
+    "topic": "Sıralama"
+  },
+  {
+    "id": "D00244",
+    "title": "Deney sorusu 244",
+    "duration": 11,
+    "value": 5,
+    "topic": "Dinamik Programlama"
+  },
+  {
+    "id": "D00245",
+    "title": "Deney sorusu 245",
+    "duration": 9,
+    "value": 9,
+    "topic": "Diziler"
+  },
+  {
+    "id": "D00246",
+    "title": "Deney sorusu 246",
+    "duration": 17,
+    "value": 4,
+    "topic": "Diziler"
+  },
+  {
+    "id": "D00247",
+    "title": "Deney sorusu 247",
+    "duration": 8,
+    "value": 7,
+    "topic": "Greedy"
+  },
+  {
+    "id": "D00248",
+    "title": "Deney sorusu 248",
+    "duration": 18,
+    "value": 4,
+    "topic": "Greedy"
+  },
+  {
+    "id": "D00249",
+    "title": "Deney sorusu 249",
+    "duration": 16,
+    "value": 8,
+    "topic": "Diziler"
+  },
+  {
+    "id": "D00250",
+    "title": "Deney sorusu 250",
+    "duration": 3,
+    "value": 5,
+    "topic": "Arama"
+  },
+  {
+    "id": "D00251",
+    "title": "Deney sorusu 251",
+    "duration": 13,
+    "value": 4,
+    "topic": "Sıralama"
+  },
+  {
+    "id": "D00252",
+    "title": "Deney sorusu 252",
+    "duration": 19,
+    "value": 6,
+    "topic": "Greedy"
+  },
+  {
+    "id": "D00253",
+    "title": "Deney sorusu 253",
+    "duration": 18,
+    "value": 9,
+    "topic": "Sıralama"
+  },
+  {
+    "id": "D00254",
+    "title": "Deney sorusu 254",
+    "duration": 14,
+    "value": 9,
+    "topic": "Sıralama"
+  },
+  {
+    "id": "D00255",
+    "title": "Deney sorusu 255",
+    "duration": 12,
+    "value": 8,
+    "topic": "Sıralama"
+  },
+  {
+    "id": "D00256",
+    "title": "Deney sorusu 256",
+    "duration": 10,
+    "value": 5,
+    "topic": "Arama"
+  },
+  {
+    "id": "D00257",
+    "title": "Deney sorusu 257",
+    "duration": 4,
+    "value": 4,
+    "topic": "Sıralama"
+  },
+  {
+    "id": "D00258",
+    "title": "Deney sorusu 258",
+    "duration": 4,
+    "value": 9,
+    "topic": "Arama"
+  },
+  {
+    "id": "D00259",
+    "title": "Deney sorusu 259",
+    "duration": 7,
+    "value": 4,
+    "topic": "Greedy"
+  },
+  {
+    "id": "D00260",
+    "title": "Deney sorusu 260",
+    "duration": 9,
+    "value": 10,
+    "topic": "Dinamik Programlama"
+  },
+  {
+    "id": "D00261",
+    "title": "Deney sorusu 261",
+    "duration": 20,
+    "value": 5,
+    "topic": "Diziler"
+  },
+  {
+    "id": "D00262",
+    "title": "Deney sorusu 262",
+    "duration": 7,
+    "value": 5,
+    "topic": "Arama"
+  },
+  {
+    "id": "D00263",
+    "title": "Deney sorusu 263",
+    "duration": 12,
+    "value": 3,
+    "topic": "Sıralama"
+  },
+  {
+    "id": "D00264",
+    "title": "Deney sorusu 264",
+    "duration": 1,
+    "value": 9,
+    "topic": "Arama"
+  },
+  {
+    "id": "D00265",
+    "title": "Deney sorusu 265",
+    "duration": 9,
+    "value": 1,
+    "topic": "Diziler"
+  },
+  {
+    "id": "D00266",
+    "title": "Deney sorusu 266",
+    "duration": 18,
+    "value": 5,
+    "topic": "Arama"
+  },
+  {
+    "id": "D00267",
+    "title": "Deney sorusu 267",
+    "duration": 16,
+    "value": 2,
+    "topic": "Diziler"
+  },
+  {
+    "id": "D00268",
+    "title": "Deney sorusu 268",
+    "duration": 19,
+    "value": 5,
+    "topic": "Greedy"
+  },
+  {
+    "id": "D00269",
+    "title": "Deney sorusu 269",
+    "duration": 16,
+    "value": 8,
+    "topic": "Sıralama"
+  },
+  {
+    "id": "D00270",
+    "title": "Deney sorusu 270",
+    "duration": 6,
+    "value": 1,
+    "topic": "Sıralama"
+  },
+  {
+    "id": "D00271",
+    "title": "Deney sorusu 271",
+    "duration": 16,
+    "value": 2,
+    "topic": "Diziler"
+  },
+  {
+    "id": "D00272",
+    "title": "Deney sorusu 272",
+    "duration": 13,
+    "value": 8,
+    "topic": "Diziler"
+  },
+  {
+    "id": "D00273",
+    "title": "Deney sorusu 273",
+    "duration": 19,
+    "value": 1,
+    "topic": "Arama"
+  },
+  {
+    "id": "D00274",
+    "title": "Deney sorusu 274",
+    "duration": 5,
+    "value": 10,
+    "topic": "Sıralama"
+  },
+  {
+    "id": "D00275",
+    "title": "Deney sorusu 275",
+    "duration": 3,
+    "value": 4,
+    "topic": "Diziler"
+  },
+  {
+    "id": "D00276",
+    "title": "Deney sorusu 276",
+    "duration": 18,
+    "value": 7,
+    "topic": "Dinamik Programlama"
+  },
+  {
+    "id": "D00277",
+    "title": "Deney sorusu 277",
+    "duration": 20,
+    "value": 10,
+    "topic": "Arama"
+  },
+  {
+    "id": "D00278",
+    "title": "Deney sorusu 278",
+    "duration": 17,
+    "value": 7,
+    "topic": "Greedy"
+  },
+  {
+    "id": "D00279",
+    "title": "Deney sorusu 279",
+    "duration": 15,
+    "value": 5,
+    "topic": "Dinamik Programlama"
+  },
+  {
+    "id": "D00280",
+    "title": "Deney sorusu 280",
+    "duration": 14,
+    "value": 5,
+    "topic": "Dinamik Programlama"
+  },
+  {
+    "id": "D00281",
+    "title": "Deney sorusu 281",
+    "duration": 20,
+    "value": 1,
+    "topic": "Dinamik Programlama"
+  },
+  {
+    "id": "D00282",
+    "title": "Deney sorusu 282",
+    "duration": 4,
+    "value": 4,
+    "topic": "Arama"
+  },
+  {
+    "id": "D00283",
+    "title": "Deney sorusu 283",
+    "duration": 9,
+    "value": 2,
+    "topic": "Arama"
+  },
+  {
+    "id": "D00284",
+    "title": "Deney sorusu 284",
+    "duration": 8,
+    "value": 3,
+    "topic": "Dinamik Programlama"
+  },
+  {
+    "id": "D00285",
+    "title": "Deney sorusu 285",
+    "duration": 3,
+    "value": 3,
+    "topic": "Diziler"
+  },
+  {
+    "id": "D00286",
+    "title": "Deney sorusu 286",
+    "duration": 14,
+    "value": 8,
+    "topic": "Dinamik Programlama"
+  },
+  {
+    "id": "D00287",
+    "title": "Deney sorusu 287",
+    "duration": 16,
+    "value": 5,
+    "topic": "Diziler"
+  },
+  {
+    "id": "D00288",
+    "title": "Deney sorusu 288",
+    "duration": 8,
+    "value": 5,
+    "topic": "Sıralama"
+  },
+  {
+    "id": "D00289",
+    "title": "Deney sorusu 289",
+    "duration": 15,
+    "value": 2,
+    "topic": "Arama"
+  },
+  {
+    "id": "D00290",
+    "title": "Deney sorusu 290",
+    "duration": 9,
+    "value": 10,
+    "topic": "Arama"
+  },
+  {
+    "id": "D00291",
+    "title": "Deney sorusu 291",
+    "duration": 14,
+    "value": 2,
+    "topic": "Dinamik Programlama"
+  },
+  {
+    "id": "D00292",
+    "title": "Deney sorusu 292",
+    "duration": 8,
+    "value": 3,
+    "topic": "Sıralama"
+  },
+  {
+    "id": "D00293",
+    "title": "Deney sorusu 293",
+    "duration": 5,
+    "value": 2,
+    "topic": "Diziler"
+  },
+  {
+    "id": "D00294",
+    "title": "Deney sorusu 294",
+    "duration": 6,
+    "value": 5,
+    "topic": "Dinamik Programlama"
+  },
+  {
+    "id": "D00295",
+    "title": "Deney sorusu 295",
+    "duration": 19,
+    "value": 5,
+    "topic": "Greedy"
+  },
+  {
+    "id": "D00296",
+    "title": "Deney sorusu 296",
+    "duration": 4,
+    "value": 8,
+    "topic": "Sıralama"
+  },
+  {
+    "id": "D00297",
+    "title": "Deney sorusu 297",
+    "duration": 13,
+    "value": 5,
+    "topic": "Dinamik Programlama"
+  },
+  {
+    "id": "D00298",
+    "title": "Deney sorusu 298",
+    "duration": 18,
+    "value": 8,
+    "topic": "Greedy"
+  },
+  {
+    "id": "D00299",
+    "title": "Deney sorusu 299",
+    "duration": 3,
+    "value": 10,
+    "topic": "Diziler"
+  },
+  {
+    "id": "D00300",
+    "title": "Deney sorusu 300",
+    "duration": 14,
+    "value": 6,
+    "topic": "Dinamik Programlama"
+  },
+  {
+    "id": "D00301",
+    "title": "Deney sorusu 301",
+    "duration": 9,
+    "value": 1,
+    "topic": "Diziler"
+  },
+  {
+    "id": "D00302",
+    "title": "Deney sorusu 302",
+    "duration": 8,
+    "value": 10,
+    "topic": "Dinamik Programlama"
+  },
+  {
+    "id": "D00303",
+    "title": "Deney sorusu 303",
+    "duration": 1,
+    "value": 5,
+    "topic": "Dinamik Programlama"
+  },
+  {
+    "id": "D00304",
+    "title": "Deney sorusu 304",
+    "duration": 2,
+    "value": 3,
+    "topic": "Greedy"
+  },
+  {
+    "id": "D00305",
+    "title": "Deney sorusu 305",
+    "duration": 17,
+    "value": 8,
+    "topic": "Sıralama"
+  },
+  {
+    "id": "D00306",
+    "title": "Deney sorusu 306",
+    "duration": 6,
+    "value": 10,
+    "topic": "Greedy"
+  },
+  {
+    "id": "D00307",
+    "title": "Deney sorusu 307",
+    "duration": 16,
+    "value": 2,
+    "topic": "Greedy"
+  },
+  {
+    "id": "D00308",
+    "title": "Deney sorusu 308",
+    "duration": 12,
+    "value": 7,
+    "topic": "Sıralama"
+  },
+  {
+    "id": "D00309",
+    "title": "Deney sorusu 309",
+    "duration": 11,
+    "value": 2,
+    "topic": "Arama"
+  },
+  {
+    "id": "D00310",
+    "title": "Deney sorusu 310",
+    "duration": 11,
+    "value": 7,
+    "topic": "Greedy"
+  },
+  {
+    "id": "D00311",
+    "title": "Deney sorusu 311",
+    "duration": 10,
+    "value": 7,
+    "topic": "Dinamik Programlama"
+  },
+  {
+    "id": "D00312",
+    "title": "Deney sorusu 312",
+    "duration": 2,
+    "value": 8,
+    "topic": "Diziler"
+  },
+  {
+    "id": "D00313",
+    "title": "Deney sorusu 313",
+    "duration": 11,
+    "value": 5,
+    "topic": "Sıralama"
+  },
+  {
+    "id": "D00314",
+    "title": "Deney sorusu 314",
+    "duration": 4,
+    "value": 7,
+    "topic": "Dinamik Programlama"
+  },
+  {
+    "id": "D00315",
+    "title": "Deney sorusu 315",
+    "duration": 1,
+    "value": 9,
+    "topic": "Greedy"
+  },
+  {
+    "id": "D00316",
+    "title": "Deney sorusu 316",
+    "duration": 14,
+    "value": 1,
+    "topic": "Arama"
+  },
+  {
+    "id": "D00317",
+    "title": "Deney sorusu 317",
+    "duration": 17,
+    "value": 6,
+    "topic": "Dinamik Programlama"
+  },
+  {
+    "id": "D00318",
+    "title": "Deney sorusu 318",
+    "duration": 16,
+    "value": 8,
+    "topic": "Diziler"
+  },
+  {
+    "id": "D00319",
+    "title": "Deney sorusu 319",
+    "duration": 7,
+    "value": 5,
+    "topic": "Dinamik Programlama"
+  },
+  {
+    "id": "D00320",
+    "title": "Deney sorusu 320",
+    "duration": 5,
+    "value": 5,
+    "topic": "Greedy"
+  },
+  {
+    "id": "D00321",
+    "title": "Deney sorusu 321",
+    "duration": 16,
+    "value": 2,
+    "topic": "Diziler"
+  },
+  {
+    "id": "D00322",
+    "title": "Deney sorusu 322",
+    "duration": 20,
+    "value": 4,
+    "topic": "Arama"
+  },
+  {
+    "id": "D00323",
+    "title": "Deney sorusu 323",
+    "duration": 10,
+    "value": 9,
+    "topic": "Diziler"
+  },
+  {
+    "id": "D00324",
+    "title": "Deney sorusu 324",
+    "duration": 18,
+    "value": 7,
+    "topic": "Diziler"
+  },
+  {
+    "id": "D00325",
+    "title": "Deney sorusu 325",
+    "duration": 8,
+    "value": 2,
+    "topic": "Greedy"
+  },
+  {
+    "id": "D00326",
+    "title": "Deney sorusu 326",
+    "duration": 4,
+    "value": 3,
+    "topic": "Greedy"
+  },
+  {
+    "id": "D00327",
+    "title": "Deney sorusu 327",
+    "duration": 10,
+    "value": 9,
+    "topic": "Sıralama"
+  },
+  {
+    "id": "D00328",
+    "title": "Deney sorusu 328",
+    "duration": 14,
+    "value": 8,
+    "topic": "Greedy"
+  },
+  {
+    "id": "D00329",
+    "title": "Deney sorusu 329",
+    "duration": 8,
+    "value": 8,
+    "topic": "Dinamik Programlama"
+  },
+  {
+    "id": "D00330",
+    "title": "Deney sorusu 330",
+    "duration": 5,
+    "value": 7,
+    "topic": "Arama"
+  },
+  {
+    "id": "D00331",
+    "title": "Deney sorusu 331",
+    "duration": 20,
+    "value": 9,
+    "topic": "Arama"
+  },
+  {
+    "id": "D00332",
+    "title": "Deney sorusu 332",
+    "duration": 3,
+    "value": 5,
+    "topic": "Greedy"
+  },
+  {
+    "id": "D00333",
+    "title": "Deney sorusu 333",
+    "duration": 11,
+    "value": 9,
+    "topic": "Sıralama"
+  },
+  {
+    "id": "D00334",
+    "title": "Deney sorusu 334",
+    "duration": 1,
+    "value": 5,
+    "topic": "Sıralama"
+  },
+  {
+    "id": "D00335",
+    "title": "Deney sorusu 335",
+    "duration": 19,
+    "value": 10,
+    "topic": "Greedy"
+  },
+  {
+    "id": "D00336",
+    "title": "Deney sorusu 336",
+    "duration": 5,
+    "value": 8,
+    "topic": "Dinamik Programlama"
+  },
+  {
+    "id": "D00337",
+    "title": "Deney sorusu 337",
+    "duration": 16,
+    "value": 6,
+    "topic": "Sıralama"
+  },
+  {
+    "id": "D00338",
+    "title": "Deney sorusu 338",
+    "duration": 18,
+    "value": 9,
+    "topic": "Greedy"
+  },
+  {
+    "id": "D00339",
+    "title": "Deney sorusu 339",
+    "duration": 15,
+    "value": 6,
+    "topic": "Arama"
+  },
+  {
+    "id": "D00340",
+    "title": "Deney sorusu 340",
+    "duration": 8,
+    "value": 10,
+    "topic": "Greedy"
+  },
+  {
+    "id": "D00341",
+    "title": "Deney sorusu 341",
+    "duration": 8,
+    "value": 7,
+    "topic": "Diziler"
+  },
+  {
+    "id": "D00342",
+    "title": "Deney sorusu 342",
+    "duration": 11,
+    "value": 8,
+    "topic": "Greedy"
+  },
+  {
+    "id": "D00343",
+    "title": "Deney sorusu 343",
+    "duration": 13,
+    "value": 3,
+    "topic": "Greedy"
+  },
+  {
+    "id": "D00344",
+    "title": "Deney sorusu 344",
+    "duration": 2,
+    "value": 3,
+    "topic": "Dinamik Programlama"
+  },
+  {
+    "id": "D00345",
+    "title": "Deney sorusu 345",
+    "duration": 19,
+    "value": 6,
+    "topic": "Diziler"
+  },
+  {
+    "id": "D00346",
+    "title": "Deney sorusu 346",
+    "duration": 15,
+    "value": 2,
+    "topic": "Dinamik Programlama"
+  },
+  {
+    "id": "D00347",
+    "title": "Deney sorusu 347",
+    "duration": 15,
+    "value": 1,
+    "topic": "Arama"
+  },
+  {
+    "id": "D00348",
+    "title": "Deney sorusu 348",
+    "duration": 14,
+    "value": 3,
+    "topic": "Diziler"
+  },
+  {
+    "id": "D00349",
+    "title": "Deney sorusu 349",
+    "duration": 16,
+    "value": 5,
+    "topic": "Sıralama"
+  },
+  {
+    "id": "D00350",
+    "title": "Deney sorusu 350",
+    "duration": 20,
+    "value": 7,
+    "topic": "Diziler"
+  },
+  {
+    "id": "D00351",
+    "title": "Deney sorusu 351",
+    "duration": 11,
+    "value": 9,
+    "topic": "Greedy"
+  },
+  {
+    "id": "D00352",
+    "title": "Deney sorusu 352",
+    "duration": 11,
+    "value": 8,
+    "topic": "Dinamik Programlama"
+  },
+  {
+    "id": "D00353",
+    "title": "Deney sorusu 353",
+    "duration": 2,
+    "value": 10,
+    "topic": "Diziler"
+  },
+  {
+    "id": "D00354",
+    "title": "Deney sorusu 354",
+    "duration": 8,
+    "value": 5,
+    "topic": "Arama"
+  },
+  {
+    "id": "D00355",
+    "title": "Deney sorusu 355",
+    "duration": 3,
+    "value": 7,
+    "topic": "Diziler"
+  },
+  {
+    "id": "D00356",
+    "title": "Deney sorusu 356",
+    "duration": 4,
+    "value": 8,
+    "topic": "Arama"
+  },
+  {
+    "id": "D00357",
+    "title": "Deney sorusu 357",
+    "duration": 10,
+    "value": 1,
+    "topic": "Diziler"
+  },
+  {
+    "id": "D00358",
+    "title": "Deney sorusu 358",
+    "duration": 11,
+    "value": 1,
+    "topic": "Sıralama"
+  },
+  {
+    "id": "D00359",
+    "title": "Deney sorusu 359",
+    "duration": 12,
+    "value": 6,
+    "topic": "Greedy"
+  },
+  {
+    "id": "D00360",
+    "title": "Deney sorusu 360",
+    "duration": 5,
+    "value": 4,
+    "topic": "Dinamik Programlama"
+  },
+  {
+    "id": "D00361",
+    "title": "Deney sorusu 361",
+    "duration": 14,
+    "value": 10,
+    "topic": "Arama"
+  },
+  {
+    "id": "D00362",
+    "title": "Deney sorusu 362",
+    "duration": 6,
+    "value": 3,
+    "topic": "Diziler"
+  },
+  {
+    "id": "D00363",
+    "title": "Deney sorusu 363",
+    "duration": 20,
+    "value": 7,
+    "topic": "Dinamik Programlama"
+  },
+  {
+    "id": "D00364",
+    "title": "Deney sorusu 364",
+    "duration": 8,
+    "value": 8,
+    "topic": "Dinamik Programlama"
+  },
+  {
+    "id": "D00365",
+    "title": "Deney sorusu 365",
+    "duration": 5,
+    "value": 4,
+    "topic": "Greedy"
+  },
+  {
+    "id": "D00366",
+    "title": "Deney sorusu 366",
+    "duration": 9,
+    "value": 8,
+    "topic": "Sıralama"
+  },
+  {
+    "id": "D00367",
+    "title": "Deney sorusu 367",
+    "duration": 1,
+    "value": 8,
+    "topic": "Sıralama"
+  },
+  {
+    "id": "D00368",
+    "title": "Deney sorusu 368",
+    "duration": 18,
+    "value": 3,
+    "topic": "Diziler"
+  },
+  {
+    "id": "D00369",
+    "title": "Deney sorusu 369",
+    "duration": 15,
+    "value": 6,
+    "topic": "Dinamik Programlama"
+  },
+  {
+    "id": "D00370",
+    "title": "Deney sorusu 370",
+    "duration": 10,
+    "value": 7,
+    "topic": "Sıralama"
+  },
+  {
+    "id": "D00371",
+    "title": "Deney sorusu 371",
+    "duration": 15,
+    "value": 5,
+    "topic": "Arama"
+  },
+  {
+    "id": "D00372",
+    "title": "Deney sorusu 372",
+    "duration": 13,
+    "value": 8,
+    "topic": "Diziler"
+  },
+  {
+    "id": "D00373",
+    "title": "Deney sorusu 373",
+    "duration": 8,
+    "value": 7,
+    "topic": "Dinamik Programlama"
+  },
+  {
+    "id": "D00374",
+    "title": "Deney sorusu 374",
+    "duration": 12,
+    "value": 10,
+    "topic": "Sıralama"
+  },
+  {
+    "id": "D00375",
+    "title": "Deney sorusu 375",
+    "duration": 10,
+    "value": 1,
+    "topic": "Greedy"
+  },
+  {
+    "id": "D00376",
+    "title": "Deney sorusu 376",
+    "duration": 9,
+    "value": 1,
+    "topic": "Dinamik Programlama"
+  },
+  {
+    "id": "D00377",
+    "title": "Deney sorusu 377",
+    "duration": 2,
+    "value": 10,
+    "topic": "Greedy"
+  },
+  {
+    "id": "D00378",
+    "title": "Deney sorusu 378",
+    "duration": 10,
+    "value": 4,
+    "topic": "Dinamik Programlama"
+  },
+  {
+    "id": "D00379",
+    "title": "Deney sorusu 379",
+    "duration": 12,
+    "value": 4,
+    "topic": "Arama"
+  },
+  {
+    "id": "D00380",
+    "title": "Deney sorusu 380",
+    "duration": 20,
+    "value": 5,
+    "topic": "Arama"
+  },
+  {
+    "id": "D00381",
+    "title": "Deney sorusu 381",
+    "duration": 4,
+    "value": 1,
+    "topic": "Sıralama"
+  },
+  {
+    "id": "D00382",
+    "title": "Deney sorusu 382",
+    "duration": 15,
+    "value": 1,
+    "topic": "Dinamik Programlama"
+  },
+  {
+    "id": "D00383",
+    "title": "Deney sorusu 383",
+    "duration": 12,
+    "value": 3,
+    "topic": "Diziler"
+  },
+  {
+    "id": "D00384",
+    "title": "Deney sorusu 384",
+    "duration": 10,
+    "value": 6,
+    "topic": "Greedy"
+  },
+  {
+    "id": "D00385",
+    "title": "Deney sorusu 385",
+    "duration": 6,
+    "value": 4,
+    "topic": "Arama"
+  },
+  {
+    "id": "D00386",
+    "title": "Deney sorusu 386",
+    "duration": 18,
+    "value": 6,
+    "topic": "Dinamik Programlama"
+  },
+  {
+    "id": "D00387",
+    "title": "Deney sorusu 387",
+    "duration": 17,
+    "value": 5,
+    "topic": "Arama"
+  },
+  {
+    "id": "D00388",
+    "title": "Deney sorusu 388",
+    "duration": 9,
+    "value": 8,
+    "topic": "Sıralama"
+  },
+  {
+    "id": "D00389",
+    "title": "Deney sorusu 389",
+    "duration": 11,
+    "value": 2,
+    "topic": "Greedy"
+  },
+  {
+    "id": "D00390",
+    "title": "Deney sorusu 390",
+    "duration": 3,
+    "value": 3,
+    "topic": "Arama"
+  },
+  {
+    "id": "D00391",
+    "title": "Deney sorusu 391",
+    "duration": 13,
+    "value": 9,
+    "topic": "Sıralama"
+  },
+  {
+    "id": "D00392",
+    "title": "Deney sorusu 392",
+    "duration": 3,
+    "value": 7,
+    "topic": "Diziler"
+  },
+  {
+    "id": "D00393",
+    "title": "Deney sorusu 393",
+    "duration": 9,
+    "value": 9,
+    "topic": "Diziler"
+  },
+  {
+    "id": "D00394",
+    "title": "Deney sorusu 394",
+    "duration": 15,
+    "value": 6,
+    "topic": "Sıralama"
+  },
+  {
+    "id": "D00395",
+    "title": "Deney sorusu 395",
+    "duration": 19,
+    "value": 7,
+    "topic": "Sıralama"
+  },
+  {
+    "id": "D00396",
+    "title": "Deney sorusu 396",
+    "duration": 4,
+    "value": 4,
+    "topic": "Greedy"
+  },
+  {
+    "id": "D00397",
+    "title": "Deney sorusu 397",
+    "duration": 1,
+    "value": 10,
+    "topic": "Dinamik Programlama"
+  },
+  {
+    "id": "D00398",
+    "title": "Deney sorusu 398",
+    "duration": 11,
+    "value": 10,
+    "topic": "Arama"
+  },
+  {
+    "id": "D00399",
+    "title": "Deney sorusu 399",
+    "duration": 3,
+    "value": 8,
+    "topic": "Sıralama"
+  },
+  {
+    "id": "D00400",
+    "title": "Deney sorusu 400",
+    "duration": 14,
+    "value": 2,
+    "topic": "Arama"
+  },
+  {
+    "id": "D00401",
+    "title": "Deney sorusu 401",
+    "duration": 2,
+    "value": 1,
+    "topic": "Sıralama"
+  },
+  {
+    "id": "D00402",
+    "title": "Deney sorusu 402",
+    "duration": 16,
+    "value": 2,
+    "topic": "Diziler"
+  },
+  {
+    "id": "D00403",
+    "title": "Deney sorusu 403",
+    "duration": 8,
+    "value": 9,
+    "topic": "Arama"
+  },
+  {
+    "id": "D00404",
+    "title": "Deney sorusu 404",
+    "duration": 13,
+    "value": 8,
+    "topic": "Sıralama"
+  },
+  {
+    "id": "D00405",
+    "title": "Deney sorusu 405",
+    "duration": 18,
+    "value": 7,
+    "topic": "Dinamik Programlama"
+  },
+  {
+    "id": "D00406",
+    "title": "Deney sorusu 406",
+    "duration": 5,
+    "value": 7,
+    "topic": "Diziler"
+  },
+  {
+    "id": "D00407",
+    "title": "Deney sorusu 407",
+    "duration": 16,
+    "value": 10,
+    "topic": "Greedy"
+  },
+  {
+    "id": "D00408",
+    "title": "Deney sorusu 408",
+    "duration": 9,
+    "value": 1,
+    "topic": "Sıralama"
+  },
+  {
+    "id": "D00409",
+    "title": "Deney sorusu 409",
+    "duration": 7,
+    "value": 8,
+    "topic": "Greedy"
+  },
+  {
+    "id": "D00410",
+    "title": "Deney sorusu 410",
+    "duration": 8,
+    "value": 6,
+    "topic": "Diziler"
+  },
+  {
+    "id": "D00411",
+    "title": "Deney sorusu 411",
+    "duration": 12,
+    "value": 9,
+    "topic": "Sıralama"
+  },
+  {
+    "id": "D00412",
+    "title": "Deney sorusu 412",
+    "duration": 2,
+    "value": 7,
+    "topic": "Sıralama"
+  },
+  {
+    "id": "D00413",
+    "title": "Deney sorusu 413",
+    "duration": 7,
+    "value": 2,
+    "topic": "Greedy"
+  },
+  {
+    "id": "D00414",
+    "title": "Deney sorusu 414",
+    "duration": 3,
+    "value": 4,
+    "topic": "Dinamik Programlama"
+  },
+  {
+    "id": "D00415",
+    "title": "Deney sorusu 415",
+    "duration": 1,
+    "value": 1,
+    "topic": "Sıralama"
+  },
+  {
+    "id": "D00416",
+    "title": "Deney sorusu 416",
+    "duration": 8,
+    "value": 3,
+    "topic": "Dinamik Programlama"
+  },
+  {
+    "id": "D00417",
+    "title": "Deney sorusu 417",
+    "duration": 7,
+    "value": 2,
+    "topic": "Dinamik Programlama"
+  },
+  {
+    "id": "D00418",
+    "title": "Deney sorusu 418",
+    "duration": 7,
+    "value": 10,
+    "topic": "Arama"
+  },
+  {
+    "id": "D00419",
+    "title": "Deney sorusu 419",
+    "duration": 8,
+    "value": 6,
+    "topic": "Arama"
+  },
+  {
+    "id": "D00420",
+    "title": "Deney sorusu 420",
+    "duration": 20,
+    "value": 1,
+    "topic": "Sıralama"
+  },
+  {
+    "id": "D00421",
+    "title": "Deney sorusu 421",
+    "duration": 5,
+    "value": 3,
+    "topic": "Dinamik Programlama"
+  },
+  {
+    "id": "D00422",
+    "title": "Deney sorusu 422",
+    "duration": 9,
+    "value": 3,
+    "topic": "Diziler"
+  },
+  {
+    "id": "D00423",
+    "title": "Deney sorusu 423",
+    "duration": 1,
+    "value": 3,
+    "topic": "Diziler"
+  },
+  {
+    "id": "D00424",
+    "title": "Deney sorusu 424",
+    "duration": 12,
+    "value": 4,
+    "topic": "Dinamik Programlama"
+  },
+  {
+    "id": "D00425",
+    "title": "Deney sorusu 425",
+    "duration": 11,
+    "value": 1,
+    "topic": "Arama"
+  },
+  {
+    "id": "D00426",
+    "title": "Deney sorusu 426",
+    "duration": 9,
+    "value": 1,
+    "topic": "Arama"
+  },
+  {
+    "id": "D00427",
+    "title": "Deney sorusu 427",
+    "duration": 14,
+    "value": 9,
+    "topic": "Diziler"
+  },
+  {
+    "id": "D00428",
+    "title": "Deney sorusu 428",
+    "duration": 3,
+    "value": 8,
+    "topic": "Greedy"
+  },
+  {
+    "id": "D00429",
+    "title": "Deney sorusu 429",
+    "duration": 12,
+    "value": 9,
+    "topic": "Dinamik Programlama"
+  },
+  {
+    "id": "D00430",
+    "title": "Deney sorusu 430",
+    "duration": 4,
+    "value": 8,
+    "topic": "Dinamik Programlama"
+  },
+  {
+    "id": "D00431",
+    "title": "Deney sorusu 431",
+    "duration": 8,
+    "value": 10,
+    "topic": "Diziler"
+  },
+  {
+    "id": "D00432",
+    "title": "Deney sorusu 432",
+    "duration": 17,
+    "value": 5,
+    "topic": "Greedy"
+  },
+  {
+    "id": "D00433",
+    "title": "Deney sorusu 433",
+    "duration": 1,
+    "value": 1,
+    "topic": "Greedy"
+  },
+  {
+    "id": "D00434",
+    "title": "Deney sorusu 434",
+    "duration": 13,
+    "value": 7,
+    "topic": "Diziler"
+  },
+  {
+    "id": "D00435",
+    "title": "Deney sorusu 435",
+    "duration": 16,
+    "value": 8,
+    "topic": "Diziler"
+  },
+  {
+    "id": "D00436",
+    "title": "Deney sorusu 436",
+    "duration": 3,
+    "value": 6,
+    "topic": "Dinamik Programlama"
+  },
+  {
+    "id": "D00437",
+    "title": "Deney sorusu 437",
+    "duration": 5,
+    "value": 2,
+    "topic": "Arama"
+  },
+  {
+    "id": "D00438",
+    "title": "Deney sorusu 438",
+    "duration": 9,
+    "value": 10,
+    "topic": "Dinamik Programlama"
+  },
+  {
+    "id": "D00439",
+    "title": "Deney sorusu 439",
+    "duration": 18,
+    "value": 6,
+    "topic": "Greedy"
+  },
+  {
+    "id": "D00440",
+    "title": "Deney sorusu 440",
+    "duration": 20,
+    "value": 9,
+    "topic": "Sıralama"
+  },
+  {
+    "id": "D00441",
+    "title": "Deney sorusu 441",
+    "duration": 15,
+    "value": 9,
+    "topic": "Dinamik Programlama"
+  },
+  {
+    "id": "D00442",
+    "title": "Deney sorusu 442",
+    "duration": 14,
+    "value": 2,
+    "topic": "Diziler"
+  },
+  {
+    "id": "D00443",
+    "title": "Deney sorusu 443",
+    "duration": 18,
+    "value": 4,
+    "topic": "Greedy"
+  },
+  {
+    "id": "D00444",
+    "title": "Deney sorusu 444",
+    "duration": 15,
+    "value": 4,
+    "topic": "Greedy"
+  },
+  {
+    "id": "D00445",
+    "title": "Deney sorusu 445",
+    "duration": 11,
+    "value": 8,
+    "topic": "Greedy"
+  },
+  {
+    "id": "D00446",
+    "title": "Deney sorusu 446",
+    "duration": 14,
+    "value": 2,
+    "topic": "Sıralama"
+  },
+  {
+    "id": "D00447",
+    "title": "Deney sorusu 447",
+    "duration": 14,
+    "value": 6,
+    "topic": "Sıralama"
+  },
+  {
+    "id": "D00448",
+    "title": "Deney sorusu 448",
+    "duration": 12,
+    "value": 3,
+    "topic": "Greedy"
+  },
+  {
+    "id": "D00449",
+    "title": "Deney sorusu 449",
+    "duration": 3,
+    "value": 2,
+    "topic": "Diziler"
+  },
+  {
+    "id": "D00450",
+    "title": "Deney sorusu 450",
+    "duration": 3,
+    "value": 7,
+    "topic": "Diziler"
+  },
+  {
+    "id": "D00451",
+    "title": "Deney sorusu 451",
+    "duration": 12,
+    "value": 3,
+    "topic": "Dinamik Programlama"
+  },
+  {
+    "id": "D00452",
+    "title": "Deney sorusu 452",
+    "duration": 2,
+    "value": 10,
+    "topic": "Dinamik Programlama"
+  },
+  {
+    "id": "D00453",
+    "title": "Deney sorusu 453",
+    "duration": 18,
+    "value": 6,
+    "topic": "Diziler"
+  },
+  {
+    "id": "D00454",
+    "title": "Deney sorusu 454",
+    "duration": 14,
+    "value": 6,
+    "topic": "Greedy"
+  },
+  {
+    "id": "D00455",
+    "title": "Deney sorusu 455",
+    "duration": 2,
+    "value": 5,
+    "topic": "Dinamik Programlama"
+  },
+  {
+    "id": "D00456",
+    "title": "Deney sorusu 456",
+    "duration": 10,
+    "value": 6,
+    "topic": "Diziler"
+  },
+  {
+    "id": "D00457",
+    "title": "Deney sorusu 457",
+    "duration": 19,
+    "value": 9,
+    "topic": "Arama"
+  },
+  {
+    "id": "D00458",
+    "title": "Deney sorusu 458",
+    "duration": 5,
+    "value": 8,
+    "topic": "Arama"
+  },
+  {
+    "id": "D00459",
+    "title": "Deney sorusu 459",
+    "duration": 4,
+    "value": 6,
+    "topic": "Dinamik Programlama"
+  },
+  {
+    "id": "D00460",
+    "title": "Deney sorusu 460",
+    "duration": 12,
+    "value": 2,
+    "topic": "Sıralama"
+  },
+  {
+    "id": "D00461",
+    "title": "Deney sorusu 461",
+    "duration": 19,
+    "value": 4,
+    "topic": "Greedy"
+  },
+  {
+    "id": "D00462",
+    "title": "Deney sorusu 462",
+    "duration": 18,
+    "value": 10,
+    "topic": "Dinamik Programlama"
+  },
+  {
+    "id": "D00463",
+    "title": "Deney sorusu 463",
+    "duration": 18,
+    "value": 1,
+    "topic": "Dinamik Programlama"
+  },
+  {
+    "id": "D00464",
+    "title": "Deney sorusu 464",
+    "duration": 9,
+    "value": 1,
+    "topic": "Arama"
+  },
+  {
+    "id": "D00465",
+    "title": "Deney sorusu 465",
+    "duration": 9,
+    "value": 5,
+    "topic": "Sıralama"
+  },
+  {
+    "id": "D00466",
+    "title": "Deney sorusu 466",
+    "duration": 12,
+    "value": 1,
+    "topic": "Arama"
+  },
+  {
+    "id": "D00467",
+    "title": "Deney sorusu 467",
+    "duration": 5,
+    "value": 10,
+    "topic": "Greedy"
+  },
+  {
+    "id": "D00468",
+    "title": "Deney sorusu 468",
+    "duration": 3,
+    "value": 3,
+    "topic": "Diziler"
+  },
+  {
+    "id": "D00469",
+    "title": "Deney sorusu 469",
+    "duration": 3,
+    "value": 9,
+    "topic": "Arama"
+  },
+  {
+    "id": "D00470",
+    "title": "Deney sorusu 470",
+    "duration": 13,
+    "value": 7,
+    "topic": "Greedy"
+  },
+  {
+    "id": "D00471",
+    "title": "Deney sorusu 471",
+    "duration": 11,
+    "value": 3,
+    "topic": "Sıralama"
+  },
+  {
+    "id": "D00472",
+    "title": "Deney sorusu 472",
+    "duration": 10,
+    "value": 6,
+    "topic": "Dinamik Programlama"
+  },
+  {
+    "id": "D00473",
+    "title": "Deney sorusu 473",
+    "duration": 20,
+    "value": 2,
+    "topic": "Diziler"
+  },
+  {
+    "id": "D00474",
+    "title": "Deney sorusu 474",
+    "duration": 5,
+    "value": 3,
+    "topic": "Dinamik Programlama"
+  },
+  {
+    "id": "D00475",
+    "title": "Deney sorusu 475",
+    "duration": 2,
+    "value": 2,
+    "topic": "Sıralama"
+  },
+  {
+    "id": "D00476",
+    "title": "Deney sorusu 476",
+    "duration": 15,
+    "value": 7,
+    "topic": "Greedy"
+  },
+  {
+    "id": "D00477",
+    "title": "Deney sorusu 477",
+    "duration": 20,
+    "value": 8,
+    "topic": "Greedy"
+  },
+  {
+    "id": "D00478",
+    "title": "Deney sorusu 478",
+    "duration": 9,
+    "value": 4,
+    "topic": "Dinamik Programlama"
+  },
+  {
+    "id": "D00479",
+    "title": "Deney sorusu 479",
+    "duration": 4,
+    "value": 6,
+    "topic": "Greedy"
+  },
+  {
+    "id": "D00480",
+    "title": "Deney sorusu 480",
+    "duration": 4,
+    "value": 5,
+    "topic": "Dinamik Programlama"
+  },
+  {
+    "id": "D00481",
+    "title": "Deney sorusu 481",
+    "duration": 16,
+    "value": 9,
+    "topic": "Sıralama"
+  },
+  {
+    "id": "D00482",
+    "title": "Deney sorusu 482",
+    "duration": 2,
+    "value": 4,
+    "topic": "Greedy"
+  },
+  {
+    "id": "D00483",
+    "title": "Deney sorusu 483",
+    "duration": 20,
+    "value": 1,
+    "topic": "Diziler"
+  },
+  {
+    "id": "D00484",
+    "title": "Deney sorusu 484",
+    "duration": 7,
+    "value": 5,
+    "topic": "Arama"
+  },
+  {
+    "id": "D00485",
+    "title": "Deney sorusu 485",
+    "duration": 5,
+    "value": 5,
+    "topic": "Sıralama"
+  },
+  {
+    "id": "D00486",
+    "title": "Deney sorusu 486",
+    "duration": 11,
+    "value": 2,
+    "topic": "Diziler"
+  },
+  {
+    "id": "D00487",
+    "title": "Deney sorusu 487",
+    "duration": 16,
+    "value": 7,
+    "topic": "Arama"
+  },
+  {
+    "id": "D00488",
+    "title": "Deney sorusu 488",
+    "duration": 5,
+    "value": 7,
+    "topic": "Dinamik Programlama"
+  },
+  {
+    "id": "D00489",
+    "title": "Deney sorusu 489",
+    "duration": 8,
+    "value": 9,
+    "topic": "Dinamik Programlama"
+  },
+  {
+    "id": "D00490",
+    "title": "Deney sorusu 490",
+    "duration": 12,
+    "value": 2,
+    "topic": "Greedy"
+  },
+  {
+    "id": "D00491",
+    "title": "Deney sorusu 491",
+    "duration": 2,
+    "value": 7,
+    "topic": "Diziler"
+  },
+  {
+    "id": "D00492",
+    "title": "Deney sorusu 492",
+    "duration": 15,
+    "value": 2,
+    "topic": "Sıralama"
+  },
+  {
+    "id": "D00493",
+    "title": "Deney sorusu 493",
+    "duration": 19,
+    "value": 7,
+    "topic": "Dinamik Programlama"
+  },
+  {
+    "id": "D00494",
+    "title": "Deney sorusu 494",
+    "duration": 13,
+    "value": 7,
+    "topic": "Sıralama"
+  },
+  {
+    "id": "D00495",
+    "title": "Deney sorusu 495",
+    "duration": 4,
+    "value": 7,
+    "topic": "Diziler"
+  },
+  {
+    "id": "D00496",
+    "title": "Deney sorusu 496",
+    "duration": 11,
+    "value": 3,
+    "topic": "Dinamik Programlama"
+  },
+  {
+    "id": "D00497",
+    "title": "Deney sorusu 497",
+    "duration": 15,
+    "value": 6,
+    "topic": "Diziler"
+  },
+  {
+    "id": "D00498",
+    "title": "Deney sorusu 498",
+    "duration": 14,
+    "value": 2,
+    "topic": "Arama"
+  },
+  {
+    "id": "D00499",
+    "title": "Deney sorusu 499",
+    "duration": 14,
+    "value": 10,
+    "topic": "Greedy"
+  },
+  {
+    "id": "D00500",
+    "title": "Deney sorusu 500",
+    "duration": 17,
+    "value": 2,
+    "topic": "Greedy"
+  },
+  {
+    "id": "D00501",
+    "title": "Deney sorusu 501",
+    "duration": 10,
+    "value": 6,
+    "topic": "Arama"
+  },
+  {
+    "id": "D00502",
+    "title": "Deney sorusu 502",
+    "duration": 11,
+    "value": 3,
+    "topic": "Diziler"
+  },
+  {
+    "id": "D00503",
+    "title": "Deney sorusu 503",
+    "duration": 17,
+    "value": 2,
+    "topic": "Dinamik Programlama"
+  },
+  {
+    "id": "D00504",
+    "title": "Deney sorusu 504",
+    "duration": 17,
+    "value": 4,
+    "topic": "Sıralama"
+  },
+  {
+    "id": "D00505",
+    "title": "Deney sorusu 505",
+    "duration": 12,
+    "value": 3,
+    "topic": "Arama"
+  },
+  {
+    "id": "D00506",
+    "title": "Deney sorusu 506",
+    "duration": 4,
+    "value": 3,
+    "topic": "Sıralama"
+  },
+  {
+    "id": "D00507",
+    "title": "Deney sorusu 507",
+    "duration": 7,
+    "value": 3,
+    "topic": "Dinamik Programlama"
+  },
+  {
+    "id": "D00508",
+    "title": "Deney sorusu 508",
+    "duration": 5,
+    "value": 2,
+    "topic": "Arama"
+  },
+  {
+    "id": "D00509",
+    "title": "Deney sorusu 509",
+    "duration": 16,
+    "value": 8,
+    "topic": "Dinamik Programlama"
+  },
+  {
+    "id": "D00510",
+    "title": "Deney sorusu 510",
+    "duration": 19,
+    "value": 8,
+    "topic": "Dinamik Programlama"
+  },
+  {
+    "id": "D00511",
+    "title": "Deney sorusu 511",
+    "duration": 20,
+    "value": 6,
+    "topic": "Sıralama"
+  },
+  {
+    "id": "D00512",
+    "title": "Deney sorusu 512",
+    "duration": 5,
+    "value": 8,
+    "topic": "Diziler"
+  },
+  {
+    "id": "D00513",
+    "title": "Deney sorusu 513",
+    "duration": 16,
+    "value": 8,
+    "topic": "Sıralama"
+  },
+  {
+    "id": "D00514",
+    "title": "Deney sorusu 514",
+    "duration": 9,
+    "value": 10,
+    "topic": "Diziler"
+  },
+  {
+    "id": "D00515",
+    "title": "Deney sorusu 515",
+    "duration": 12,
+    "value": 9,
+    "topic": "Diziler"
+  },
+  {
+    "id": "D00516",
+    "title": "Deney sorusu 516",
+    "duration": 10,
+    "value": 8,
+    "topic": "Greedy"
+  },
+  {
+    "id": "D00517",
+    "title": "Deney sorusu 517",
+    "duration": 2,
+    "value": 1,
+    "topic": "Sıralama"
+  },
+  {
+    "id": "D00518",
+    "title": "Deney sorusu 518",
+    "duration": 10,
+    "value": 2,
+    "topic": "Diziler"
+  },
+  {
+    "id": "D00519",
+    "title": "Deney sorusu 519",
+    "duration": 20,
+    "value": 10,
+    "topic": "Dinamik Programlama"
+  },
+  {
+    "id": "D00520",
+    "title": "Deney sorusu 520",
+    "duration": 13,
+    "value": 8,
+    "topic": "Dinamik Programlama"
+  },
+  {
+    "id": "D00521",
+    "title": "Deney sorusu 521",
+    "duration": 18,
+    "value": 1,
+    "topic": "Greedy"
+  },
+  {
+    "id": "D00522",
+    "title": "Deney sorusu 522",
+    "duration": 19,
+    "value": 4,
+    "topic": "Sıralama"
+  },
+  {
+    "id": "D00523",
+    "title": "Deney sorusu 523",
+    "duration": 20,
+    "value": 8,
+    "topic": "Dinamik Programlama"
+  },
+  {
+    "id": "D00524",
+    "title": "Deney sorusu 524",
+    "duration": 5,
+    "value": 1,
+    "topic": "Greedy"
+  },
+  {
+    "id": "D00525",
+    "title": "Deney sorusu 525",
+    "duration": 4,
+    "value": 6,
+    "topic": "Diziler"
+  },
+  {
+    "id": "D00526",
+    "title": "Deney sorusu 526",
+    "duration": 17,
+    "value": 3,
+    "topic": "Diziler"
+  },
+  {
+    "id": "D00527",
+    "title": "Deney sorusu 527",
+    "duration": 8,
+    "value": 8,
+    "topic": "Greedy"
+  },
+  {
+    "id": "D00528",
+    "title": "Deney sorusu 528",
+    "duration": 17,
+    "value": 9,
+    "topic": "Dinamik Programlama"
+  },
+  {
+    "id": "D00529",
+    "title": "Deney sorusu 529",
+    "duration": 6,
+    "value": 6,
+    "topic": "Sıralama"
+  },
+  {
+    "id": "D00530",
+    "title": "Deney sorusu 530",
+    "duration": 10,
+    "value": 7,
+    "topic": "Greedy"
+  },
+  {
+    "id": "D00531",
+    "title": "Deney sorusu 531",
+    "duration": 11,
+    "value": 10,
+    "topic": "Diziler"
+  },
+  {
+    "id": "D00532",
+    "title": "Deney sorusu 532",
+    "duration": 11,
+    "value": 2,
+    "topic": "Sıralama"
+  },
+  {
+    "id": "D00533",
+    "title": "Deney sorusu 533",
+    "duration": 4,
+    "value": 9,
+    "topic": "Greedy"
+  },
+  {
+    "id": "D00534",
+    "title": "Deney sorusu 534",
+    "duration": 10,
+    "value": 5,
+    "topic": "Dinamik Programlama"
+  },
+  {
+    "id": "D00535",
+    "title": "Deney sorusu 535",
+    "duration": 5,
+    "value": 6,
+    "topic": "Diziler"
+  },
+  {
+    "id": "D00536",
+    "title": "Deney sorusu 536",
+    "duration": 19,
+    "value": 3,
+    "topic": "Sıralama"
+  },
+  {
+    "id": "D00537",
+    "title": "Deney sorusu 537",
+    "duration": 10,
+    "value": 7,
+    "topic": "Arama"
+  },
+  {
+    "id": "D00538",
+    "title": "Deney sorusu 538",
+    "duration": 20,
+    "value": 2,
+    "topic": "Sıralama"
+  },
+  {
+    "id": "D00539",
+    "title": "Deney sorusu 539",
+    "duration": 18,
+    "value": 7,
+    "topic": "Sıralama"
+  },
+  {
+    "id": "D00540",
+    "title": "Deney sorusu 540",
+    "duration": 5,
+    "value": 9,
+    "topic": "Diziler"
+  },
+  {
+    "id": "D00541",
+    "title": "Deney sorusu 541",
+    "duration": 14,
+    "value": 9,
+    "topic": "Sıralama"
+  },
+  {
+    "id": "D00542",
+    "title": "Deney sorusu 542",
+    "duration": 1,
+    "value": 6,
+    "topic": "Sıralama"
+  },
+  {
+    "id": "D00543",
+    "title": "Deney sorusu 543",
+    "duration": 6,
+    "value": 4,
+    "topic": "Sıralama"
+  },
+  {
+    "id": "D00544",
+    "title": "Deney sorusu 544",
+    "duration": 16,
+    "value": 4,
+    "topic": "Arama"
+  },
+  {
+    "id": "D00545",
+    "title": "Deney sorusu 545",
+    "duration": 5,
+    "value": 3,
+    "topic": "Diziler"
+  },
+  {
+    "id": "D00546",
+    "title": "Deney sorusu 546",
+    "duration": 10,
+    "value": 2,
+    "topic": "Dinamik Programlama"
+  },
+  {
+    "id": "D00547",
+    "title": "Deney sorusu 547",
+    "duration": 18,
+    "value": 9,
+    "topic": "Diziler"
+  },
+  {
+    "id": "D00548",
+    "title": "Deney sorusu 548",
+    "duration": 11,
+    "value": 10,
+    "topic": "Arama"
+  },
+  {
+    "id": "D00549",
+    "title": "Deney sorusu 549",
+    "duration": 20,
+    "value": 7,
+    "topic": "Arama"
+  },
+  {
+    "id": "D00550",
+    "title": "Deney sorusu 550",
+    "duration": 6,
+    "value": 3,
+    "topic": "Dinamik Programlama"
+  },
+  {
+    "id": "D00551",
+    "title": "Deney sorusu 551",
+    "duration": 6,
+    "value": 8,
+    "topic": "Diziler"
+  },
+  {
+    "id": "D00552",
+    "title": "Deney sorusu 552",
+    "duration": 14,
+    "value": 6,
+    "topic": "Arama"
+  },
+  {
+    "id": "D00553",
+    "title": "Deney sorusu 553",
+    "duration": 15,
+    "value": 10,
+    "topic": "Sıralama"
+  },
+  {
+    "id": "D00554",
+    "title": "Deney sorusu 554",
+    "duration": 15,
+    "value": 4,
+    "topic": "Dinamik Programlama"
+  },
+  {
+    "id": "D00555",
+    "title": "Deney sorusu 555",
+    "duration": 8,
+    "value": 5,
+    "topic": "Greedy"
+  },
+  {
+    "id": "D00556",
+    "title": "Deney sorusu 556",
+    "duration": 7,
+    "value": 6,
+    "topic": "Dinamik Programlama"
+  },
+  {
+    "id": "D00557",
+    "title": "Deney sorusu 557",
+    "duration": 15,
+    "value": 8,
+    "topic": "Sıralama"
+  },
+  {
+    "id": "D00558",
+    "title": "Deney sorusu 558",
+    "duration": 13,
+    "value": 9,
+    "topic": "Dinamik Programlama"
+  },
+  {
+    "id": "D00559",
+    "title": "Deney sorusu 559",
+    "duration": 14,
+    "value": 3,
+    "topic": "Arama"
+  },
+  {
+    "id": "D00560",
+    "title": "Deney sorusu 560",
+    "duration": 20,
+    "value": 3,
+    "topic": "Sıralama"
+  },
+  {
+    "id": "D00561",
+    "title": "Deney sorusu 561",
+    "duration": 2,
+    "value": 8,
+    "topic": "Sıralama"
+  },
+  {
+    "id": "D00562",
+    "title": "Deney sorusu 562",
+    "duration": 18,
+    "value": 2,
+    "topic": "Dinamik Programlama"
+  },
+  {
+    "id": "D00563",
+    "title": "Deney sorusu 563",
+    "duration": 4,
+    "value": 5,
+    "topic": "Diziler"
+  },
+  {
+    "id": "D00564",
+    "title": "Deney sorusu 564",
+    "duration": 6,
+    "value": 5,
+    "topic": "Greedy"
+  },
+  {
+    "id": "D00565",
+    "title": "Deney sorusu 565",
+    "duration": 17,
+    "value": 3,
+    "topic": "Greedy"
+  },
+  {
+    "id": "D00566",
+    "title": "Deney sorusu 566",
+    "duration": 3,
+    "value": 4,
+    "topic": "Greedy"
+  },
+  {
+    "id": "D00567",
+    "title": "Deney sorusu 567",
+    "duration": 12,
+    "value": 1,
+    "topic": "Greedy"
+  },
+  {
+    "id": "D00568",
+    "title": "Deney sorusu 568",
+    "duration": 2,
+    "value": 7,
+    "topic": "Dinamik Programlama"
+  },
+  {
+    "id": "D00569",
+    "title": "Deney sorusu 569",
+    "duration": 12,
+    "value": 4,
+    "topic": "Greedy"
+  },
+  {
+    "id": "D00570",
+    "title": "Deney sorusu 570",
+    "duration": 3,
+    "value": 6,
+    "topic": "Arama"
+  },
+  {
+    "id": "D00571",
+    "title": "Deney sorusu 571",
+    "duration": 1,
+    "value": 6,
+    "topic": "Diziler"
+  },
+  {
+    "id": "D00572",
+    "title": "Deney sorusu 572",
+    "duration": 11,
+    "value": 3,
+    "topic": "Arama"
+  },
+  {
+    "id": "D00573",
+    "title": "Deney sorusu 573",
+    "duration": 2,
+    "value": 5,
+    "topic": "Greedy"
+  },
+  {
+    "id": "D00574",
+    "title": "Deney sorusu 574",
+    "duration": 5,
+    "value": 8,
+    "topic": "Greedy"
+  },
+  {
+    "id": "D00575",
+    "title": "Deney sorusu 575",
+    "duration": 20,
+    "value": 1,
+    "topic": "Diziler"
+  },
+  {
+    "id": "D00576",
+    "title": "Deney sorusu 576",
+    "duration": 1,
+    "value": 5,
+    "topic": "Arama"
+  },
+  {
+    "id": "D00577",
+    "title": "Deney sorusu 577",
+    "duration": 5,
+    "value": 9,
+    "topic": "Dinamik Programlama"
+  },
+  {
+    "id": "D00578",
+    "title": "Deney sorusu 578",
+    "duration": 17,
+    "value": 7,
+    "topic": "Diziler"
+  },
+  {
+    "id": "D00579",
+    "title": "Deney sorusu 579",
+    "duration": 10,
+    "value": 4,
+    "topic": "Sıralama"
+  },
+  {
+    "id": "D00580",
+    "title": "Deney sorusu 580",
+    "duration": 4,
+    "value": 1,
+    "topic": "Arama"
+  },
+  {
+    "id": "D00581",
+    "title": "Deney sorusu 581",
+    "duration": 14,
+    "value": 10,
+    "topic": "Greedy"
+  },
+  {
+    "id": "D00582",
+    "title": "Deney sorusu 582",
+    "duration": 3,
+    "value": 2,
+    "topic": "Greedy"
+  },
+  {
+    "id": "D00583",
+    "title": "Deney sorusu 583",
+    "duration": 20,
+    "value": 9,
+    "topic": "Diziler"
+  },
+  {
+    "id": "D00584",
+    "title": "Deney sorusu 584",
+    "duration": 17,
+    "value": 10,
+    "topic": "Arama"
+  },
+  {
+    "id": "D00585",
+    "title": "Deney sorusu 585",
+    "duration": 5,
+    "value": 5,
+    "topic": "Greedy"
+  },
+  {
+    "id": "D00586",
+    "title": "Deney sorusu 586",
+    "duration": 1,
+    "value": 10,
+    "topic": "Sıralama"
+  },
+  {
+    "id": "D00587",
+    "title": "Deney sorusu 587",
+    "duration": 8,
+    "value": 10,
+    "topic": "Greedy"
+  },
+  {
+    "id": "D00588",
+    "title": "Deney sorusu 588",
+    "duration": 6,
+    "value": 2,
+    "topic": "Dinamik Programlama"
+  },
+  {
+    "id": "D00589",
+    "title": "Deney sorusu 589",
+    "duration": 12,
+    "value": 2,
+    "topic": "Dinamik Programlama"
+  },
+  {
+    "id": "D00590",
+    "title": "Deney sorusu 590",
+    "duration": 18,
+    "value": 9,
+    "topic": "Dinamik Programlama"
+  },
+  {
+    "id": "D00591",
+    "title": "Deney sorusu 591",
+    "duration": 18,
+    "value": 1,
+    "topic": "Greedy"
+  },
+  {
+    "id": "D00592",
+    "title": "Deney sorusu 592",
+    "duration": 16,
+    "value": 1,
+    "topic": "Greedy"
+  },
+  {
+    "id": "D00593",
+    "title": "Deney sorusu 593",
+    "duration": 12,
+    "value": 5,
+    "topic": "Diziler"
+  },
+  {
+    "id": "D00594",
+    "title": "Deney sorusu 594",
+    "duration": 12,
+    "value": 2,
+    "topic": "Sıralama"
+  },
+  {
+    "id": "D00595",
+    "title": "Deney sorusu 595",
+    "duration": 8,
+    "value": 2,
+    "topic": "Dinamik Programlama"
+  },
+  {
+    "id": "D00596",
+    "title": "Deney sorusu 596",
+    "duration": 11,
+    "value": 3,
+    "topic": "Diziler"
+  },
+  {
+    "id": "D00597",
+    "title": "Deney sorusu 597",
+    "duration": 12,
+    "value": 9,
+    "topic": "Sıralama"
+  },
+  {
+    "id": "D00598",
+    "title": "Deney sorusu 598",
+    "duration": 6,
+    "value": 8,
+    "topic": "Greedy"
+  },
+  {
+    "id": "D00599",
+    "title": "Deney sorusu 599",
+    "duration": 6,
+    "value": 3,
+    "topic": "Diziler"
+  },
+  {
+    "id": "D00600",
+    "title": "Deney sorusu 600",
+    "duration": 15,
+    "value": 1,
+    "topic": "Sıralama"
+  },
+  {
+    "id": "D00601",
+    "title": "Deney sorusu 601",
+    "duration": 7,
+    "value": 1,
+    "topic": "Arama"
+  },
+  {
+    "id": "D00602",
+    "title": "Deney sorusu 602",
+    "duration": 2,
+    "value": 6,
+    "topic": "Sıralama"
+  },
+  {
+    "id": "D00603",
+    "title": "Deney sorusu 603",
+    "duration": 17,
+    "value": 7,
+    "topic": "Dinamik Programlama"
+  },
+  {
+    "id": "D00604",
+    "title": "Deney sorusu 604",
+    "duration": 16,
+    "value": 5,
+    "topic": "Diziler"
+  },
+  {
+    "id": "D00605",
+    "title": "Deney sorusu 605",
+    "duration": 7,
+    "value": 5,
+    "topic": "Sıralama"
+  },
+  {
+    "id": "D00606",
+    "title": "Deney sorusu 606",
+    "duration": 2,
+    "value": 6,
+    "topic": "Sıralama"
+  },
+  {
+    "id": "D00607",
+    "title": "Deney sorusu 607",
+    "duration": 4,
+    "value": 6,
+    "topic": "Greedy"
+  },
+  {
+    "id": "D00608",
+    "title": "Deney sorusu 608",
+    "duration": 13,
+    "value": 8,
+    "topic": "Greedy"
+  },
+  {
+    "id": "D00609",
+    "title": "Deney sorusu 609",
+    "duration": 11,
+    "value": 3,
+    "topic": "Greedy"
+  },
+  {
+    "id": "D00610",
+    "title": "Deney sorusu 610",
+    "duration": 16,
+    "value": 6,
+    "topic": "Dinamik Programlama"
+  },
+  {
+    "id": "D00611",
+    "title": "Deney sorusu 611",
+    "duration": 9,
+    "value": 2,
+    "topic": "Greedy"
+  },
+  {
+    "id": "D00612",
+    "title": "Deney sorusu 612",
+    "duration": 3,
+    "value": 7,
+    "topic": "Dinamik Programlama"
+  },
+  {
+    "id": "D00613",
+    "title": "Deney sorusu 613",
+    "duration": 6,
+    "value": 9,
+    "topic": "Sıralama"
+  },
+  {
+    "id": "D00614",
+    "title": "Deney sorusu 614",
+    "duration": 11,
+    "value": 2,
+    "topic": "Diziler"
+  },
+  {
+    "id": "D00615",
+    "title": "Deney sorusu 615",
+    "duration": 11,
+    "value": 5,
+    "topic": "Sıralama"
+  },
+  {
+    "id": "D00616",
+    "title": "Deney sorusu 616",
+    "duration": 15,
+    "value": 10,
+    "topic": "Greedy"
+  },
+  {
+    "id": "D00617",
+    "title": "Deney sorusu 617",
+    "duration": 6,
+    "value": 8,
+    "topic": "Sıralama"
+  },
+  {
+    "id": "D00618",
+    "title": "Deney sorusu 618",
+    "duration": 15,
+    "value": 1,
+    "topic": "Sıralama"
+  },
+  {
+    "id": "D00619",
+    "title": "Deney sorusu 619",
+    "duration": 20,
+    "value": 7,
+    "topic": "Sıralama"
+  },
+  {
+    "id": "D00620",
+    "title": "Deney sorusu 620",
+    "duration": 2,
+    "value": 2,
+    "topic": "Greedy"
+  },
+  {
+    "id": "D00621",
+    "title": "Deney sorusu 621",
+    "duration": 12,
+    "value": 9,
+    "topic": "Arama"
+  },
+  {
+    "id": "D00622",
+    "title": "Deney sorusu 622",
+    "duration": 1,
+    "value": 3,
+    "topic": "Dinamik Programlama"
+  },
+  {
+    "id": "D00623",
+    "title": "Deney sorusu 623",
+    "duration": 15,
+    "value": 1,
+    "topic": "Arama"
+  },
+  {
+    "id": "D00624",
+    "title": "Deney sorusu 624",
+    "duration": 3,
+    "value": 4,
+    "topic": "Sıralama"
+  },
+  {
+    "id": "D00625",
+    "title": "Deney sorusu 625",
+    "duration": 12,
+    "value": 7,
+    "topic": "Dinamik Programlama"
+  },
+  {
+    "id": "D00626",
+    "title": "Deney sorusu 626",
+    "duration": 2,
+    "value": 10,
+    "topic": "Arama"
+  },
+  {
+    "id": "D00627",
+    "title": "Deney sorusu 627",
+    "duration": 15,
+    "value": 6,
+    "topic": "Sıralama"
+  },
+  {
+    "id": "D00628",
+    "title": "Deney sorusu 628",
+    "duration": 15,
+    "value": 2,
+    "topic": "Dinamik Programlama"
+  },
+  {
+    "id": "D00629",
+    "title": "Deney sorusu 629",
+    "duration": 5,
+    "value": 9,
+    "topic": "Sıralama"
+  },
+  {
+    "id": "D00630",
+    "title": "Deney sorusu 630",
+    "duration": 13,
+    "value": 6,
+    "topic": "Sıralama"
+  },
+  {
+    "id": "D00631",
+    "title": "Deney sorusu 631",
+    "duration": 8,
+    "value": 2,
+    "topic": "Diziler"
+  },
+  {
+    "id": "D00632",
+    "title": "Deney sorusu 632",
+    "duration": 6,
+    "value": 8,
+    "topic": "Dinamik Programlama"
+  },
+  {
+    "id": "D00633",
+    "title": "Deney sorusu 633",
+    "duration": 13,
+    "value": 9,
+    "topic": "Diziler"
+  },
+  {
+    "id": "D00634",
+    "title": "Deney sorusu 634",
+    "duration": 9,
+    "value": 5,
+    "topic": "Greedy"
+  },
+  {
+    "id": "D00635",
+    "title": "Deney sorusu 635",
+    "duration": 7,
+    "value": 10,
+    "topic": "Sıralama"
+  },
+  {
+    "id": "D00636",
+    "title": "Deney sorusu 636",
+    "duration": 16,
+    "value": 4,
+    "topic": "Diziler"
+  },
+  {
+    "id": "D00637",
+    "title": "Deney sorusu 637",
+    "duration": 5,
+    "value": 2,
+    "topic": "Greedy"
+  },
+  {
+    "id": "D00638",
+    "title": "Deney sorusu 638",
+    "duration": 6,
+    "value": 8,
+    "topic": "Diziler"
+  },
+  {
+    "id": "D00639",
+    "title": "Deney sorusu 639",
+    "duration": 11,
+    "value": 6,
+    "topic": "Diziler"
+  },
+  {
+    "id": "D00640",
+    "title": "Deney sorusu 640",
+    "duration": 18,
+    "value": 9,
+    "topic": "Sıralama"
+  },
+  {
+    "id": "D00641",
+    "title": "Deney sorusu 641",
+    "duration": 10,
+    "value": 3,
+    "topic": "Arama"
+  },
+  {
+    "id": "D00642",
+    "title": "Deney sorusu 642",
+    "duration": 12,
+    "value": 9,
+    "topic": "Arama"
+  },
+  {
+    "id": "D00643",
+    "title": "Deney sorusu 643",
+    "duration": 4,
+    "value": 4,
+    "topic": "Arama"
+  },
+  {
+    "id": "D00644",
+    "title": "Deney sorusu 644",
+    "duration": 8,
+    "value": 8,
+    "topic": "Diziler"
+  },
+  {
+    "id": "D00645",
+    "title": "Deney sorusu 645",
+    "duration": 12,
+    "value": 9,
+    "topic": "Dinamik Programlama"
+  },
+  {
+    "id": "D00646",
+    "title": "Deney sorusu 646",
+    "duration": 12,
+    "value": 8,
+    "topic": "Dinamik Programlama"
+  },
+  {
+    "id": "D00647",
+    "title": "Deney sorusu 647",
+    "duration": 5,
+    "value": 10,
+    "topic": "Diziler"
+  },
+  {
+    "id": "D00648",
+    "title": "Deney sorusu 648",
+    "duration": 3,
+    "value": 5,
+    "topic": "Greedy"
+  },
+  {
+    "id": "D00649",
+    "title": "Deney sorusu 649",
+    "duration": 16,
+    "value": 9,
+    "topic": "Greedy"
+  },
+  {
+    "id": "D00650",
+    "title": "Deney sorusu 650",
+    "duration": 14,
+    "value": 10,
+    "topic": "Diziler"
+  },
+  {
+    "id": "D00651",
+    "title": "Deney sorusu 651",
+    "duration": 5,
+    "value": 6,
+    "topic": "Diziler"
+  },
+  {
+    "id": "D00652",
+    "title": "Deney sorusu 652",
+    "duration": 15,
+    "value": 8,
+    "topic": "Dinamik Programlama"
+  },
+  {
+    "id": "D00653",
+    "title": "Deney sorusu 653",
+    "duration": 12,
+    "value": 3,
+    "topic": "Dinamik Programlama"
+  },
+  {
+    "id": "D00654",
+    "title": "Deney sorusu 654",
+    "duration": 19,
+    "value": 3,
+    "topic": "Arama"
+  },
+  {
+    "id": "D00655",
+    "title": "Deney sorusu 655",
+    "duration": 14,
+    "value": 9,
+    "topic": "Diziler"
+  },
+  {
+    "id": "D00656",
+    "title": "Deney sorusu 656",
+    "duration": 4,
+    "value": 9,
+    "topic": "Arama"
+  },
+  {
+    "id": "D00657",
+    "title": "Deney sorusu 657",
+    "duration": 10,
+    "value": 3,
+    "topic": "Arama"
+  },
+  {
+    "id": "D00658",
+    "title": "Deney sorusu 658",
+    "duration": 11,
+    "value": 4,
+    "topic": "Sıralama"
+  },
+  {
+    "id": "D00659",
+    "title": "Deney sorusu 659",
+    "duration": 17,
+    "value": 5,
+    "topic": "Diziler"
+  },
+  {
+    "id": "D00660",
+    "title": "Deney sorusu 660",
+    "duration": 9,
+    "value": 4,
+    "topic": "Dinamik Programlama"
+  },
+  {
+    "id": "D00661",
+    "title": "Deney sorusu 661",
+    "duration": 9,
+    "value": 3,
+    "topic": "Sıralama"
+  },
+  {
+    "id": "D00662",
+    "title": "Deney sorusu 662",
+    "duration": 20,
+    "value": 9,
+    "topic": "Diziler"
+  },
+  {
+    "id": "D00663",
+    "title": "Deney sorusu 663",
+    "duration": 17,
+    "value": 3,
+    "topic": "Dinamik Programlama"
+  },
+  {
+    "id": "D00664",
+    "title": "Deney sorusu 664",
+    "duration": 19,
+    "value": 3,
+    "topic": "Arama"
+  },
+  {
+    "id": "D00665",
+    "title": "Deney sorusu 665",
+    "duration": 20,
+    "value": 10,
+    "topic": "Sıralama"
+  },
+  {
+    "id": "D00666",
+    "title": "Deney sorusu 666",
+    "duration": 19,
+    "value": 1,
+    "topic": "Diziler"
+  },
+  {
+    "id": "D00667",
+    "title": "Deney sorusu 667",
+    "duration": 3,
+    "value": 1,
+    "topic": "Dinamik Programlama"
+  },
+  {
+    "id": "D00668",
+    "title": "Deney sorusu 668",
+    "duration": 9,
+    "value": 4,
+    "topic": "Dinamik Programlama"
+  },
+  {
+    "id": "D00669",
+    "title": "Deney sorusu 669",
+    "duration": 14,
+    "value": 10,
+    "topic": "Diziler"
+  },
+  {
+    "id": "D00670",
+    "title": "Deney sorusu 670",
+    "duration": 16,
+    "value": 9,
+    "topic": "Sıralama"
+  },
+  {
+    "id": "D00671",
+    "title": "Deney sorusu 671",
+    "duration": 10,
+    "value": 8,
+    "topic": "Arama"
+  },
+  {
+    "id": "D00672",
+    "title": "Deney sorusu 672",
+    "duration": 13,
+    "value": 5,
+    "topic": "Greedy"
+  },
+  {
+    "id": "D00673",
+    "title": "Deney sorusu 673",
+    "duration": 3,
+    "value": 1,
+    "topic": "Arama"
+  },
+  {
+    "id": "D00674",
+    "title": "Deney sorusu 674",
+    "duration": 15,
+    "value": 7,
+    "topic": "Greedy"
+  },
+  {
+    "id": "D00675",
+    "title": "Deney sorusu 675",
+    "duration": 15,
+    "value": 4,
+    "topic": "Sıralama"
+  },
+  {
+    "id": "D00676",
+    "title": "Deney sorusu 676",
+    "duration": 20,
+    "value": 3,
+    "topic": "Sıralama"
+  },
+  {
+    "id": "D00677",
+    "title": "Deney sorusu 677",
+    "duration": 11,
+    "value": 6,
+    "topic": "Greedy"
+  },
+  {
+    "id": "D00678",
+    "title": "Deney sorusu 678",
+    "duration": 5,
+    "value": 6,
+    "topic": "Dinamik Programlama"
+  },
+  {
+    "id": "D00679",
+    "title": "Deney sorusu 679",
+    "duration": 18,
+    "value": 2,
+    "topic": "Sıralama"
+  },
+  {
+    "id": "D00680",
+    "title": "Deney sorusu 680",
+    "duration": 8,
+    "value": 8,
+    "topic": "Diziler"
+  },
+  {
+    "id": "D00681",
+    "title": "Deney sorusu 681",
+    "duration": 9,
+    "value": 8,
+    "topic": "Arama"
+  },
+  {
+    "id": "D00682",
+    "title": "Deney sorusu 682",
+    "duration": 5,
+    "value": 2,
+    "topic": "Diziler"
+  },
+  {
+    "id": "D00683",
+    "title": "Deney sorusu 683",
+    "duration": 10,
+    "value": 7,
+    "topic": "Dinamik Programlama"
+  },
+  {
+    "id": "D00684",
+    "title": "Deney sorusu 684",
+    "duration": 14,
+    "value": 4,
+    "topic": "Arama"
+  },
+  {
+    "id": "D00685",
+    "title": "Deney sorusu 685",
+    "duration": 11,
+    "value": 10,
+    "topic": "Sıralama"
+  },
+  {
+    "id": "D00686",
+    "title": "Deney sorusu 686",
+    "duration": 7,
+    "value": 3,
+    "topic": "Greedy"
+  },
+  {
+    "id": "D00687",
+    "title": "Deney sorusu 687",
+    "duration": 17,
+    "value": 8,
+    "topic": "Greedy"
+  },
+  {
+    "id": "D00688",
+    "title": "Deney sorusu 688",
+    "duration": 10,
+    "value": 8,
+    "topic": "Diziler"
+  },
+  {
+    "id": "D00689",
+    "title": "Deney sorusu 689",
+    "duration": 3,
+    "value": 7,
+    "topic": "Dinamik Programlama"
+  },
+  {
+    "id": "D00690",
+    "title": "Deney sorusu 690",
+    "duration": 15,
+    "value": 4,
+    "topic": "Arama"
+  },
+  {
+    "id": "D00691",
+    "title": "Deney sorusu 691",
+    "duration": 19,
+    "value": 6,
+    "topic": "Diziler"
+  },
+  {
+    "id": "D00692",
+    "title": "Deney sorusu 692",
+    "duration": 2,
+    "value": 5,
+    "topic": "Greedy"
+  },
+  {
+    "id": "D00693",
+    "title": "Deney sorusu 693",
+    "duration": 20,
+    "value": 8,
+    "topic": "Sıralama"
+  },
+  {
+    "id": "D00694",
+    "title": "Deney sorusu 694",
+    "duration": 18,
+    "value": 1,
+    "topic": "Diziler"
+  },
+  {
+    "id": "D00695",
+    "title": "Deney sorusu 695",
+    "duration": 14,
+    "value": 3,
+    "topic": "Sıralama"
+  },
+  {
+    "id": "D00696",
+    "title": "Deney sorusu 696",
+    "duration": 12,
+    "value": 7,
+    "topic": "Sıralama"
+  },
+  {
+    "id": "D00697",
+    "title": "Deney sorusu 697",
+    "duration": 2,
+    "value": 7,
+    "topic": "Diziler"
+  },
+  {
+    "id": "D00698",
+    "title": "Deney sorusu 698",
+    "duration": 19,
+    "value": 9,
+    "topic": "Arama"
+  },
+  {
+    "id": "D00699",
+    "title": "Deney sorusu 699",
+    "duration": 12,
+    "value": 9,
+    "topic": "Sıralama"
+  },
+  {
+    "id": "D00700",
+    "title": "Deney sorusu 700",
+    "duration": 3,
+    "value": 7,
+    "topic": "Dinamik Programlama"
+  },
+  {
+    "id": "D00701",
+    "title": "Deney sorusu 701",
+    "duration": 15,
+    "value": 9,
+    "topic": "Sıralama"
+  },
+  {
+    "id": "D00702",
+    "title": "Deney sorusu 702",
+    "duration": 20,
+    "value": 10,
+    "topic": "Diziler"
+  },
+  {
+    "id": "D00703",
+    "title": "Deney sorusu 703",
+    "duration": 5,
+    "value": 2,
+    "topic": "Greedy"
+  },
+  {
+    "id": "D00704",
+    "title": "Deney sorusu 704",
+    "duration": 12,
+    "value": 6,
+    "topic": "Dinamik Programlama"
+  },
+  {
+    "id": "D00705",
+    "title": "Deney sorusu 705",
+    "duration": 12,
+    "value": 3,
+    "topic": "Arama"
+  },
+  {
+    "id": "D00706",
+    "title": "Deney sorusu 706",
+    "duration": 20,
+    "value": 9,
+    "topic": "Greedy"
+  },
+  {
+    "id": "D00707",
+    "title": "Deney sorusu 707",
+    "duration": 17,
+    "value": 1,
+    "topic": "Diziler"
+  },
+  {
+    "id": "D00708",
+    "title": "Deney sorusu 708",
+    "duration": 2,
+    "value": 3,
+    "topic": "Sıralama"
+  },
+  {
+    "id": "D00709",
+    "title": "Deney sorusu 709",
+    "duration": 16,
+    "value": 9,
+    "topic": "Greedy"
+  },
+  {
+    "id": "D00710",
+    "title": "Deney sorusu 710",
+    "duration": 5,
+    "value": 10,
+    "topic": "Dinamik Programlama"
+  },
+  {
+    "id": "D00711",
+    "title": "Deney sorusu 711",
+    "duration": 5,
+    "value": 6,
+    "topic": "Dinamik Programlama"
+  },
+  {
+    "id": "D00712",
+    "title": "Deney sorusu 712",
+    "duration": 11,
+    "value": 3,
+    "topic": "Greedy"
+  },
+  {
+    "id": "D00713",
+    "title": "Deney sorusu 713",
+    "duration": 20,
+    "value": 5,
+    "topic": "Dinamik Programlama"
+  },
+  {
+    "id": "D00714",
+    "title": "Deney sorusu 714",
+    "duration": 11,
+    "value": 9,
+    "topic": "Dinamik Programlama"
+  },
+  {
+    "id": "D00715",
+    "title": "Deney sorusu 715",
+    "duration": 18,
+    "value": 8,
+    "topic": "Dinamik Programlama"
+  },
+  {
+    "id": "D00716",
+    "title": "Deney sorusu 716",
+    "duration": 10,
+    "value": 8,
+    "topic": "Diziler"
+  },
+  {
+    "id": "D00717",
+    "title": "Deney sorusu 717",
+    "duration": 12,
+    "value": 6,
+    "topic": "Diziler"
+  },
+  {
+    "id": "D00718",
+    "title": "Deney sorusu 718",
+    "duration": 14,
+    "value": 10,
+    "topic": "Sıralama"
+  },
+  {
+    "id": "D00719",
+    "title": "Deney sorusu 719",
+    "duration": 1,
+    "value": 10,
+    "topic": "Greedy"
+  },
+  {
+    "id": "D00720",
+    "title": "Deney sorusu 720",
+    "duration": 9,
+    "value": 10,
+    "topic": "Dinamik Programlama"
+  },
+  {
+    "id": "D00721",
+    "title": "Deney sorusu 721",
+    "duration": 8,
+    "value": 1,
+    "topic": "Dinamik Programlama"
+  },
+  {
+    "id": "D00722",
+    "title": "Deney sorusu 722",
+    "duration": 16,
+    "value": 3,
+    "topic": "Dinamik Programlama"
+  },
+  {
+    "id": "D00723",
+    "title": "Deney sorusu 723",
+    "duration": 20,
+    "value": 7,
+    "topic": "Arama"
+  },
+  {
+    "id": "D00724",
+    "title": "Deney sorusu 724",
+    "duration": 8,
+    "value": 1,
+    "topic": "Dinamik Programlama"
+  },
+  {
+    "id": "D00725",
+    "title": "Deney sorusu 725",
+    "duration": 4,
+    "value": 4,
+    "topic": "Diziler"
+  },
+  {
+    "id": "D00726",
+    "title": "Deney sorusu 726",
+    "duration": 15,
+    "value": 6,
+    "topic": "Greedy"
+  },
+  {
+    "id": "D00727",
+    "title": "Deney sorusu 727",
+    "duration": 5,
+    "value": 7,
+    "topic": "Arama"
+  },
+  {
+    "id": "D00728",
+    "title": "Deney sorusu 728",
+    "duration": 14,
+    "value": 9,
+    "topic": "Dinamik Programlama"
+  },
+  {
+    "id": "D00729",
+    "title": "Deney sorusu 729",
+    "duration": 16,
+    "value": 1,
+    "topic": "Arama"
+  },
+  {
+    "id": "D00730",
+    "title": "Deney sorusu 730",
+    "duration": 17,
+    "value": 4,
+    "topic": "Dinamik Programlama"
+  },
+  {
+    "id": "D00731",
+    "title": "Deney sorusu 731",
+    "duration": 11,
+    "value": 8,
+    "topic": "Dinamik Programlama"
+  },
+  {
+    "id": "D00732",
+    "title": "Deney sorusu 732",
+    "duration": 13,
+    "value": 6,
+    "topic": "Arama"
+  },
+  {
+    "id": "D00733",
+    "title": "Deney sorusu 733",
+    "duration": 15,
+    "value": 9,
+    "topic": "Sıralama"
+  },
+  {
+    "id": "D00734",
+    "title": "Deney sorusu 734",
+    "duration": 18,
+    "value": 6,
+    "topic": "Sıralama"
+  },
+  {
+    "id": "D00735",
+    "title": "Deney sorusu 735",
+    "duration": 20,
+    "value": 8,
+    "topic": "Arama"
+  },
+  {
+    "id": "D00736",
+    "title": "Deney sorusu 736",
+    "duration": 8,
+    "value": 5,
+    "topic": "Dinamik Programlama"
+  },
+  {
+    "id": "D00737",
+    "title": "Deney sorusu 737",
+    "duration": 10,
+    "value": 4,
+    "topic": "Sıralama"
+  },
+  {
+    "id": "D00738",
+    "title": "Deney sorusu 738",
+    "duration": 10,
+    "value": 4,
+    "topic": "Greedy"
+  },
+  {
+    "id": "D00739",
+    "title": "Deney sorusu 739",
+    "duration": 11,
+    "value": 8,
+    "topic": "Sıralama"
+  },
+  {
+    "id": "D00740",
+    "title": "Deney sorusu 740",
+    "duration": 18,
+    "value": 5,
+    "topic": "Sıralama"
+  },
+  {
+    "id": "D00741",
+    "title": "Deney sorusu 741",
+    "duration": 4,
+    "value": 10,
+    "topic": "Dinamik Programlama"
+  },
+  {
+    "id": "D00742",
+    "title": "Deney sorusu 742",
+    "duration": 13,
+    "value": 7,
+    "topic": "Sıralama"
+  },
+  {
+    "id": "D00743",
+    "title": "Deney sorusu 743",
+    "duration": 5,
+    "value": 5,
+    "topic": "Diziler"
+  },
+  {
+    "id": "D00744",
+    "title": "Deney sorusu 744",
+    "duration": 10,
+    "value": 2,
+    "topic": "Sıralama"
+  },
+  {
+    "id": "D00745",
+    "title": "Deney sorusu 745",
+    "duration": 15,
+    "value": 5,
+    "topic": "Greedy"
+  },
+  {
+    "id": "D00746",
+    "title": "Deney sorusu 746",
+    "duration": 7,
+    "value": 4,
+    "topic": "Dinamik Programlama"
+  },
+  {
+    "id": "D00747",
+    "title": "Deney sorusu 747",
+    "duration": 9,
+    "value": 9,
+    "topic": "Sıralama"
+  },
+  {
+    "id": "D00748",
+    "title": "Deney sorusu 748",
+    "duration": 5,
+    "value": 2,
+    "topic": "Dinamik Programlama"
+  },
+  {
+    "id": "D00749",
+    "title": "Deney sorusu 749",
+    "duration": 19,
+    "value": 4,
+    "topic": "Arama"
+  },
+  {
+    "id": "D00750",
+    "title": "Deney sorusu 750",
+    "duration": 2,
+    "value": 9,
+    "topic": "Arama"
+  },
+  {
+    "id": "D00751",
+    "title": "Deney sorusu 751",
+    "duration": 8,
+    "value": 1,
+    "topic": "Diziler"
+  },
+  {
+    "id": "D00752",
+    "title": "Deney sorusu 752",
+    "duration": 14,
+    "value": 6,
+    "topic": "Greedy"
+  },
+  {
+    "id": "D00753",
+    "title": "Deney sorusu 753",
+    "duration": 4,
+    "value": 3,
+    "topic": "Diziler"
+  },
+  {
+    "id": "D00754",
+    "title": "Deney sorusu 754",
+    "duration": 18,
+    "value": 3,
+    "topic": "Greedy"
+  },
+  {
+    "id": "D00755",
+    "title": "Deney sorusu 755",
+    "duration": 16,
+    "value": 8,
+    "topic": "Arama"
+  },
+  {
+    "id": "D00756",
+    "title": "Deney sorusu 756",
+    "duration": 10,
+    "value": 6,
+    "topic": "Sıralama"
+  },
+  {
+    "id": "D00757",
+    "title": "Deney sorusu 757",
+    "duration": 2,
+    "value": 2,
+    "topic": "Dinamik Programlama"
+  },
+  {
+    "id": "D00758",
+    "title": "Deney sorusu 758",
+    "duration": 8,
+    "value": 9,
+    "topic": "Diziler"
+  },
+  {
+    "id": "D00759",
+    "title": "Deney sorusu 759",
+    "duration": 6,
+    "value": 7,
+    "topic": "Arama"
+  },
+  {
+    "id": "D00760",
+    "title": "Deney sorusu 760",
+    "duration": 2,
+    "value": 7,
+    "topic": "Greedy"
+  },
+  {
+    "id": "D00761",
+    "title": "Deney sorusu 761",
+    "duration": 6,
+    "value": 5,
+    "topic": "Diziler"
+  },
+  {
+    "id": "D00762",
+    "title": "Deney sorusu 762",
+    "duration": 1,
+    "value": 5,
+    "topic": "Dinamik Programlama"
+  },
+  {
+    "id": "D00763",
+    "title": "Deney sorusu 763",
+    "duration": 20,
+    "value": 2,
+    "topic": "Sıralama"
+  },
+  {
+    "id": "D00764",
+    "title": "Deney sorusu 764",
+    "duration": 10,
+    "value": 8,
+    "topic": "Dinamik Programlama"
+  },
+  {
+    "id": "D00765",
+    "title": "Deney sorusu 765",
+    "duration": 17,
+    "value": 8,
+    "topic": "Arama"
+  },
+  {
+    "id": "D00766",
+    "title": "Deney sorusu 766",
+    "duration": 17,
+    "value": 8,
+    "topic": "Sıralama"
+  },
+  {
+    "id": "D00767",
+    "title": "Deney sorusu 767",
+    "duration": 7,
+    "value": 2,
+    "topic": "Sıralama"
+  },
+  {
+    "id": "D00768",
+    "title": "Deney sorusu 768",
+    "duration": 6,
+    "value": 8,
+    "topic": "Sıralama"
+  },
+  {
+    "id": "D00769",
+    "title": "Deney sorusu 769",
+    "duration": 6,
+    "value": 1,
+    "topic": "Sıralama"
+  },
+  {
+    "id": "D00770",
+    "title": "Deney sorusu 770",
+    "duration": 10,
+    "value": 10,
+    "topic": "Arama"
+  },
+  {
+    "id": "D00771",
+    "title": "Deney sorusu 771",
+    "duration": 6,
+    "value": 10,
+    "topic": "Greedy"
+  },
+  {
+    "id": "D00772",
+    "title": "Deney sorusu 772",
+    "duration": 14,
+    "value": 9,
+    "topic": "Sıralama"
+  },
+  {
+    "id": "D00773",
+    "title": "Deney sorusu 773",
+    "duration": 3,
+    "value": 7,
+    "topic": "Diziler"
+  },
+  {
+    "id": "D00774",
+    "title": "Deney sorusu 774",
+    "duration": 6,
+    "value": 3,
+    "topic": "Greedy"
+  },
+  {
+    "id": "D00775",
+    "title": "Deney sorusu 775",
+    "duration": 11,
+    "value": 4,
+    "topic": "Diziler"
+  },
+  {
+    "id": "D00776",
+    "title": "Deney sorusu 776",
+    "duration": 9,
+    "value": 7,
+    "topic": "Arama"
+  },
+  {
+    "id": "D00777",
+    "title": "Deney sorusu 777",
+    "duration": 15,
+    "value": 5,
+    "topic": "Sıralama"
+  },
+  {
+    "id": "D00778",
+    "title": "Deney sorusu 778",
+    "duration": 10,
+    "value": 10,
+    "topic": "Dinamik Programlama"
+  },
+  {
+    "id": "D00779",
+    "title": "Deney sorusu 779",
+    "duration": 1,
+    "value": 5,
+    "topic": "Sıralama"
+  },
+  {
+    "id": "D00780",
+    "title": "Deney sorusu 780",
+    "duration": 8,
+    "value": 1,
+    "topic": "Diziler"
+  },
+  {
+    "id": "D00781",
+    "title": "Deney sorusu 781",
+    "duration": 15,
+    "value": 5,
+    "topic": "Arama"
+  },
+  {
+    "id": "D00782",
+    "title": "Deney sorusu 782",
+    "duration": 13,
+    "value": 9,
+    "topic": "Sıralama"
+  },
+  {
+    "id": "D00783",
+    "title": "Deney sorusu 783",
+    "duration": 4,
+    "value": 5,
+    "topic": "Sıralama"
+  },
+  {
+    "id": "D00784",
+    "title": "Deney sorusu 784",
+    "duration": 20,
+    "value": 4,
+    "topic": "Arama"
+  },
+  {
+    "id": "D00785",
+    "title": "Deney sorusu 785",
+    "duration": 5,
+    "value": 8,
+    "topic": "Arama"
+  },
+  {
+    "id": "D00786",
+    "title": "Deney sorusu 786",
+    "duration": 15,
+    "value": 10,
+    "topic": "Sıralama"
+  },
+  {
+    "id": "D00787",
+    "title": "Deney sorusu 787",
+    "duration": 14,
+    "value": 9,
+    "topic": "Greedy"
+  },
+  {
+    "id": "D00788",
+    "title": "Deney sorusu 788",
+    "duration": 18,
+    "value": 4,
+    "topic": "Arama"
+  },
+  {
+    "id": "D00789",
+    "title": "Deney sorusu 789",
+    "duration": 20,
+    "value": 2,
+    "topic": "Dinamik Programlama"
+  },
+  {
+    "id": "D00790",
+    "title": "Deney sorusu 790",
+    "duration": 15,
+    "value": 9,
+    "topic": "Sıralama"
+  },
+  {
+    "id": "D00791",
+    "title": "Deney sorusu 791",
+    "duration": 3,
+    "value": 10,
+    "topic": "Diziler"
+  },
+  {
+    "id": "D00792",
+    "title": "Deney sorusu 792",
+    "duration": 2,
+    "value": 9,
+    "topic": "Dinamik Programlama"
+  },
+  {
+    "id": "D00793",
+    "title": "Deney sorusu 793",
+    "duration": 7,
+    "value": 10,
+    "topic": "Dinamik Programlama"
+  },
+  {
+    "id": "D00794",
+    "title": "Deney sorusu 794",
+    "duration": 5,
+    "value": 3,
+    "topic": "Sıralama"
+  },
+  {
+    "id": "D00795",
+    "title": "Deney sorusu 795",
+    "duration": 17,
+    "value": 8,
+    "topic": "Diziler"
+  },
+  {
+    "id": "D00796",
+    "title": "Deney sorusu 796",
+    "duration": 7,
+    "value": 10,
+    "topic": "Greedy"
+  },
+  {
+    "id": "D00797",
+    "title": "Deney sorusu 797",
+    "duration": 3,
+    "value": 9,
+    "topic": "Greedy"
+  },
+  {
+    "id": "D00798",
+    "title": "Deney sorusu 798",
+    "duration": 2,
+    "value": 8,
+    "topic": "Arama"
+  },
+  {
+    "id": "D00799",
+    "title": "Deney sorusu 799",
+    "duration": 17,
+    "value": 7,
+    "topic": "Greedy"
+  },
+  {
+    "id": "D00800",
+    "title": "Deney sorusu 800",
+    "duration": 19,
+    "value": 1,
+    "topic": "Dinamik Programlama"
+  },
+  {
+    "id": "D00801",
+    "title": "Deney sorusu 801",
+    "duration": 15,
+    "value": 5,
+    "topic": "Diziler"
+  },
+  {
+    "id": "D00802",
+    "title": "Deney sorusu 802",
+    "duration": 13,
+    "value": 5,
+    "topic": "Diziler"
+  },
+  {
+    "id": "D00803",
+    "title": "Deney sorusu 803",
+    "duration": 7,
+    "value": 10,
+    "topic": "Diziler"
+  },
+  {
+    "id": "D00804",
+    "title": "Deney sorusu 804",
+    "duration": 2,
+    "value": 7,
+    "topic": "Sıralama"
+  },
+  {
+    "id": "D00805",
+    "title": "Deney sorusu 805",
+    "duration": 3,
+    "value": 9,
+    "topic": "Diziler"
+  },
+  {
+    "id": "D00806",
+    "title": "Deney sorusu 806",
+    "duration": 3,
+    "value": 8,
+    "topic": "Diziler"
+  },
+  {
+    "id": "D00807",
+    "title": "Deney sorusu 807",
+    "duration": 10,
+    "value": 7,
+    "topic": "Arama"
+  },
+  {
+    "id": "D00808",
+    "title": "Deney sorusu 808",
+    "duration": 5,
+    "value": 7,
+    "topic": "Sıralama"
+  },
+  {
+    "id": "D00809",
+    "title": "Deney sorusu 809",
+    "duration": 13,
+    "value": 8,
+    "topic": "Greedy"
+  },
+  {
+    "id": "D00810",
+    "title": "Deney sorusu 810",
+    "duration": 13,
+    "value": 2,
+    "topic": "Dinamik Programlama"
+  },
+  {
+    "id": "D00811",
+    "title": "Deney sorusu 811",
+    "duration": 5,
+    "value": 6,
+    "topic": "Diziler"
+  },
+  {
+    "id": "D00812",
+    "title": "Deney sorusu 812",
+    "duration": 6,
+    "value": 9,
+    "topic": "Greedy"
+  },
+  {
+    "id": "D00813",
+    "title": "Deney sorusu 813",
+    "duration": 17,
+    "value": 3,
+    "topic": "Arama"
+  },
+  {
+    "id": "D00814",
+    "title": "Deney sorusu 814",
+    "duration": 1,
+    "value": 1,
+    "topic": "Sıralama"
+  },
+  {
+    "id": "D00815",
+    "title": "Deney sorusu 815",
+    "duration": 15,
+    "value": 9,
+    "topic": "Greedy"
+  },
+  {
+    "id": "D00816",
+    "title": "Deney sorusu 816",
+    "duration": 18,
+    "value": 7,
+    "topic": "Arama"
+  },
+  {
+    "id": "D00817",
+    "title": "Deney sorusu 817",
+    "duration": 8,
+    "value": 8,
+    "topic": "Sıralama"
+  },
+  {
+    "id": "D00818",
+    "title": "Deney sorusu 818",
+    "duration": 5,
+    "value": 5,
+    "topic": "Arama"
+  },
+  {
+    "id": "D00819",
+    "title": "Deney sorusu 819",
+    "duration": 4,
+    "value": 1,
+    "topic": "Greedy"
+  },
+  {
+    "id": "D00820",
+    "title": "Deney sorusu 820",
+    "duration": 20,
+    "value": 1,
+    "topic": "Arama"
+  },
+  {
+    "id": "D00821",
+    "title": "Deney sorusu 821",
+    "duration": 7,
+    "value": 2,
+    "topic": "Diziler"
+  },
+  {
+    "id": "D00822",
+    "title": "Deney sorusu 822",
+    "duration": 20,
+    "value": 1,
+    "topic": "Greedy"
+  },
+  {
+    "id": "D00823",
+    "title": "Deney sorusu 823",
+    "duration": 20,
+    "value": 1,
+    "topic": "Arama"
+  },
+  {
+    "id": "D00824",
+    "title": "Deney sorusu 824",
+    "duration": 2,
+    "value": 7,
+    "topic": "Greedy"
+  },
+  {
+    "id": "D00825",
+    "title": "Deney sorusu 825",
+    "duration": 8,
+    "value": 9,
+    "topic": "Arama"
+  },
+  {
+    "id": "D00826",
+    "title": "Deney sorusu 826",
+    "duration": 2,
+    "value": 3,
+    "topic": "Dinamik Programlama"
+  },
+  {
+    "id": "D00827",
+    "title": "Deney sorusu 827",
+    "duration": 10,
+    "value": 4,
+    "topic": "Dinamik Programlama"
+  },
+  {
+    "id": "D00828",
+    "title": "Deney sorusu 828",
+    "duration": 11,
+    "value": 10,
+    "topic": "Dinamik Programlama"
+  },
+  {
+    "id": "D00829",
+    "title": "Deney sorusu 829",
+    "duration": 11,
+    "value": 4,
+    "topic": "Sıralama"
+  },
+  {
+    "id": "D00830",
+    "title": "Deney sorusu 830",
+    "duration": 5,
+    "value": 9,
+    "topic": "Arama"
+  },
+  {
+    "id": "D00831",
+    "title": "Deney sorusu 831",
+    "duration": 14,
+    "value": 5,
+    "topic": "Sıralama"
+  },
+  {
+    "id": "D00832",
+    "title": "Deney sorusu 832",
+    "duration": 2,
+    "value": 9,
+    "topic": "Dinamik Programlama"
+  },
+  {
+    "id": "D00833",
+    "title": "Deney sorusu 833",
+    "duration": 6,
+    "value": 7,
+    "topic": "Dinamik Programlama"
+  },
+  {
+    "id": "D00834",
+    "title": "Deney sorusu 834",
+    "duration": 16,
+    "value": 1,
+    "topic": "Sıralama"
+  },
+  {
+    "id": "D00835",
+    "title": "Deney sorusu 835",
+    "duration": 13,
+    "value": 9,
+    "topic": "Sıralama"
+  },
+  {
+    "id": "D00836",
+    "title": "Deney sorusu 836",
+    "duration": 14,
+    "value": 7,
+    "topic": "Arama"
+  },
+  {
+    "id": "D00837",
+    "title": "Deney sorusu 837",
+    "duration": 10,
+    "value": 7,
+    "topic": "Arama"
+  },
+  {
+    "id": "D00838",
+    "title": "Deney sorusu 838",
+    "duration": 18,
+    "value": 8,
+    "topic": "Arama"
+  },
+  {
+    "id": "D00839",
+    "title": "Deney sorusu 839",
+    "duration": 8,
+    "value": 5,
+    "topic": "Arama"
+  },
+  {
+    "id": "D00840",
+    "title": "Deney sorusu 840",
+    "duration": 15,
+    "value": 1,
+    "topic": "Dinamik Programlama"
+  },
+  {
+    "id": "D00841",
+    "title": "Deney sorusu 841",
+    "duration": 14,
+    "value": 7,
+    "topic": "Dinamik Programlama"
+  },
+  {
+    "id": "D00842",
+    "title": "Deney sorusu 842",
+    "duration": 17,
+    "value": 3,
+    "topic": "Greedy"
+  },
+  {
+    "id": "D00843",
+    "title": "Deney sorusu 843",
+    "duration": 8,
+    "value": 5,
+    "topic": "Arama"
+  },
+  {
+    "id": "D00844",
+    "title": "Deney sorusu 844",
+    "duration": 11,
+    "value": 2,
+    "topic": "Greedy"
+  },
+  {
+    "id": "D00845",
+    "title": "Deney sorusu 845",
+    "duration": 12,
+    "value": 2,
+    "topic": "Dinamik Programlama"
+  },
+  {
+    "id": "D00846",
+    "title": "Deney sorusu 846",
+    "duration": 7,
+    "value": 1,
+    "topic": "Sıralama"
+  },
+  {
+    "id": "D00847",
+    "title": "Deney sorusu 847",
+    "duration": 13,
+    "value": 10,
+    "topic": "Dinamik Programlama"
+  },
+  {
+    "id": "D00848",
+    "title": "Deney sorusu 848",
+    "duration": 2,
+    "value": 2,
+    "topic": "Arama"
+  },
+  {
+    "id": "D00849",
+    "title": "Deney sorusu 849",
+    "duration": 19,
+    "value": 9,
+    "topic": "Arama"
+  },
+  {
+    "id": "D00850",
+    "title": "Deney sorusu 850",
+    "duration": 16,
+    "value": 4,
+    "topic": "Sıralama"
+  },
+  {
+    "id": "D00851",
+    "title": "Deney sorusu 851",
+    "duration": 10,
+    "value": 1,
+    "topic": "Arama"
+  },
+  {
+    "id": "D00852",
+    "title": "Deney sorusu 852",
+    "duration": 7,
+    "value": 2,
+    "topic": "Greedy"
+  },
+  {
+    "id": "D00853",
+    "title": "Deney sorusu 853",
+    "duration": 8,
+    "value": 10,
+    "topic": "Arama"
+  },
+  {
+    "id": "D00854",
+    "title": "Deney sorusu 854",
+    "duration": 13,
+    "value": 4,
+    "topic": "Dinamik Programlama"
+  },
+  {
+    "id": "D00855",
+    "title": "Deney sorusu 855",
+    "duration": 11,
+    "value": 5,
+    "topic": "Greedy"
+  },
+  {
+    "id": "D00856",
+    "title": "Deney sorusu 856",
+    "duration": 15,
+    "value": 9,
+    "topic": "Sıralama"
+  },
+  {
+    "id": "D00857",
+    "title": "Deney sorusu 857",
+    "duration": 10,
+    "value": 5,
+    "topic": "Sıralama"
+  },
+  {
+    "id": "D00858",
+    "title": "Deney sorusu 858",
+    "duration": 17,
+    "value": 8,
+    "topic": "Greedy"
+  },
+  {
+    "id": "D00859",
+    "title": "Deney sorusu 859",
+    "duration": 4,
+    "value": 8,
+    "topic": "Sıralama"
+  },
+  {
+    "id": "D00860",
+    "title": "Deney sorusu 860",
+    "duration": 7,
+    "value": 6,
+    "topic": "Sıralama"
+  },
+  {
+    "id": "D00861",
+    "title": "Deney sorusu 861",
+    "duration": 14,
+    "value": 1,
+    "topic": "Dinamik Programlama"
+  },
+  {
+    "id": "D00862",
+    "title": "Deney sorusu 862",
+    "duration": 8,
+    "value": 3,
+    "topic": "Diziler"
+  },
+  {
+    "id": "D00863",
+    "title": "Deney sorusu 863",
+    "duration": 9,
+    "value": 9,
+    "topic": "Dinamik Programlama"
+  },
+  {
+    "id": "D00864",
+    "title": "Deney sorusu 864",
+    "duration": 19,
+    "value": 7,
+    "topic": "Sıralama"
+  },
+  {
+    "id": "D00865",
+    "title": "Deney sorusu 865",
+    "duration": 5,
+    "value": 4,
+    "topic": "Sıralama"
+  },
+  {
+    "id": "D00866",
+    "title": "Deney sorusu 866",
+    "duration": 8,
+    "value": 7,
+    "topic": "Dinamik Programlama"
+  },
+  {
+    "id": "D00867",
+    "title": "Deney sorusu 867",
+    "duration": 8,
+    "value": 8,
+    "topic": "Dinamik Programlama"
+  },
+  {
+    "id": "D00868",
+    "title": "Deney sorusu 868",
+    "duration": 11,
+    "value": 5,
+    "topic": "Greedy"
+  },
+  {
+    "id": "D00869",
+    "title": "Deney sorusu 869",
+    "duration": 16,
+    "value": 8,
+    "topic": "Arama"
+  },
+  {
+    "id": "D00870",
+    "title": "Deney sorusu 870",
+    "duration": 12,
+    "value": 3,
+    "topic": "Arama"
+  },
+  {
+    "id": "D00871",
+    "title": "Deney sorusu 871",
+    "duration": 18,
+    "value": 8,
+    "topic": "Arama"
+  },
+  {
+    "id": "D00872",
+    "title": "Deney sorusu 872",
+    "duration": 18,
+    "value": 1,
+    "topic": "Dinamik Programlama"
+  },
+  {
+    "id": "D00873",
+    "title": "Deney sorusu 873",
+    "duration": 2,
+    "value": 2,
+    "topic": "Diziler"
+  },
+  {
+    "id": "D00874",
+    "title": "Deney sorusu 874",
+    "duration": 1,
+    "value": 7,
+    "topic": "Arama"
+  },
+  {
+    "id": "D00875",
+    "title": "Deney sorusu 875",
+    "duration": 8,
+    "value": 2,
+    "topic": "Arama"
+  },
+  {
+    "id": "D00876",
+    "title": "Deney sorusu 876",
+    "duration": 1,
+    "value": 4,
+    "topic": "Dinamik Programlama"
+  },
+  {
+    "id": "D00877",
+    "title": "Deney sorusu 877",
+    "duration": 15,
+    "value": 6,
+    "topic": "Diziler"
+  },
+  {
+    "id": "D00878",
+    "title": "Deney sorusu 878",
+    "duration": 20,
+    "value": 10,
+    "topic": "Greedy"
+  },
+  {
+    "id": "D00879",
+    "title": "Deney sorusu 879",
+    "duration": 16,
+    "value": 1,
+    "topic": "Diziler"
+  },
+  {
+    "id": "D00880",
+    "title": "Deney sorusu 880",
+    "duration": 18,
+    "value": 9,
+    "topic": "Greedy"
+  },
+  {
+    "id": "D00881",
+    "title": "Deney sorusu 881",
+    "duration": 1,
+    "value": 1,
+    "topic": "Dinamik Programlama"
+  },
+  {
+    "id": "D00882",
+    "title": "Deney sorusu 882",
+    "duration": 9,
+    "value": 9,
+    "topic": "Sıralama"
+  },
+  {
+    "id": "D00883",
+    "title": "Deney sorusu 883",
+    "duration": 1,
+    "value": 9,
+    "topic": "Greedy"
+  },
+  {
+    "id": "D00884",
+    "title": "Deney sorusu 884",
+    "duration": 6,
+    "value": 2,
+    "topic": "Diziler"
+  },
+  {
+    "id": "D00885",
+    "title": "Deney sorusu 885",
+    "duration": 17,
+    "value": 3,
+    "topic": "Arama"
+  },
+  {
+    "id": "D00886",
+    "title": "Deney sorusu 886",
+    "duration": 7,
+    "value": 10,
+    "topic": "Dinamik Programlama"
+  },
+  {
+    "id": "D00887",
+    "title": "Deney sorusu 887",
+    "duration": 9,
+    "value": 6,
+    "topic": "Sıralama"
+  },
+  {
+    "id": "D00888",
+    "title": "Deney sorusu 888",
+    "duration": 13,
+    "value": 2,
+    "topic": "Sıralama"
+  },
+  {
+    "id": "D00889",
+    "title": "Deney sorusu 889",
+    "duration": 13,
+    "value": 8,
+    "topic": "Dinamik Programlama"
+  },
+  {
+    "id": "D00890",
+    "title": "Deney sorusu 890",
+    "duration": 8,
+    "value": 4,
+    "topic": "Sıralama"
+  },
+  {
+    "id": "D00891",
+    "title": "Deney sorusu 891",
+    "duration": 3,
+    "value": 1,
+    "topic": "Diziler"
+  },
+  {
+    "id": "D00892",
+    "title": "Deney sorusu 892",
+    "duration": 13,
+    "value": 7,
+    "topic": "Greedy"
+  },
+  {
+    "id": "D00893",
+    "title": "Deney sorusu 893",
+    "duration": 18,
+    "value": 8,
+    "topic": "Diziler"
+  },
+  {
+    "id": "D00894",
+    "title": "Deney sorusu 894",
+    "duration": 1,
+    "value": 3,
+    "topic": "Diziler"
+  },
+  {
+    "id": "D00895",
+    "title": "Deney sorusu 895",
+    "duration": 16,
+    "value": 7,
+    "topic": "Sıralama"
+  },
+  {
+    "id": "D00896",
+    "title": "Deney sorusu 896",
+    "duration": 19,
+    "value": 2,
+    "topic": "Dinamik Programlama"
+  },
+  {
+    "id": "D00897",
+    "title": "Deney sorusu 897",
+    "duration": 2,
+    "value": 4,
+    "topic": "Arama"
+  },
+  {
+    "id": "D00898",
+    "title": "Deney sorusu 898",
+    "duration": 19,
+    "value": 8,
+    "topic": "Sıralama"
+  },
+  {
+    "id": "D00899",
+    "title": "Deney sorusu 899",
+    "duration": 2,
+    "value": 2,
+    "topic": "Sıralama"
+  },
+  {
+    "id": "D00900",
+    "title": "Deney sorusu 900",
+    "duration": 18,
+    "value": 10,
+    "topic": "Diziler"
+  },
+  {
+    "id": "D00901",
+    "title": "Deney sorusu 901",
+    "duration": 6,
+    "value": 6,
+    "topic": "Diziler"
+  },
+  {
+    "id": "D00902",
+    "title": "Deney sorusu 902",
+    "duration": 7,
+    "value": 10,
+    "topic": "Arama"
+  },
+  {
+    "id": "D00903",
+    "title": "Deney sorusu 903",
+    "duration": 13,
+    "value": 2,
+    "topic": "Sıralama"
+  },
+  {
+    "id": "D00904",
+    "title": "Deney sorusu 904",
+    "duration": 6,
+    "value": 10,
+    "topic": "Arama"
+  },
+  {
+    "id": "D00905",
+    "title": "Deney sorusu 905",
+    "duration": 19,
+    "value": 7,
+    "topic": "Dinamik Programlama"
+  },
+  {
+    "id": "D00906",
+    "title": "Deney sorusu 906",
+    "duration": 11,
+    "value": 7,
+    "topic": "Arama"
+  },
+  {
+    "id": "D00907",
+    "title": "Deney sorusu 907",
+    "duration": 3,
+    "value": 9,
+    "topic": "Sıralama"
+  },
+  {
+    "id": "D00908",
+    "title": "Deney sorusu 908",
+    "duration": 2,
+    "value": 2,
+    "topic": "Greedy"
+  },
+  {
+    "id": "D00909",
+    "title": "Deney sorusu 909",
+    "duration": 8,
+    "value": 2,
+    "topic": "Sıralama"
+  },
+  {
+    "id": "D00910",
+    "title": "Deney sorusu 910",
+    "duration": 20,
+    "value": 10,
+    "topic": "Dinamik Programlama"
+  },
+  {
+    "id": "D00911",
+    "title": "Deney sorusu 911",
+    "duration": 13,
+    "value": 6,
+    "topic": "Diziler"
+  },
+  {
+    "id": "D00912",
+    "title": "Deney sorusu 912",
+    "duration": 9,
+    "value": 8,
+    "topic": "Greedy"
+  },
+  {
+    "id": "D00913",
+    "title": "Deney sorusu 913",
+    "duration": 8,
+    "value": 6,
+    "topic": "Dinamik Programlama"
+  },
+  {
+    "id": "D00914",
+    "title": "Deney sorusu 914",
+    "duration": 13,
+    "value": 7,
+    "topic": "Arama"
+  },
+  {
+    "id": "D00915",
+    "title": "Deney sorusu 915",
+    "duration": 19,
+    "value": 7,
+    "topic": "Diziler"
+  },
+  {
+    "id": "D00916",
+    "title": "Deney sorusu 916",
+    "duration": 20,
+    "value": 5,
+    "topic": "Arama"
+  },
+  {
+    "id": "D00917",
+    "title": "Deney sorusu 917",
+    "duration": 3,
+    "value": 2,
+    "topic": "Sıralama"
+  },
+  {
+    "id": "D00918",
+    "title": "Deney sorusu 918",
+    "duration": 5,
+    "value": 7,
+    "topic": "Arama"
+  },
+  {
+    "id": "D00919",
+    "title": "Deney sorusu 919",
+    "duration": 13,
+    "value": 6,
+    "topic": "Sıralama"
+  },
+  {
+    "id": "D00920",
+    "title": "Deney sorusu 920",
+    "duration": 4,
+    "value": 2,
+    "topic": "Diziler"
+  },
+  {
+    "id": "D00921",
+    "title": "Deney sorusu 921",
+    "duration": 10,
+    "value": 8,
+    "topic": "Sıralama"
+  },
+  {
+    "id": "D00922",
+    "title": "Deney sorusu 922",
+    "duration": 9,
+    "value": 2,
+    "topic": "Arama"
+  },
+  {
+    "id": "D00923",
+    "title": "Deney sorusu 923",
+    "duration": 3,
+    "value": 3,
+    "topic": "Greedy"
+  },
+  {
+    "id": "D00924",
+    "title": "Deney sorusu 924",
+    "duration": 15,
+    "value": 9,
+    "topic": "Dinamik Programlama"
+  },
+  {
+    "id": "D00925",
+    "title": "Deney sorusu 925",
+    "duration": 17,
+    "value": 7,
+    "topic": "Diziler"
+  },
+  {
+    "id": "D00926",
+    "title": "Deney sorusu 926",
+    "duration": 1,
+    "value": 2,
+    "topic": "Sıralama"
+  },
+  {
+    "id": "D00927",
+    "title": "Deney sorusu 927",
+    "duration": 18,
+    "value": 2,
+    "topic": "Dinamik Programlama"
+  },
+  {
+    "id": "D00928",
+    "title": "Deney sorusu 928",
+    "duration": 20,
+    "value": 6,
+    "topic": "Greedy"
+  },
+  {
+    "id": "D00929",
+    "title": "Deney sorusu 929",
+    "duration": 1,
+    "value": 5,
+    "topic": "Greedy"
+  },
+  {
+    "id": "D00930",
+    "title": "Deney sorusu 930",
+    "duration": 13,
+    "value": 2,
+    "topic": "Dinamik Programlama"
+  },
+  {
+    "id": "D00931",
+    "title": "Deney sorusu 931",
+    "duration": 8,
+    "value": 10,
+    "topic": "Dinamik Programlama"
+  },
+  {
+    "id": "D00932",
+    "title": "Deney sorusu 932",
+    "duration": 6,
+    "value": 7,
+    "topic": "Arama"
+  },
+  {
+    "id": "D00933",
+    "title": "Deney sorusu 933",
+    "duration": 5,
+    "value": 5,
+    "topic": "Sıralama"
+  },
+  {
+    "id": "D00934",
+    "title": "Deney sorusu 934",
+    "duration": 9,
+    "value": 8,
+    "topic": "Arama"
+  },
+  {
+    "id": "D00935",
+    "title": "Deney sorusu 935",
+    "duration": 3,
+    "value": 3,
+    "topic": "Greedy"
+  },
+  {
+    "id": "D00936",
+    "title": "Deney sorusu 936",
+    "duration": 9,
+    "value": 7,
+    "topic": "Sıralama"
+  },
+  {
+    "id": "D00937",
+    "title": "Deney sorusu 937",
+    "duration": 16,
+    "value": 2,
+    "topic": "Sıralama"
+  },
+  {
+    "id": "D00938",
+    "title": "Deney sorusu 938",
+    "duration": 9,
+    "value": 4,
+    "topic": "Greedy"
+  },
+  {
+    "id": "D00939",
+    "title": "Deney sorusu 939",
+    "duration": 20,
+    "value": 10,
+    "topic": "Arama"
+  },
+  {
+    "id": "D00940",
+    "title": "Deney sorusu 940",
+    "duration": 15,
+    "value": 2,
+    "topic": "Arama"
+  },
+  {
+    "id": "D00941",
+    "title": "Deney sorusu 941",
+    "duration": 10,
+    "value": 1,
+    "topic": "Greedy"
+  },
+  {
+    "id": "D00942",
+    "title": "Deney sorusu 942",
+    "duration": 11,
+    "value": 10,
+    "topic": "Greedy"
+  },
+  {
+    "id": "D00943",
+    "title": "Deney sorusu 943",
+    "duration": 11,
+    "value": 8,
+    "topic": "Sıralama"
+  },
+  {
+    "id": "D00944",
+    "title": "Deney sorusu 944",
+    "duration": 14,
+    "value": 10,
+    "topic": "Arama"
+  },
+  {
+    "id": "D00945",
+    "title": "Deney sorusu 945",
+    "duration": 10,
+    "value": 6,
+    "topic": "Dinamik Programlama"
+  },
+  {
+    "id": "D00946",
+    "title": "Deney sorusu 946",
+    "duration": 7,
+    "value": 8,
+    "topic": "Sıralama"
+  },
+  {
+    "id": "D00947",
+    "title": "Deney sorusu 947",
+    "duration": 6,
+    "value": 7,
+    "topic": "Sıralama"
+  },
+  {
+    "id": "D00948",
+    "title": "Deney sorusu 948",
+    "duration": 10,
+    "value": 8,
+    "topic": "Dinamik Programlama"
+  },
+  {
+    "id": "D00949",
+    "title": "Deney sorusu 949",
+    "duration": 8,
+    "value": 6,
+    "topic": "Greedy"
+  },
+  {
+    "id": "D00950",
+    "title": "Deney sorusu 950",
+    "duration": 9,
+    "value": 7,
+    "topic": "Sıralama"
+  },
+  {
+    "id": "D00951",
+    "title": "Deney sorusu 951",
+    "duration": 4,
+    "value": 10,
+    "topic": "Arama"
+  },
+  {
+    "id": "D00952",
+    "title": "Deney sorusu 952",
+    "duration": 19,
+    "value": 9,
+    "topic": "Arama"
+  },
+  {
+    "id": "D00953",
+    "title": "Deney sorusu 953",
+    "duration": 18,
+    "value": 1,
+    "topic": "Greedy"
+  },
+  {
+    "id": "D00954",
+    "title": "Deney sorusu 954",
+    "duration": 7,
+    "value": 8,
+    "topic": "Sıralama"
+  },
+  {
+    "id": "D00955",
+    "title": "Deney sorusu 955",
+    "duration": 3,
+    "value": 7,
+    "topic": "Greedy"
+  },
+  {
+    "id": "D00956",
+    "title": "Deney sorusu 956",
+    "duration": 5,
+    "value": 5,
+    "topic": "Arama"
+  },
+  {
+    "id": "D00957",
+    "title": "Deney sorusu 957",
+    "duration": 9,
+    "value": 3,
+    "topic": "Greedy"
+  },
+  {
+    "id": "D00958",
+    "title": "Deney sorusu 958",
+    "duration": 13,
+    "value": 2,
+    "topic": "Greedy"
+  },
+  {
+    "id": "D00959",
+    "title": "Deney sorusu 959",
+    "duration": 20,
+    "value": 8,
+    "topic": "Dinamik Programlama"
+  },
+  {
+    "id": "D00960",
+    "title": "Deney sorusu 960",
+    "duration": 13,
+    "value": 9,
+    "topic": "Dinamik Programlama"
+  },
+  {
+    "id": "D00961",
+    "title": "Deney sorusu 961",
+    "duration": 14,
+    "value": 9,
+    "topic": "Diziler"
+  },
+  {
+    "id": "D00962",
+    "title": "Deney sorusu 962",
+    "duration": 12,
+    "value": 9,
+    "topic": "Dinamik Programlama"
+  },
+  {
+    "id": "D00963",
+    "title": "Deney sorusu 963",
+    "duration": 3,
+    "value": 2,
+    "topic": "Arama"
+  },
+  {
+    "id": "D00964",
+    "title": "Deney sorusu 964",
+    "duration": 12,
+    "value": 3,
+    "topic": "Dinamik Programlama"
+  },
+  {
+    "id": "D00965",
+    "title": "Deney sorusu 965",
+    "duration": 2,
+    "value": 10,
+    "topic": "Greedy"
+  },
+  {
+    "id": "D00966",
+    "title": "Deney sorusu 966",
+    "duration": 11,
+    "value": 7,
+    "topic": "Diziler"
+  },
+  {
+    "id": "D00967",
+    "title": "Deney sorusu 967",
+    "duration": 1,
+    "value": 2,
+    "topic": "Sıralama"
+  },
+  {
+    "id": "D00968",
+    "title": "Deney sorusu 968",
+    "duration": 8,
+    "value": 9,
+    "topic": "Dinamik Programlama"
+  },
+  {
+    "id": "D00969",
+    "title": "Deney sorusu 969",
+    "duration": 18,
+    "value": 10,
+    "topic": "Dinamik Programlama"
+  },
+  {
+    "id": "D00970",
+    "title": "Deney sorusu 970",
+    "duration": 8,
+    "value": 8,
+    "topic": "Sıralama"
+  },
+  {
+    "id": "D00971",
+    "title": "Deney sorusu 971",
+    "duration": 13,
+    "value": 8,
+    "topic": "Dinamik Programlama"
+  },
+  {
+    "id": "D00972",
+    "title": "Deney sorusu 972",
+    "duration": 17,
+    "value": 3,
+    "topic": "Sıralama"
+  },
+  {
+    "id": "D00973",
+    "title": "Deney sorusu 973",
+    "duration": 1,
+    "value": 8,
+    "topic": "Diziler"
+  },
+  {
+    "id": "D00974",
+    "title": "Deney sorusu 974",
+    "duration": 10,
+    "value": 7,
+    "topic": "Diziler"
+  },
+  {
+    "id": "D00975",
+    "title": "Deney sorusu 975",
+    "duration": 4,
+    "value": 3,
+    "topic": "Sıralama"
+  },
+  {
+    "id": "D00976",
+    "title": "Deney sorusu 976",
+    "duration": 10,
+    "value": 6,
+    "topic": "Greedy"
+  },
+  {
+    "id": "D00977",
+    "title": "Deney sorusu 977",
+    "duration": 7,
+    "value": 9,
+    "topic": "Greedy"
+  },
+  {
+    "id": "D00978",
+    "title": "Deney sorusu 978",
+    "duration": 12,
+    "value": 8,
+    "topic": "Diziler"
+  },
+  {
+    "id": "D00979",
+    "title": "Deney sorusu 979",
+    "duration": 15,
+    "value": 8,
+    "topic": "Sıralama"
+  },
+  {
+    "id": "D00980",
+    "title": "Deney sorusu 980",
+    "duration": 3,
+    "value": 5,
+    "topic": "Diziler"
+  },
+  {
+    "id": "D00981",
+    "title": "Deney sorusu 981",
+    "duration": 4,
+    "value": 1,
+    "topic": "Sıralama"
+  },
+  {
+    "id": "D00982",
+    "title": "Deney sorusu 982",
+    "duration": 4,
+    "value": 3,
+    "topic": "Arama"
+  },
+  {
+    "id": "D00983",
+    "title": "Deney sorusu 983",
+    "duration": 17,
+    "value": 3,
+    "topic": "Dinamik Programlama"
+  },
+  {
+    "id": "D00984",
+    "title": "Deney sorusu 984",
+    "duration": 6,
+    "value": 6,
+    "topic": "Dinamik Programlama"
+  },
+  {
+    "id": "D00985",
+    "title": "Deney sorusu 985",
+    "duration": 14,
+    "value": 8,
+    "topic": "Arama"
+  },
+  {
+    "id": "D00986",
+    "title": "Deney sorusu 986",
+    "duration": 13,
+    "value": 3,
+    "topic": "Arama"
+  },
+  {
+    "id": "D00987",
+    "title": "Deney sorusu 987",
+    "duration": 14,
+    "value": 7,
+    "topic": "Diziler"
+  },
+  {
+    "id": "D00988",
+    "title": "Deney sorusu 988",
+    "duration": 20,
+    "value": 4,
+    "topic": "Greedy"
+  },
+  {
+    "id": "D00989",
+    "title": "Deney sorusu 989",
+    "duration": 19,
+    "value": 7,
+    "topic": "Greedy"
+  },
+  {
+    "id": "D00990",
+    "title": "Deney sorusu 990",
+    "duration": 1,
+    "value": 4,
+    "topic": "Arama"
+  },
+  {
+    "id": "D00991",
+    "title": "Deney sorusu 991",
+    "duration": 9,
+    "value": 2,
+    "topic": "Dinamik Programlama"
+  },
+  {
+    "id": "D00992",
+    "title": "Deney sorusu 992",
+    "duration": 4,
+    "value": 9,
+    "topic": "Arama"
+  },
+  {
+    "id": "D00993",
+    "title": "Deney sorusu 993",
+    "duration": 12,
+    "value": 6,
+    "topic": "Arama"
+  },
+  {
+    "id": "D00994",
+    "title": "Deney sorusu 994",
+    "duration": 15,
+    "value": 2,
+    "topic": "Sıralama"
+  },
+  {
+    "id": "D00995",
+    "title": "Deney sorusu 995",
+    "duration": 16,
+    "value": 9,
+    "topic": "Sıralama"
+  },
+  {
+    "id": "D00996",
+    "title": "Deney sorusu 996",
+    "duration": 20,
+    "value": 7,
+    "topic": "Dinamik Programlama"
+  },
+  {
+    "id": "D00997",
+    "title": "Deney sorusu 997",
+    "duration": 13,
+    "value": 10,
+    "topic": "Diziler"
+  },
+  {
+    "id": "D00998",
+    "title": "Deney sorusu 998",
+    "duration": 12,
+    "value": 6,
+    "topic": "Greedy"
+  },
+  {
+    "id": "D00999",
+    "title": "Deney sorusu 999",
+    "duration": 20,
+    "value": 3,
+    "topic": "Sıralama"
+  },
+  {
+    "id": "D01000",
+    "title": "Deney sorusu 1000",
+    "duration": 20,
+    "value": 10,
+    "topic": "Diziler"
+  }
+]
