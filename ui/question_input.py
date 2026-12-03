@@ -65,9 +65,8 @@ def render_question_input(database: Database, user_id: int) -> tuple[list[Questi
                 st.success(f"{identifier} soru havuzuna kaydedildi.")
 
     st.subheader(f"Soru havuzu ({len(questions)} soru)")
-    st.caption("Sorular hesabınıza bağlı olarak PostgreSQL veritabanında saklanır.")
     if questions:
-        st.dataframe(
+        st.table(
             [
                 {
                     "Kimlik": question.id,

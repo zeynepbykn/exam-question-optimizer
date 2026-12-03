@@ -31,7 +31,7 @@ class QuestionInputTests(PostgreSQLTestCase):
         self.assertEqual(question.duration, 5)
         self.assertEqual(question.value, 8)
         self.assertEqual(question.topic, "Diziler")
-        self.assertEqual(self.app.dataframe[0].value.iloc[0]["Kimlik"], "S01")
+        self.assertEqual(self.app.table[0].value.iloc[0]["Kimlik"], "S01")
 
     def test_rejects_blank_required_fields(self):
         for field in ("identifier", "title", "topic"):
@@ -77,7 +77,7 @@ class QuestionInputTests(PostgreSQLTestCase):
         self.app.button[-1].click().run()
 
         self.assertFalse(self.app.exception)
-        self.assertEqual(self.app.dataframe[0].value.iloc[0]["Kimlik"], "S01")
+        self.assertEqual(self.app.table[0].value.iloc[0]["Kimlik"], "S01")
 
     def test_new_session_only_shows_logged_in_users_questions(self):
         self.fill_question()
@@ -92,5 +92,5 @@ class QuestionInputTests(PostgreSQLTestCase):
         other_app.button[-1].click().run()
 
         self.assertFalse(other_app.exception)
-        self.assertEqual(len(other_app.dataframe), 0)
+        self.assertEqual(len(other_app.table), 0)
         self.assertEqual(self.database.list_questions(other_user.id), [])

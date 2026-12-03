@@ -17,6 +17,15 @@ def load_database(connection_string: str) -> Database:
 
 def main() -> None:
     st.set_page_config(page_title="Sınav Sorusu Optimize Edici", page_icon="📚")
+    st.markdown(
+        """
+        <style>
+        [data-testid="stMainMenu"],
+        [data-testid="stAppDeployButton"] { display: none; }
+        </style>
+        """,
+        unsafe_allow_html=True,
+    )
     st.title("Sınav Sorusu Optimize Edici")
     connection_string = os.environ.get("DATABASE_URL")
     if not connection_string:
