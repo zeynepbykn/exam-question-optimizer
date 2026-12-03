@@ -1,14 +1,12 @@
 import streamlit as st
 
+from database import Database, DuplicateQuestion
 from models import Question
 
 
-def render_question_input() -> tuple[list[Question], int]:
+def render_question_input(database: Database, user_id: int) -> tuple[list[Question], int]:
     """Soru havuzunu ve sınav süresini giriş ekranından alır."""
-    if "questions" not in st.session_state:
-        st.session_state.questions = []
-
-    questions: list[Question] = st.session_state.questions
+    questions = database.list_questions(user_id)
     time_limit = st.number_input(
         "Sınav süresi (dakika)", min_value=0, value=60, step=1, key="time_limit"
     )
@@ -57,11 +55,17 @@ def render_question_input() -> tuple[list[Question], int]:
         elif duration < 1 or not 1 <= value <= 10:
             st.error("Çözüm süresi en az 1 dakika, eğitsel değer 1–10 arasında olmalı.")
         else:
-            questions.append(Question(identifier, title, duration, value, topic))
-            st.success(f"{identifier} soru havuzuna eklendi.")
+            question = Question(identifier, title, duration, value, topic)
+            try:
+                database.add_question(user_id, question)
+            except DuplicateQuestion as error:
+                st.error(str(error))
+            else:
+                questions = database.list_questions(user_id)
+                st.success(f"{identifier} soru havuzuna kaydedildi.")
 
     st.subheader(f"Soru havuzu ({len(questions)} soru)")
-    st.caption("Eklediğiniz sorular bu açık oturumda tutulur.")
+    st.caption("Sorular hesabınıza bağlı olarak PostgreSQL veritabanında saklanır.")
     if questions:
         st.dataframe(
             [

@@ -228,6 +228,9 @@ Gerçek soru havuzunun eğitsel değerlendirmesi 4+3+3 ölçeğine dayanır.
 |---|---|
 | Python | Algoritmaların geliştirilmesi |
 | Streamlit | Kullanıcı arayüzü |
+| PostgreSQL | Kullanıcı hesapları ve kalıcı soru havuzları |
+| Psycopg | Python ile PostgreSQL bağlantısı |
+| Argon2id | Kullanıcı parolalarının güvenli özetlenmesi |
 | Pandas | Veri ve deney tabloları |
 | Matplotlib | Deney grafikleri |
 | time | Çalışma süresi ölçümü |
@@ -333,25 +336,69 @@ exam-question-optimizer/
 
 ## ⚙️ Kurulum ve Çalıştırma
 
-Python 3.10 veya üzeri ile proje klasöründe aşağıdaki komutları çalıştırın.
+Python 3.10 veya üzeri ve çalışan bir PostgreSQL sunucusu gerekir.
+Proje klasöründe Python ortamını hazırlayın.
 
 ```shell
 python -m venv .venv
 .venv\Scripts\python -m pip install -r requirements.txt
+```
+
+Yeni kurulumda PostgreSQL yöneticisiyle uygulamaya ait bir kullanıcı ve veritabanı oluşturun.
+Bu komutlar PostgreSQL'in `bin` klasörü PATH üzerindeyken çalıştırılabilir.
+`createuser` uygulamanın veritabanı parolasını etkileşimli olarak sorar.
+
+```shell
+createuser --host 127.0.0.1 --username postgres --login --no-superuser --no-createdb --no-createrole --pwprompt exam_optimizer_app
+createdb --host 127.0.0.1 --username postgres --owner exam_optimizer_app --encoding UTF8 --template template0 exam_question_optimizer
+```
+
+`.streamlit/secrets.toml.example` dosyasını `.streamlit/secrets.toml` olarak
+kopyalayın ve içindeki PostgreSQL uygulama parolasını ayarlayın. Bu yerel
+dosya Git tarafından dışlanır. Bağlantı, alternatif olarak `DATABASE_URL`
+ortam değişkeniyle verilebilir. Ortam değişkeni varsa önceliklidir.
+Uygulama ilk bağlantıda tablolarını oluşturur.
+
+```shell
 .venv\Scripts\python -m streamlit run app.py
 ```
 
-İlk arayüz sürümünde sınav süresi belirlenebilir, sorular eklenebilir ve
-oluşturulan soru havuzu görüntülenebilir. Soru kimliği, soru metni ve konu
-zorunludur. Soru kimliği havuzda benzersiz olmalıdır. Çözüm süresi pozitif
-tam sayı, eğitsel değer 1–10 arasında tam sayı olmalıdır. Sınav süresi sıfır
-olabilir. Sorular açık Streamlit oturumunda tutulur. Yeni bir oturum
-başlatıldığında yeniden girilmelidir. Algoritma sonuç ekranı sonraki
-entegrasyon aşamasında eklenecektir.
+Kullanıcı giriş ekranındaki **Kayıt ol** seçeneğiyle hesap oluşturabilir.
+Kullanıcı adı 3–40 karakterdir ve a–z, 0–9, alt çizgi içerebilir. Kullanıcı
+adlarında büyük-küçük harf farkı gözetilmez. Parolalar 8–128 karakterdir ve
+veritabanında Argon2id özetiyle saklanır. Girişten sonra kullanıcı kendi
+sorularını ekleyip listeleyebilir. Çıkış yapıldığında oturum bilgileri
+temizlenir. Sayfa yenilendiğinde yeniden giriş gerekebilir. Sorular yeniden
+girişte PostgreSQL'den yüklenir ve uygulamanın kapanmasından etkilenmez.
+Veritabanı bu kurulumda uygulamayı çalıştıran bilgisayarda bulunur.
+
+Soru kimliği, soru metni ve konu zorunludur. Soru kimliği her kullanıcının
+kendi havuzunda benzersizdir. Çözüm süresi pozitif tam sayı, eğitsel değer
+1–10 arasında tam sayı olmalıdır. Sınav süresi sıfır olabilir. Örnek JSON
+havuzları deney dosyaları olarak durur. Kullanıcı soruları PostgreSQL'deki
+`questions`, hesaplar `app_users` tablosunda tutulur. Algoritma sonuç ekranı
+sonraki entegrasyon aşamasında eklenecektir.
 
 Doğruluk testleri için aşağıdaki komutu kullanın.
 
 ```shell
+.venv\Scripts\python -m unittest discover -s tests -v
+```
+
+Veritabanı ve giriş ekranı testleri için ayrı bir test veritabanı oluşturup
+bağlantısını `TEST_DATABASE_URL` ortam değişkenine verin. Bu ayar yoksa bu
+testler atlanır, algoritma ve parola testleri çalışır. Testler yalnızca
+kendi oluşturdukları geçici hesapları ve bu hesapların sorularını temizler.
+
+```shell
+createdb --host 127.0.0.1 --username postgres --owner exam_optimizer_app --encoding UTF8 --template template0 exam_question_optimizer_test
+```
+
+PowerShell'de test bağlantısını belirledikten sonra aynı test komutunu
+çalıştırabilirsiniz. Bağlantı bilgisini kod veya commit içinde saklamayın.
+
+```powershell
+$env:TEST_DATABASE_URL = "host=127.0.0.1 port=5432 dbname=exam_question_optimizer_test user=exam_optimizer_app password='POSTGRESQL_UYGULAMA_PAROLASI'"
 .venv\Scripts\python -m unittest discover -s tests -v
 ```
 
