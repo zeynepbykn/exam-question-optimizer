@@ -333,10 +333,27 @@ exam-question-optimizer/
 
 ## ⚙️ Kurulum ve Çalıştırma
 
-Proje şu anda geliştirme aşamasındadır.
+Python 3.10 veya üzeri ile proje klasöründe aşağıdaki komutları çalıştırın.
 
-Kurulum ve çalıştırma talimatları, uygulamanın ilk
-çalışan sürümü tamamlandığında eklenecektir.
+```shell
+python -m venv .venv
+.venv\Scripts\python -m pip install -r requirements.txt
+.venv\Scripts\python -m streamlit run app.py
+```
+
+İlk arayüz sürümünde sınav süresi belirlenebilir, sorular eklenebilir ve
+oluşturulan soru havuzu görüntülenebilir. Soru kimliği, soru metni ve konu
+zorunludur. Soru kimliği havuzda benzersiz olmalıdır. Çözüm süresi pozitif
+tam sayı, eğitsel değer 1–10 arasında tam sayı olmalıdır. Sınav süresi sıfır
+olabilir. Sorular açık Streamlit oturumunda tutulur. Yeni bir oturum
+başlatıldığında yeniden girilmelidir. Algoritma sonuç ekranı sonraki
+entegrasyon aşamasında eklenecektir.
+
+Doğruluk testleri için aşağıdaki komutu kullanın.
+
+```shell
+.venv\Scripts\python -m unittest discover -s tests -v
+```
 
 ## 📌 Proje Durumu
 
