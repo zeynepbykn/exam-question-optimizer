@@ -9,7 +9,7 @@ def render_question_table(result: SelectionResult) -> None:
         st.info("Bu süre sınırında soru seçilmedi.")
         return
 
-    # Kısa bilgileri öne, uzun soru metnini son sütuna yerleştir.
+    # Her seçilen soruyu sade tablonun bir satırına dönüştür.
     rows = [
         {
             "Kimlik": question.id,
@@ -21,14 +21,7 @@ def render_question_table(result: SelectionResult) -> None:
         for question in result.selected_questions
     ]
 
-    st.dataframe(
-        rows,
-        hide_index=True,
-        width="stretch",
-        column_config={
-            "Soru metni": st.column_config.TextColumn(width="large"),
-        },
-    )
+    st.table(rows, hide_index=True)
 
 
 def render_results(
@@ -43,7 +36,7 @@ def render_results(
     knapsack_value = knapsack_result.total_value
     value_gap = abs(knapsack_value - greedy_value)
 
-    # Özet her süre değişiminde algoritmaların güncel sonucundan üretilir.
+    # Özeti çalıştırılan karşılaştırmanın sonuçlarından oluştur.
     if greedy_value == knapsack_value:
         st.write(
             f"**{time_limit} dakika** sınırında iki yöntem de "
@@ -56,7 +49,7 @@ def render_results(
             f"Aradaki fark **{value_gap} puan**."
         )
 
-    # Grafik yalnızca eğitsel değeri karşılaştırır.
+    # Grafik iki algoritmanın toplam eğitsel değerini gösterir.
     st.subheader("Toplam eğitsel değer")
     st.bar_chart(
         {
@@ -69,7 +62,7 @@ def render_results(
         height=180,
     )
 
-    # Süre ve soru sayısı bilgilerini daha az yer kaplayan bir tabloda göster.
+    # Süre ve soru sayısı bilgilerini sade bir tabloda karşılaştır.
     comparison_rows = []
     for name, result in (
         ("Greedy", greedy_result),
@@ -85,9 +78,9 @@ def render_results(
         )
 
     st.subheader("Süre ve soru sayısı")
-    st.dataframe(comparison_rows, hide_index=True, width="stretch")
+    st.table(comparison_rows, hide_index=True)
 
-    # İki dar tablo yerine her soru listesine sayfa genişliğini ver.
+    # Her algoritmanın seçtiği soruları ayrı sekmede göster.
     st.subheader("Seçilen sorular")
     greedy_tab, knapsack_tab = st.tabs(["Greedy", "0/1 Knapsack"])
 
