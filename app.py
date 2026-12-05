@@ -7,6 +7,9 @@ from database import Database
 from ui.login import render_login
 from ui.question_input import render_question_input
 
+from algorithms.greedy import greedy
+from algorithms.knapsack import knapsack
+from ui.results import render_results
 
 @st.cache_resource
 def load_database(connection_string: str) -> Database:
@@ -39,7 +42,14 @@ def main() -> None:
         database = load_database(connection_string)
         user = render_login(database)
         if user is not None:
-            render_question_input(database, user.id)
+            # Kullanıcının soru havuzunu ve seçtiği sınav süresini al.
+            questions, time_limit = render_question_input(database, user.id)
+
+            # Aynı girdilerle iki algoritmayı çalıştır ve sonuçları göster.
+            if st.button("Algoritmaları karşılaştır"):
+                greedy_result = greedy(questions, time_limit)
+                knapsack_result = knapsack(questions, time_limit)
+                render_results(greedy_result, knapsack_result, time_limit)
     except psycopg.Error:
         st.error("Veritabanına ulaşılamadı veya işlem tamamlanamadı. Lütfen tekrar deneyin.")
 
