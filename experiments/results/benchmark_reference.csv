@@ -1,0 +1,7 @@
+question_count,time_limit_minutes,seed,algorithm,runtime_repeats,median_runtime_ms,peak_python_memory_kib,total_educational_value,used_exam_minutes,python_version,platform
+100,60,42,Greedy,5,0.117711,1.781,150,59,3.12.16,Linux-6.18.64-x86_64-with-glibc2.41
+100,60,42,0/1 Knapsack,5,0.735310,50.672,151,60,3.12.16,Linux-6.18.64-x86_64-with-glibc2.41
+1000,60,42,Greedy,5,1.518036,16.844,344,60,3.12.16,Linux-6.18.64-x86_64-with-glibc2.41
+1000,60,42,0/1 Knapsack,5,7.862103,548.527,344,60,3.12.16,Linux-6.18.64-x86_64-with-glibc2.41
+5000,60,42,Greedy,5,12.907882,81.984,556,60,3.12.16,Linux-6.18.64-x86_64-with-glibc2.41
+5000,60,42,0/1 Knapsack,5,46.475353,2767.543,556,60,3.12.16,Linux-6.18.64-x86_64-with-glibc2.41
