@@ -29,15 +29,20 @@ def question_table(questions: list[Question]) -> None:
 def render_question_pool(questions: list[Question], user_id: int) -> None:
     st.subheader(f"Soru havuzum ({len(questions)} soru)")
     chosen = selected_questions(questions, user_id)
+    total_column, course_count_column, chosen_column = st.columns(3)
+    total_column.metric("Havuzumdaki sorular", len(questions))
+    course_count_column.metric("Ders sayısı", len({q.course_code for q in questions if q.course_code}))
+    chosen_column.metric("Karşılaştırmaya eklenen", len(chosen))
     if not questions:
         st.info("Kendi havuzunuzu oluşturmak için Soru ekle menüsünden soru kaydedin.")
         return
 
     courses = sorted({q.course_code or "Belirtilmedi" for q in questions})
     topics = sorted({q.topic for q in questions})
-    course = st.selectbox("Ders kodu", ["Tümü"] + courses, key="pool_course")
-    topic = st.selectbox("Konu", ["Tümü"] + topics, key="pool_topic")
-    search = st.text_input("Sorularda ara", key="pool_search").strip().casefold()
+    course_column, topic_column, search_column = st.columns([1, 1, 2])
+    course = course_column.selectbox("Ders kodu", ["Tümü"] + courses, key="pool_course")
+    topic = topic_column.selectbox("Konu", ["Tümü"] + topics, key="pool_topic")
+    search = search_column.text_input("Sorularda ara", key="pool_search", placeholder="Soru metninde ara…").strip().casefold()
     visible = [q for q in questions
                if (course == "Tümü" or (q.course_code or "Belirtilmedi") == course)
                and (topic == "Tümü" or q.topic == topic)

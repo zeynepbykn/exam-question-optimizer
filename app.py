@@ -11,6 +11,7 @@ from ui.question_pool import render_question_pool, selected_questions, question_
 from algorithms.greedy import greedy
 from algorithms.knapsack import knapsack
 from ui.results import render_results
+from ui.theme import render_header
 
 @st.cache_resource
 def load_database(connection_string: str) -> Database:
@@ -21,17 +22,8 @@ def load_database(connection_string: str) -> Database:
 
 
 def main() -> None:
-    st.set_page_config(page_title="Sınav Sorusu Optimize Edici", page_icon="📚")
-    st.markdown(
-        """
-        <style>
-        [data-testid="stMainMenu"],
-        [data-testid="stAppDeployButton"] { display: none; }
-        </style>
-        """,
-        unsafe_allow_html=True,
-    )
-    st.title("Sınav Sorusu Optimize Edici")
+    st.set_page_config(page_title="Sınav Sorusu Optimize Edici", page_icon="📚", layout="wide")
+    render_header()
     connection_string = os.environ.get("DATABASE_URL")
     if not connection_string:
         try:
