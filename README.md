@@ -380,12 +380,18 @@ birden fazla soru eklenebilir. Çözüm süresi pozitif tam sayı, eğitsel değ
 havuzları deney dosyaları olarak durur. Kullanıcı soruları PostgreSQL'deki
 `questions`, hesaplar `app_users` tablosunda tutulur.
 
-Her hesap yalnızca kendi soru havuzunu görür. Kullanıcı soru giriş formuyla
-yeni soru kaydedebilir veya daha önce kaydettiği soruları havuzun altındaki
-seçim alanından işaretleyebilir. İki algoritma yalnız işaretlenen aday
+Sol menüde **Soru ekle**, **Soru havuzum** ve **Karşılaştır** sayfaları bulunur.
+Her hesap yalnızca kendi soru havuzunu görür. Soru ekle sayfasında yeni soru
+kaydedilir. Soru havuzum sayfasında ders kodu ve konu filtreleriyle veya
+soru metninde aramayla kayıtlar daraltılır ve aday sorular işaretlenir.
+Filtrelerin dışında kalan seçimler de korunur. Seçimleri temizle düğmesi
+yalnız aday seçimini sıfırlar, soruları silmez. Karşılaştır sayfasında aday
+listesi ve sınav süresi gösterilir. İki algoritma yalnız işaretlenen aday
 sorularla çalışır. Seçilmeyen sorular veritabanında kalır. Hiç soru
 işaretlenmemişse karşılaştırma düğmesi kapalıdır. Aday seçimi oturuma aittir;
-soru kayıtları kalıcıdır. Ortak havuzdan otomatik soru yüklenmez.
+soru kayıtları kalıcıdır. Menü geçişlerinde aday seçimi ve sınav süresi
+korunur, çıkış yapıldığında oturum seçimleri temizlenir. Ortak havuzdan
+otomatik soru yüklenmez.
 
 İlk çalıştırmada mevcut `questions` tablosuna `course_code` alanı eklenir.
 Eski sorular silinmez; ders kodları bilinmediği için ekranda “Belirtilmedi”

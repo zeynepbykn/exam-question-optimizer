@@ -6,12 +6,8 @@ from database import Database, DuplicateQuestion
 from models import Question
 
 
-def render_question_input(database: Database, user_id: int) -> tuple[list[Question], int]:
-    """Soru havuzunu ve sınav süresini giriş ekranından alır."""
-    questions = database.list_questions(user_id)
-    time_limit = st.number_input(
-        "Sınav süresi (dakika)", min_value=0, value=60, step=1, key="time_limit"
-    )
+def render_question_input(database: Database, user_id: int) -> None:
+    """Kullanıcının kendi havuzuna yeni soru eklemesini sağlar."""
 
     st.subheader("Soru ekle")
     with st.form("question_form"):
@@ -61,40 +57,4 @@ def render_question_input(database: Database, user_id: int) -> tuple[list[Questi
             except DuplicateQuestion as error:
                 st.error(str(error))
             else:
-                questions = database.list_questions(user_id)
                 st.success("Soru kendi havuzunuza kaydedildi.")
-
-    st.subheader(f"Soru havuzu ({len(questions)} soru)")
-    if questions:
-        st.table(
-            [
-                {
-                    "Ders kodu": question.course_code or "Belirtilmedi",
-                    "Soru metni": question.title,
-                    "Süre (dakika)": question.duration,
-                    "Eğitsel değer": question.value,
-                    "Konu": question.topic,
-                }
-                for question in questions
-            ],
-            hide_index=True,
-        )
-    else:
-        st.info("Soru havuzunu oluşturmak için yukarıdaki formdan bir soru ekleyin.")
-
-    questions_by_id = {question.id: question for question in questions}
-    selected_ids = st.multiselect(
-        "Karşılaştırmaya dahil edilecek sorular",
-        options=list(questions_by_id),
-        format_func=lambda identifier: (
-            f"{questions_by_id[identifier].course_code or 'Ders kodu yok'} — "
-            f"{questions_by_id[identifier].title} "
-            f"({questions_by_id[identifier].duration} dk, "
-            f"değer {questions_by_id[identifier].value})"
-        ),
-        key=f"selected_question_ids_{user_id}",
-    )
-    st.caption(f"Karşılaştırma için {len(selected_ids)} soru seçildi.")
-    if questions and not selected_ids:
-        st.info("Karşılaştırmak için kendi havuzunuzdan soru seçin.")
-    return [questions_by_id[identifier] for identifier in selected_ids], time_limit
