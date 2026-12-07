@@ -91,7 +91,6 @@ def render_experiments(user_id: int) -> None:
         "ile ölçülür; tüm uygulamanın RAM tüketimi değildir. "
         "Bunlar bu sunucuda yapılan yeni ölçümlerdir. Değerlerin eşit çıkması normaldir."
     )
-    st.caption(f"Python {rows[0]['python_version']} — {rows[0]['platform']}")
     output = StringIO()
     writer = csv.DictWriter(output, fieldnames=list(rows[0]))
     writer.writeheader()
