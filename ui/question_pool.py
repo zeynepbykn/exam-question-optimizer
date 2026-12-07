@@ -56,6 +56,25 @@ def render_question_pool(questions: list[Question], user_id: int) -> None:
             identifiers.remove(identifier)
         st.session_state[draft_key] = identifiers
 
+    st.caption(
+        f"{len(st.session_state[draft_key])} soru işaretli. "
+        "Filtre dışındaki işaretlemeler de korunur."
+    )
+    add_column, clear_column = st.columns([3, 2])
+    if add_column.button("Seçilenleri karşılaştırmaya ekle", type="primary"):
+        st.session_state[saved_key] = list(st.session_state[draft_key])
+        st.session_state[f"selection_applied_{user_id}"] = True
+        st.rerun()
+    st.caption(f"Karşılaştırma için {len(st.session_state[saved_key])} soru eklendi.")
+    if st.session_state.pop(f"selection_applied_{user_id}", False):
+        st.success("Karşılaştırma seçiminiz güncellendi. Karşılaştır menüsüne geçebilirsiniz.")
+    if set(st.session_state[draft_key]) != set(st.session_state[saved_key]):
+        st.info("İşaretlemeleri değiştirdiniz. Karşılaştırmada kullanmak için ekle düğmesine basın.")
+    if clear_column.button("Seçimleri temizle"):
+        st.session_state[saved_key] = []
+        st.session_state[draft_key] = []
+        st.rerun()
+
     if not visible:
         st.info("Bu filtrelerle eşleşen soru bulunamadı.")
     for question in visible:
@@ -70,21 +89,3 @@ def render_question_pool(questions: list[Question], user_id: int) -> None:
                 f"{question.course_code or 'Ders kodu belirtilmedi'} · {question.topic} · "
                 f"{question.duration} dakika · Eğitsel değer: {question.value}"
             )
-
-    st.caption(
-        f"{len(st.session_state[draft_key])} soru işaretli. "
-        "Filtre dışındaki işaretlemeler de korunur."
-    )
-    if st.button("Seçilenleri karşılaştırmaya ekle", type="primary"):
-        st.session_state[saved_key] = list(st.session_state[draft_key])
-        st.session_state[f"selection_applied_{user_id}"] = True
-        st.rerun()
-    st.caption(f"Karşılaştırma için {len(st.session_state[saved_key])} soru eklendi.")
-    if st.session_state.pop(f"selection_applied_{user_id}", False):
-        st.success("Karşılaştırma seçiminiz güncellendi. Karşılaştır menüsüne geçebilirsiniz.")
-    if set(st.session_state[draft_key]) != set(st.session_state[saved_key]):
-        st.info("İşaretlemeleri değiştirdiniz. Karşılaştırmada kullanmak için ekle düğmesine basın.")
-    if st.button("Seçimleri temizle"):
-        st.session_state[saved_key] = []
-        st.session_state[draft_key] = []
-        st.rerun()
