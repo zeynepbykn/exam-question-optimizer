@@ -1,3 +1,5 @@
+from uuid import uuid4
+
 import streamlit as st
 
 from database import Database, DuplicateQuestion
@@ -13,9 +15,9 @@ def render_question_input(database: Database, user_id: int) -> tuple[list[Questi
 
     st.subheader("Soru ekle")
     with st.form("question_form"):
-        identifier_column, topic_column = st.columns(2)
-        identifier = identifier_column.text_input(
-            "Soru kimliği", placeholder="S01", key="question_id"
+        course_column, topic_column = st.columns(2)
+        course_code = course_column.text_input(
+            "Ders kodu", placeholder="BMT317", key="question_course_code"
         )
         topic = topic_column.text_input(
             "Konu", placeholder="Diziler", key="question_topic"
@@ -44,32 +46,30 @@ def render_question_input(database: Database, user_id: int) -> tuple[list[Questi
         submitted = st.form_submit_button("Soruyu ekle", type="primary")
 
     if submitted:
-        identifier = identifier.strip()
+        course_code = course_code.strip().upper()
         title = title.strip()
         topic = topic.strip()
 
-        if not identifier or not title or not topic:
-            st.error("Soru kimliği, soru metni ve konu alanlarını doldurun.")
-        elif any(question.id == identifier for question in questions):
-            st.error("Bu soru kimliği zaten kullanılıyor. Farklı bir kimlik girin.")
+        if not course_code or not title or not topic:
+            st.error("Ders kodu, soru metni ve konu alanlarını doldurun.")
         elif duration < 1 or not 1 <= value <= 10:
             st.error("Çözüm süresi en az 1 dakika, eğitsel değer 1–10 arasında olmalı.")
         else:
-            question = Question(identifier, title, duration, value, topic)
+            question = Question(uuid4().hex, title, duration, value, topic, course_code)
             try:
                 database.add_question(user_id, question)
             except DuplicateQuestion as error:
                 st.error(str(error))
             else:
                 questions = database.list_questions(user_id)
-                st.success(f"{identifier} soru havuzuna kaydedildi.")
+                st.success("Soru kendi havuzunuza kaydedildi.")
 
     st.subheader(f"Soru havuzu ({len(questions)} soru)")
     if questions:
         st.table(
             [
                 {
-                    "Kimlik": question.id,
+                    "Ders kodu": question.course_code or "Belirtilmedi",
                     "Soru metni": question.title,
                     "Süre (dakika)": question.duration,
                     "Eğitsel değer": question.value,
@@ -82,4 +82,19 @@ def render_question_input(database: Database, user_id: int) -> tuple[list[Questi
     else:
         st.info("Soru havuzunu oluşturmak için yukarıdaki formdan bir soru ekleyin.")
 
-    return questions, time_limit
+    questions_by_id = {question.id: question for question in questions}
+    selected_ids = st.multiselect(
+        "Karşılaştırmaya dahil edilecek sorular",
+        options=list(questions_by_id),
+        format_func=lambda identifier: (
+            f"{questions_by_id[identifier].course_code or 'Ders kodu yok'} — "
+            f"{questions_by_id[identifier].title} "
+            f"({questions_by_id[identifier].duration} dk, "
+            f"değer {questions_by_id[identifier].value})"
+        ),
+        key=f"selected_question_ids_{user_id}",
+    )
+    st.caption(f"Karşılaştırma için {len(selected_ids)} soru seçildi.")
+    if questions and not selected_ids:
+        st.info("Karşılaştırmak için kendi havuzunuzdan soru seçin.")
+    return [questions_by_id[identifier] for identifier in selected_ids], time_limit

@@ -13,6 +13,7 @@ from ui.results import render_results
 
 @st.cache_resource
 def load_database(connection_string: str) -> Database:
+    """Ders kodu alanı dahil mevcut veritabanı yapısını hazırla."""
     database = Database(connection_string)
     database.initialize()
     return database
@@ -46,7 +47,7 @@ def main() -> None:
             questions, time_limit = render_question_input(database, user.id)
 
             # Aynı girdilerle iki algoritmayı çalıştır ve sonuçları göster.
-            if st.button("Algoritmaları karşılaştır"):
+            if st.button("Algoritmaları karşılaştır", disabled=not questions):
                 greedy_result = greedy(questions, time_limit)
                 knapsack_result = knapsack(questions, time_limit)
                 render_results(greedy_result, knapsack_result, time_limit)

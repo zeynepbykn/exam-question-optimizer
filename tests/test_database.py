@@ -8,6 +8,14 @@ from tests.postgres_support import PostgreSQLTestCase
 
 
 class DatabaseTests(PostgreSQLTestCase):
+    def test_course_code_and_legacy_questions_survive_initialization(self):
+        legacy = Question("S01", "Eski soru", 5, 8, "Diziler")
+        current = Question("S02", "Yeni soru", 6, 9, "Sıralama", "BMT317")
+        self.database.add_question(self.user.id, legacy)
+        self.database.add_question(self.user.id, current)
+        self.database.initialize()
+        self.assertEqual(self.database.list_questions(self.user.id), [legacy, current])
+
     def test_duration_accepts_streamlit_integer_range(self):
         question = Question("S01", "Soru", 2**53 - 1, 8, "Diziler")
         self.database.add_question(self.user.id, question)

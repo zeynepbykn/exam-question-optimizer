@@ -42,6 +42,7 @@ Her soru aşağıdaki özelliklere sahiptir:
 | Duration | Tahmini çözüm süresi (dakika) |
 | Value | Eğitsel değer |
 | Topic | Sorunun ait olduğu konu |
+| Course code | Sorunun ait olduğu dersin kodu, örneğin BMT317 |
 
 Kullanıcı tarafından belirlenen sınav süresi aşılmadan,
 toplam eğitsel değeri maksimum yapan bir soru paketinin
@@ -372,12 +373,25 @@ temizlenir. Sayfa yenilendiğinde yeniden giriş gerekebilir. Sorular yeniden
 girişte PostgreSQL'den yüklenir ve uygulamanın kapanmasından etkilenmez.
 Veritabanı bu kurulumda uygulamayı çalıştıran bilgisayarda bulunur.
 
-Soru kimliği, soru metni ve konu zorunludur. Soru kimliği her kullanıcının
-kendi havuzunda benzersizdir. Çözüm süresi pozitif tam sayı, eğitsel değer
+Yeni soru girişinde ders kodu, soru metni ve konu zorunludur. Soru kimliği
+UUID ile otomatik oluşturulur ve giriş ekranında istenmez. Aynı ders koduyla
+birden fazla soru eklenebilir. Çözüm süresi pozitif tam sayı, eğitsel değer
 1–10 arasında tam sayı olmalıdır. Sınav süresi sıfır olabilir. Örnek JSON
 havuzları deney dosyaları olarak durur. Kullanıcı soruları PostgreSQL'deki
-`questions`, hesaplar `app_users` tablosunda tutulur. Algoritma sonuç ekranı
-sonraki entegrasyon aşamasında eklenecektir.
+`questions`, hesaplar `app_users` tablosunda tutulur.
+
+Her hesap yalnızca kendi soru havuzunu görür. Kullanıcı soru giriş formuyla
+yeni soru kaydedebilir veya daha önce kaydettiği soruları havuzun altındaki
+seçim alanından işaretleyebilir. İki algoritma yalnız işaretlenen aday
+sorularla çalışır. Seçilmeyen sorular veritabanında kalır. Hiç soru
+işaretlenmemişse karşılaştırma düğmesi kapalıdır. Aday seçimi oturuma aittir;
+soru kayıtları kalıcıdır. Ortak havuzdan otomatik soru yüklenmez.
+
+İlk çalıştırmada mevcut `questions` tablosuna `course_code` alanı eklenir.
+Eski sorular silinmez; ders kodları bilinmediği için ekranda “Belirtilmedi”
+görünür. `Question.course_code` varsayılan olarak boş metindir. Böylece beş
+alanla oluşturulan eski soru nesneleri, JSON havuzları ve benchmark kodu
+çalışmaya devam eder. Ders kodu algoritmaların seçim hesabını değiştirmez.
 
 Doğruluk testleri için aşağıdaki komutu kullanın.
 

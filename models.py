@@ -14,6 +14,7 @@ class Question:
     duration: int
     value: int
     topic: str
+    course_code: str = ""
 
 
 @dataclass
