@@ -12,6 +12,7 @@ from algorithms.greedy import greedy
 from algorithms.knapsack import knapsack
 from ui.results import render_results
 from ui.theme import render_header
+from ui.experiments import render_experiments
 
 @st.cache_resource
 def load_database(connection_string: str) -> Database:
@@ -48,6 +49,13 @@ def main() -> None:
                 render_question_pool(questions, user.id)
             else:
                 st.subheader("Karşılaştır")
+                source = st.radio(
+                    "Karşılaştırma kaynağı", ["Kendi sorularım", "Hazır deney paketleri"],
+                    horizontal=True, key="comparison_source",
+                )
+                if source == "Hazır deney paketleri":
+                    render_experiments(user.id)
+                    return
                 if chosen:
                     question_table(chosen)
                 else:

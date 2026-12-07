@@ -397,6 +397,20 @@ soru kayıtları kalıcıdır. Menü geçişlerinde aday seçimi ve sınav süre
 korunur, çıkış yapıldığında oturum seçimleri temizlenir. Ortak havuzdan
 otomatik soru yüklenmez.
 
+Karşılaştır sayfasındaki **Hazır deney paketleri** seçeneği 100, 1.000 veya
+10.000 yapay soruyla ölçüm yapar. Paketler `seed=42` ile mevcut veri üretim
+kodundan her çalıştırmada aynı şekilde oluşturulur; PostgreSQL'e yazılmaz.
+İki algoritma aynı havuzu ve sınav sınırını kullanır. Deney ekranında süre
+sınırı, büyük DP tablolarını sınırlamak için 0–180 dakikadır.
+Beş çağrının ortanca çalışma süresi ve ayrı çağrıdaki `tracemalloc` tepe
+Python belleği gösterilir. Bellek izlemesi süre tekrarlarında kapalıdır.
+Toplam değerler, değer farkı, optimalden yüzde sapma ve seçilen paketler
+birlikte gösterilir. Güncel Python sürümü ve işletim sistemi kaydedilir.
+Ölçüm yeniden çalıştırılmadan girdi değişirse önceki sonuçlar gösterilmez.
+Sonuçlar oturumda saklanır ve CSV olarak indirilebilir. Bu yeni ölçümler
+rapordaki Linux referans CSV'sini değiştirmez. Performans paketlerinde
+değerlerin eşit olması Greedy'nin her girdide optimal olduğunu göstermez.
+
 İlk çalıştırmada mevcut `questions` tablosuna `course_code` alanı eklenir.
 Eski sorular silinmez; ders kodları bilinmediği için ekranda “Belirtilmedi”
 görünür. `Question.course_code` varsayılan olarak boş metindir. Böylece beş
