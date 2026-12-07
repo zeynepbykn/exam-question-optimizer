@@ -42,32 +42,49 @@ def render_question_pool(questions: list[Question], user_id: int) -> None:
                if (course == "Tümü" or (q.course_code or "Belirtilmedi") == course)
                and (topic == "Tümü" or q.topic == topic)
                and (not search or search in q.title.casefold())]
-    if visible:
-        question_table(visible)
-    else:
-        st.info("Bu filtrelerle eşleşen soru bulunamadı.")
-
-    visible_by_id = {q.id: q for q in visible}
     saved_key = f"chosen_questions_{user_id}"
-    widget_key = f"_pool_selection_{user_id}"
-    # Widget başka menüde çizilmese de asıl seçim ayrı bir oturum anahtarında kalır.
-    st.session_state[widget_key] = [q.id for q in chosen if q.id in visible_by_id]
+    draft_key = f"question_draft_{user_id}"
+    available = {q.id for q in questions}
+    draft = st.session_state.get(draft_key, [q.id for q in chosen])
+    st.session_state[draft_key] = [item for item in draft if item in available]
 
-    def save_selection():
-        hidden = [item for item in st.session_state[saved_key] if item not in visible_by_id]
-        st.session_state[saved_key] = hidden + list(st.session_state[widget_key])
+    def remember_check(identifier, widget_key):
+        identifiers = list(st.session_state[draft_key])
+        if st.session_state[widget_key] and identifier not in identifiers:
+            identifiers.append(identifier)
+        elif not st.session_state[widget_key] and identifier in identifiers:
+            identifiers.remove(identifier)
+        st.session_state[draft_key] = identifiers
 
-    st.multiselect(
-        "Karşılaştırmaya dahil edilecek sorular",
-        options=list(visible_by_id),
-        format_func=lambda item: (
-            f"{visible_by_id[item].course_code or 'Ders kodu yok'} — "
-            f"{visible_by_id[item].title} ({visible_by_id[item].duration} dk)"
-        ),
-        key=widget_key,
-        on_change=save_selection,
+    if not visible:
+        st.info("Bu filtrelerle eşleşen soru bulunamadı.")
+    for question in visible:
+        widget_key = f"_question_check_{user_id}_{question.id}"
+        st.session_state[widget_key] = question.id in st.session_state[draft_key]
+        with st.container(border=True):
+            st.checkbox(
+                question.title, key=widget_key, on_change=remember_check,
+                args=(question.id, widget_key),
+            )
+            st.caption(
+                f"{question.course_code or 'Ders kodu belirtilmedi'} · {question.topic} · "
+                f"{question.duration} dakika · Eğitsel değer: {question.value}"
+            )
+
+    st.caption(
+        f"{len(st.session_state[draft_key])} soru işaretli. "
+        "Filtre dışındaki işaretlemeler de korunur."
     )
-    st.caption(f"Toplam {len(st.session_state[saved_key])} soru seçildi. Filtre dışındaki seçimler korunur.")
+    if st.button("Seçilenleri karşılaştırmaya ekle", type="primary"):
+        st.session_state[saved_key] = list(st.session_state[draft_key])
+        st.session_state[f"selection_applied_{user_id}"] = True
+        st.rerun()
+    st.caption(f"Karşılaştırma için {len(st.session_state[saved_key])} soru eklendi.")
+    if st.session_state.pop(f"selection_applied_{user_id}", False):
+        st.success("Karşılaştırma seçiminiz güncellendi. Karşılaştır menüsüne geçebilirsiniz.")
+    if set(st.session_state[draft_key]) != set(st.session_state[saved_key]):
+        st.info("İşaretlemeleri değiştirdiniz. Karşılaştırmada kullanmak için ekle düğmesine basın.")
     if st.button("Seçimleri temizle"):
         st.session_state[saved_key] = []
+        st.session_state[draft_key] = []
         st.rerun()

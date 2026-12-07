@@ -43,6 +43,13 @@ class QuestionInputTests(PostgreSQLTestCase):
         self.assertFalse(self.app.exception)
         return self.database.list_questions(self.user.id)[-1]
 
+    def check_question(self, identifier, value=True):
+        self.app.checkbox(key=f"_question_check_{self.user.id}_{identifier}").set_value(value).run()
+        self.assertFalse(self.app.exception)
+
+    def apply_selection(self):
+        self.click_button(self.app, "Seçilenleri karşılaştırmaya ekle")
+
     def test_adds_question_and_displays_it_only_in_pool(self):
         question = self.add(" En büyük sayıyı bulun. ", " bmt317 ")
         self.assertEqual(question.course_code, "BMT317")
@@ -53,7 +60,8 @@ class QuestionInputTests(PostgreSQLTestCase):
         self.assertEqual(len(self.app.table), 0)
         self.go("Soru havuzum")
         self.assertEqual(len(self.app.text_area), 0)
-        self.assertEqual(self.app.table[0].value.iloc[0]["Ders kodu"], "BMT317")
+        self.assertIn("BMT317", " ".join(c.value for c in self.app.caption))
+        self.assertEqual(self.app.checkbox[0].label, question.title)
 
     def test_rejects_blank_required_fields(self):
         for field in ("course_code", "title", "topic"):
@@ -73,7 +81,8 @@ class QuestionInputTests(PostgreSQLTestCase):
     def test_selection_and_duration_survive_all_menu_changes(self):
         question = self.add()
         self.go("Soru havuzum")
-        self.app.multiselect[0].select(question.id).run()
+        self.check_question(question.id)
+        self.apply_selection()
         self.go("Karşılaştır")
         self.assertEqual(len(self.app.multiselect), 0)
         self.app.number_input(key="time_limit").set_value(7).run()
@@ -81,7 +90,7 @@ class QuestionInputTests(PostgreSQLTestCase):
         self.fill_question(title="Yeni soru")
         self.click_button(self.app, "Soruyu ekle")
         self.go("Soru havuzum")
-        self.assertEqual(self.app.multiselect[0].value, [question.id])
+        self.assertTrue(self.app.checkbox(key=f"_question_check_{self.user.id}_{question.id}").value)
         self.go("Karşılaştır")
         self.assertEqual(self.app.number_input(key="time_limit").value, 7)
         self.assertEqual(self.app.table[0].value["Soru metni"].tolist(), [question.title])
@@ -90,14 +99,16 @@ class QuestionInputTests(PostgreSQLTestCase):
         self.add()
         selected = self.add("İkinci soru")
         self.go("Soru havuzum")
-        self.app.multiselect[0].select(selected.id).run()
+        self.check_question(selected.id)
+        self.apply_selection()
         self.go("Karşılaştır")
         self.click_button(self.app, "Algoritmaları karşılaştır")
         self.assertFalse(self.app.exception)
         for table in self.app.table[-2:]:
             self.assertEqual(table.value["Soru metni"].tolist(), ["İkinci soru"])
         self.go("Soru havuzum")
-        self.app.multiselect[0].unselect(selected.id).run()
+        self.check_question(selected.id, False)
+        self.apply_selection()
         self.go("Karşılaştır")
         button = next(b for b in self.app.button if b.label == "Algoritmaları karşılaştır")
         self.assertTrue(button.disabled)
@@ -107,11 +118,13 @@ class QuestionInputTests(PostgreSQLTestCase):
         first = self.add("Birinci soru", "BMT317")
         second = self.add("İkinci soru", "BMT101")
         self.go("Soru havuzum")
-        self.app.multiselect[0].select(first.id).run()
+        self.check_question(first.id)
+        self.apply_selection()
         self.app.selectbox(key="pool_course").set_value("BMT101").run()
-        self.app.multiselect[0].select(second.id).run()
+        self.check_question(second.id)
+        self.apply_selection()
         self.app.text_input(key="pool_search").input("bulunmayan").run()
-        self.assertEqual(self.app.multiselect[0].options, [])
+        self.assertEqual(len(self.app.checkbox), 0)
         self.go("Karşılaştır")
         self.assertEqual(len(self.app.table[0].value), 2)
         self.go("Soru havuzum")
@@ -123,8 +136,9 @@ class QuestionInputTests(PostgreSQLTestCase):
         from models import Question
         self.database.add_question(self.user.id, Question("S01", "Eski soru", 5, 8, "Diziler"))
         self.go("Soru havuzum")
-        self.assertEqual(self.app.table[0].value.iloc[0]["Ders kodu"], "Belirtilmedi")
-        self.app.multiselect[0].select("S01").run()
+        self.assertIn("Ders kodu belirtilmedi", " ".join(c.value for c in self.app.caption))
+        self.check_question("S01")
+        self.apply_selection()
         self.go("Karşılaştır")
         self.click_button(self.app, "Algoritmaları karşılaştır")
         self.assertFalse(self.app.exception)
@@ -132,7 +146,8 @@ class QuestionInputTests(PostgreSQLTestCase):
     def test_zero_duration_after_menu_change(self):
         question = self.add()
         self.go("Soru havuzum")
-        self.app.multiselect[0].select(question.id).run()
+        self.check_question(question.id)
+        self.apply_selection()
         self.go("Karşılaştır")
         self.app.number_input(key="time_limit").set_value(0).run()
         self.go("Soru ekle")
@@ -144,7 +159,8 @@ class QuestionInputTests(PostgreSQLTestCase):
     def test_logout_clears_selection_and_other_account_cannot_see_questions(self):
         question = self.add()
         self.go("Soru havuzum")
-        self.app.multiselect[0].select(question.id).run()
+        self.check_question(question.id)
+        self.apply_selection()
         self.app.button(key="logout").click().run()
         self.assertNotIn(f"chosen_questions_{self.user.id}", self.app.session_state)
         other = self.create_user()
@@ -160,5 +176,18 @@ class QuestionInputTests(PostgreSQLTestCase):
         self.app.text_input(key="login_password").input(self.password)
         self.click_button(self.app, "Giriş yap")
         self.go("Soru havuzum")
-        self.assertEqual(self.app.multiselect[0].value, [])
-        self.assertEqual(self.app.table[0].value["Soru metni"].tolist(), [question.title])
+        self.assertFalse(self.app.checkbox[0].value)
+        self.assertEqual(self.app.checkbox[0].label, question.title)
+
+    def test_checks_require_explicit_apply_and_draft_survives_menu_change(self):
+        question = self.add()
+        self.go("Soru havuzum")
+        self.check_question(question.id)
+        self.go("Karşılaştır")
+        self.assertEqual(len(self.app.table), 0)
+        self.go("Soru havuzum")
+        self.assertTrue(self.app.checkbox[0].value)
+        self.apply_selection()
+        self.apply_selection()
+        self.go("Karşılaştır")
+        self.assertEqual(len(self.app.table[0].value), 1)

@@ -383,8 +383,12 @@ havuzları deney dosyaları olarak durur. Kullanıcı soruları PostgreSQL'deki
 Sol menüde **Soru ekle**, **Soru havuzum** ve **Karşılaştır** sayfaları bulunur.
 Her hesap yalnızca kendi soru havuzunu görür. Soru ekle sayfasında yeni soru
 kaydedilir. Soru havuzum sayfasında ders kodu ve konu filtreleriyle veya
-soru metninde aramayla kayıtlar daraltılır ve aday sorular işaretlenir.
-Filtrelerin dışında kalan seçimler de korunur. Seçimleri temizle düğmesi
+soru metninde aramayla kayıtlar daraltılır. Her sorunun yanındaki kutu
+işaretlenip **Seçilenleri karşılaştırmaya ekle** düğmesine basılır.
+Kutuları değiştirmek tek başına karşılaştırma listesini değiştirmez;
+düğme, tüm işaretli sorularla karşılaştırma seçimini günceller. Filtrelerin
+dışında kalan işaretlemeler ve menü geçişindeki taslaklar da korunur.
+Seçimleri temizle düğmesi
 yalnız aday seçimini sıfırlar, soruları silmez. Karşılaştır sayfasında aday
 listesi ve sınav süresi gösterilir. İki algoritma yalnız işaretlenen aday
 sorularla çalışır. Seçilmeyen sorular veritabanında kalır. Hiç soru
