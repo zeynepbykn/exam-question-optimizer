@@ -42,6 +42,7 @@ Her soru aşağıdaki özelliklere sahiptir:
 | Duration | Tahmini çözüm süresi (dakika) |
 | Value | Eğitsel değer |
 | Topic | Sorunun ait olduğu konu |
+| Course code | Sorunun ait olduğu dersin kodu, örneğin BMT317 |
 
 Kullanıcı tarafından belirlenen sınav süresi aşılmadan,
 toplam eğitsel değeri maksimum yapan bir soru paketinin
@@ -372,12 +373,49 @@ temizlenir. Sayfa yenilendiğinde yeniden giriş gerekebilir. Sorular yeniden
 girişte PostgreSQL'den yüklenir ve uygulamanın kapanmasından etkilenmez.
 Veritabanı bu kurulumda uygulamayı çalıştıran bilgisayarda bulunur.
 
-Soru kimliği, soru metni ve konu zorunludur. Soru kimliği her kullanıcının
-kendi havuzunda benzersizdir. Çözüm süresi pozitif tam sayı, eğitsel değer
+Yeni soru girişinde ders kodu, soru metni ve konu zorunludur. Soru kimliği
+UUID ile otomatik oluşturulur ve giriş ekranında istenmez. Aynı ders koduyla
+birden fazla soru eklenebilir. Çözüm süresi pozitif tam sayı, eğitsel değer
 1–10 arasında tam sayı olmalıdır. Sınav süresi sıfır olabilir. Örnek JSON
 havuzları deney dosyaları olarak durur. Kullanıcı soruları PostgreSQL'deki
-`questions`, hesaplar `app_users` tablosunda tutulur. Algoritma sonuç ekranı
-sonraki entegrasyon aşamasında eklenecektir.
+`questions`, hesaplar `app_users` tablosunda tutulur.
+
+Sol menüde **Soru ekle**, **Soru havuzum** ve **Karşılaştır** sayfaları bulunur.
+Her hesap yalnızca kendi soru havuzunu görür. Soru ekle sayfasında yeni soru
+kaydedilir. Soru havuzum sayfasında ders kodu ve konu filtreleriyle veya
+soru metninde aramayla kayıtlar daraltılır. Her sorunun yanındaki kutu
+işaretlenip **Seçilenleri karşılaştırmaya ekle** düğmesine basılır.
+Kutuları değiştirmek tek başına karşılaştırma listesini değiştirmez;
+düğme, tüm işaretli sorularla karşılaştırma seçimini günceller. Filtrelerin
+dışında kalan işaretlemeler ve menü geçişindeki taslaklar da korunur.
+Seçimleri temizle düğmesi
+yalnız aday seçimini sıfırlar, soruları silmez. Karşılaştır sayfasında aday
+listesi ve sınav süresi gösterilir. İki algoritma yalnız işaretlenen aday
+sorularla çalışır. Seçilmeyen sorular veritabanında kalır. Hiç soru
+işaretlenmemişse karşılaştırma düğmesi kapalıdır. Aday seçimi oturuma aittir;
+soru kayıtları kalıcıdır. Menü geçişlerinde aday seçimi ve sınav süresi
+korunur, çıkış yapıldığında oturum seçimleri temizlenir. Ortak havuzdan
+otomatik soru yüklenmez.
+
+Karşılaştır sayfasındaki **Hazır deney paketleri** seçeneği 100, 1.000 veya
+10.000 yapay soruyla ölçüm yapar. Paketler `seed=42` ile mevcut veri üretim
+kodundan her çalıştırmada aynı şekilde oluşturulur; PostgreSQL'e yazılmaz.
+İki algoritma aynı havuzu ve sınav sınırını kullanır. Deney ekranında süre
+sınırı, büyük DP tablolarını sınırlamak için 0–180 dakikadır.
+Beş çağrının ortanca çalışma süresi ve ayrı çağrıdaki `tracemalloc` tepe
+Python belleği gösterilir. Bellek izlemesi süre tekrarlarında kapalıdır.
+Toplam değerler, değer farkı, optimalden yüzde sapma ve seçilen paketler
+birlikte gösterilir. Güncel Python sürümü ve işletim sistemi kaydedilir.
+Ölçüm yeniden çalıştırılmadan girdi değişirse önceki sonuçlar gösterilmez.
+Sonuçlar oturumda saklanır ve CSV olarak indirilebilir. Bu yeni ölçümler
+rapordaki Linux referans CSV'sini değiştirmez. Performans paketlerinde
+değerlerin eşit olması Greedy'nin her girdide optimal olduğunu göstermez.
+
+İlk çalıştırmada mevcut `questions` tablosuna `course_code` alanı eklenir.
+Eski sorular silinmez; ders kodları bilinmediği için ekranda “Belirtilmedi”
+görünür. `Question.course_code` varsayılan olarak boş metindir. Böylece beş
+alanla oluşturulan eski soru nesneleri, JSON havuzları ve benchmark kodu
+çalışmaya devam eder. Ders kodu algoritmaların seçim hesabını değiştirmez.
 
 Doğruluk testleri için aşağıdaki komutu kullanın.
 

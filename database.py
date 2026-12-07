@@ -57,6 +57,11 @@ class Database:
             ).fetchone()[0]
             if duration_type == "integer":
                 connection.execute("ALTER TABLE questions ALTER COLUMN duration TYPE BIGINT")
+            # Eski soruları koru; ders kodu sonradan eklenen kayıtlarda boş kalabilir.
+            connection.execute(
+                "ALTER TABLE questions ADD COLUMN IF NOT EXISTS "
+                "course_code TEXT NOT NULL DEFAULT ''"
+            )
 
     def register(self, username: str, password: str) -> User:
         username = normalize_username(username)
@@ -91,7 +96,7 @@ class Database:
     def list_questions(self, user_id: int) -> list[Question]:
         with self.connect() as connection:
             rows = connection.execute(
-                "SELECT question_id, title, duration, value, topic FROM questions "
+                "SELECT question_id, title, duration, value, topic, course_code FROM questions "
                 "WHERE user_id = %s ORDER BY created_at, question_id",
                 (user_id,),
             ).fetchall()
@@ -102,11 +107,11 @@ class Database:
             with self.connect() as connection:
                 connection.execute(
                     "INSERT INTO questions "
-                    "(user_id, question_id, title, duration, value, topic) "
-                    "VALUES (%s, %s, %s, %s, %s, %s)",
+                    "(user_id, question_id, title, duration, value, topic, course_code) "
+                    "VALUES (%s, %s, %s, %s, %s, %s, %s)",
                     (
                         user_id, question.id, question.title,
-                        question.duration, question.value, question.topic,
+                        question.duration, question.value, question.topic, question.course_code,
                     ),
                 )
         except UniqueViolation as error:

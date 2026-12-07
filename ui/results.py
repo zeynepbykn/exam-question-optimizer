@@ -12,7 +12,7 @@ def render_question_table(result: SelectionResult) -> None:
     # Her seçilen soruyu sade tablonun bir satırına dönüştür.
     rows = [
         {
-            "Kimlik": question.id,
+            "Ders kodu": question.course_code or "Belirtilmedi",
             "Konu": question.topic,
             "Süre (dk)": question.duration,
             "Eğitsel değer": question.value,
