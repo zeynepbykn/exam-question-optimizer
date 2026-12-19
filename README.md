@@ -388,6 +388,9 @@ işaretlenip **Seçilenleri karşılaştırmaya ekle** düğmesine basılır.
 Kutuları değiştirmek tek başına karşılaştırma listesini değiştirmez;
 düğme, tüm işaretli sorularla karşılaştırma seçimini günceller. Filtrelerin
 dışında kalan işaretlemeler ve menü geçişindeki taslaklar da korunur.
+Havuz listesi sayfa başına 10 soru gösterir. Önceki ve Sonraki düğmeleriyle
+geçiş yapılırken işaretlemeler korunur; filtre veya arama değişince ilk
+sayfaya dönülür.
 Seçimleri temizle düğmesi
 yalnız aday seçimini sıfırlar, soruları silmez. Karşılaştır sayfasında aday
 listesi ve sınav süresi gösterilir. İki algoritma yalnız işaretlenen aday

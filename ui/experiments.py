@@ -11,7 +11,6 @@ from ui.results import render_results
 
 
 def render_experiments(user_id: int) -> None:
-    st.write("Bir paket seçip iki algoritmayı aynı yapay sorularla deneyin.")
     count = st.session_state.setdefault("experiment_count", PACKAGE_SIZES[0])
 
     def select_package(size: int) -> None:
@@ -31,10 +30,6 @@ def render_experiments(user_id: int) -> None:
     time_limit = time_column.number_input(
         "Deney sınav süresi (dakika)", min_value=0, max_value=MAX_TIME,
         value=60, step=1, key="experiment_time",
-    )
-    st.caption(
-        "Sabit tohum: 42. Soru süreleri 1–20 dakika, değerleri 1–10. "
-        "Paketler kişisel soru havuzunuza kaydedilmez."
     )
     signature = (count, time_limit)
     state_key = f"experiment_result_{user_id}"
@@ -62,7 +57,6 @@ def render_experiments(user_id: int) -> None:
 
     saved = st.session_state.get(state_key)
     if saved is None:
-        st.info("Sonuçları görmek için Deney paketini karşılaştır düğmesine basın.")
         return
     if saved[0] != signature:
         st.info("Paket veya süre değişti. Yeni sonuçlar için deneyi tekrar çalıştırın.")

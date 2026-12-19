@@ -192,3 +192,39 @@ class QuestionInputTests(PostgreSQLTestCase):
         self.apply_selection()
         self.go("Karşılaştır")
         self.assertEqual(len(self.app.table[0].value), 1)
+
+    def test_pagination_preserves_checks_and_filter_resets_page(self):
+        from models import Question
+
+        for number in range(23):
+            self.database.add_question(
+                self.user.id,
+                Question(f"page_{number:02d}", f"Sayfa sorusu {number}", 5, 8, "Diziler", "BMT317"),
+            )
+        self.go("Soru havuzum")
+        self.assertEqual(len(self.app.checkbox), 10)
+        self.assertTrue(self.app.button(key="pool_previous").disabled)
+        self.check_question("page_00")
+        self.app.button(key="pool_next").click().run()
+        self.assertEqual(len(self.app.checkbox), 10)
+        self.check_question("page_10")
+        self.app.button(key="pool_next").click().run()
+        self.assertEqual(len(self.app.checkbox), 3)
+        self.assertTrue(self.app.button(key="pool_next").disabled)
+        self.check_question("page_22")
+        self.app.button(key="pool_previous").click().run()
+        self.assertTrue(self.app.checkbox(key=f"_question_check_{self.user.id}_page_10").value)
+        self.apply_selection()
+        self.go("Karşılaştır")
+        self.assertEqual(len(self.app.table[0].value), 3)
+        self.go("Soru havuzum")
+        self.app.text_input(key="pool_search").input("Sayfa sorusu 0").run()
+        self.assertFalse(self.app.exception)
+        self.assertEqual(len(self.app.checkbox), 1)
+        self.assertTrue(self.app.button(key="pool_previous").disabled)
+        self.assertTrue(self.app.checkbox[0].value)
+        self.click_button(self.app, "Seçimleri temizle")
+        self.app.text_input(key="pool_search").input("").run()
+        self.assertTrue(all(not item.value for item in self.app.checkbox))
+        self.go("Karşılaştır")
+        self.assertEqual(len(self.app.table), 0)
