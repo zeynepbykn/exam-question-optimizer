@@ -13,6 +13,7 @@ from algorithms.knapsack import knapsack
 from ui.results import render_results
 from ui.theme import render_header
 from ui.experiments import render_experiments
+from ui.navigation import render_navigation
 
 @st.cache_resource
 def load_database(connection_string: str) -> Database:
@@ -37,12 +38,9 @@ def main() -> None:
         database = load_database(connection_string)
         user = render_login(database)
         if user is not None:
-            page = st.sidebar.radio(
-                "Menü", ["Soru ekle", "Soru havuzum", "Karşılaştır"], key="page"
-            )
             questions = database.list_questions(user.id)
             chosen = selected_questions(questions, user.id)
-            st.sidebar.caption(f"Karşılaştırma için {len(chosen)} soru seçildi.")
+            page = render_navigation(user, len(chosen))
             if page == "Soru ekle":
                 render_question_input(database, user.id)
             elif page == "Soru havuzum":

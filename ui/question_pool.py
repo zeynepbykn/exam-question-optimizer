@@ -61,10 +61,6 @@ def render_question_pool(questions: list[Question], user_id: int) -> None:
             identifiers.remove(identifier)
         st.session_state[draft_key] = identifiers
 
-    st.caption(
-        f"{len(st.session_state[draft_key])} soru işaretli. "
-        "Filtre dışındaki işaretlemeler de korunur."
-    )
     add_column, clear_column = st.columns([3, 2])
     if add_column.button("Seçilenleri karşılaştırmaya ekle", type="primary"):
         st.session_state[saved_key] = list(st.session_state[draft_key])
@@ -82,7 +78,34 @@ def render_question_pool(questions: list[Question], user_id: int) -> None:
 
     if not visible:
         st.info("Bu filtrelerle eşleşen soru bulunamadı.")
-    for question in visible:
+        return
+
+    page_key = f"pool_page_{user_id}"
+    filter_key = f"pool_page_filter_{user_id}"
+    filters = (course, topic, search)
+    if st.session_state.get(filter_key) != filters:
+        st.session_state[page_key] = 0
+        st.session_state[filter_key] = filters
+    page_size = 10
+    page_count = (len(visible) + page_size - 1) // page_size
+    page = min(st.session_state.get(page_key, 0), page_count - 1)
+    st.session_state[page_key] = page
+
+    def change_page(offset: int) -> None:
+        st.session_state[page_key] += offset
+
+    previous_column, page_column, next_column = st.columns([1, 2, 1])
+    previous_column.button(
+        "Önceki", key="pool_previous", disabled=page == 0,
+        on_click=change_page, args=(-1,), width="stretch",
+    )
+    page_column.caption(f"Sayfa {page + 1} / {page_count} — {len(visible)} soru")
+    next_column.button(
+        "Sonraki", key="pool_next", disabled=page == page_count - 1,
+        on_click=change_page, args=(1,), width="stretch",
+    )
+    start = page * page_size
+    for question in visible[start:start + page_size]:
         widget_key = f"_question_check_{user_id}_{question.id}"
         st.session_state[widget_key] = question.id in st.session_state[draft_key]
         with st.container(border=True):
