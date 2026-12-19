@@ -7,12 +7,6 @@ from models import User
 def render_login(database: Database) -> User | None:
     user = st.session_state.get("user")
     if user is not None:
-        st.sidebar.subheader("Çalışma alanım")
-        st.sidebar.write(f"Hesap: {user.username}")
-        if st.sidebar.button("Çıkış yap", key="logout"):
-            for key in list(st.session_state):
-                del st.session_state[key]
-            st.rerun()
         return user
 
     mode = st.radio("Hesap işlemi", ["Giriş yap", "Kayıt ol"], horizontal=True)

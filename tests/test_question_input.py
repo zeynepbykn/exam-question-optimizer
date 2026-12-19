@@ -33,7 +33,8 @@ class QuestionInputTests(PostgreSQLTestCase):
 
     def go(self, page, app=None):
         app = app or self.app
-        app.radio(key="page").set_value(page).run()
+        keys = {"Soru ekle": "nav_add", "Soru havuzum": "nav_pool", "Karşılaştır": "nav_compare"}
+        app.button(key=keys[page]).click().run()
         self.assertFalse(app.exception)
 
     def add(self, title="Birinci soru", course="BMT317"):

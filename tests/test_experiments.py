@@ -35,7 +35,7 @@ class ExperimentScreenTests(PostgreSQLTestCase):
         self.app.secrets["database"] = {"url": self.connection_string}
         self.app.session_state["user"] = self.user
         self.app.run()
-        self.app.radio(key="page").set_value("Karşılaştır").run()
+        self.app.button(key="nav_compare").click().run()
         self.app.radio(key="comparison_source").set_value("Hazır deney paketleri").run()
 
     def run_experiment(self):
