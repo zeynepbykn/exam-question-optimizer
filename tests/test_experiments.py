@@ -45,7 +45,7 @@ class ExperimentScreenTests(PostgreSQLTestCase):
     def test_all_packages_display_measured_results_without_database_import(self):
         for size in (100, 1000, 10000):
             with self.subTest(size=size):
-                self.app.selectbox(key="experiment_count").set_value(size).run()
+                self.app.button(key=f"experiment_package_{size}").click().run()
                 self.run_experiment()
                 table = self.app.table[0].value
                 self.assertEqual(table["Algoritma"].tolist(), ["Greedy", "0/1 Knapsack"])
@@ -64,8 +64,13 @@ class ExperimentScreenTests(PostgreSQLTestCase):
         self.app.number_input(key="experiment_time").set_value(0).run()
         self.run_experiment()
         self.assertEqual(self.app.table[0].value["Toplam eğitsel değer"].tolist(), [0, 0])
+        self.app.button(key="experiment_package_1000").click().run()
+        self.assertEqual(len(self.app.table), 0)
         self.app.number_input(key="experiment_time").set_value(60).run()
         self.assertEqual(len(self.app.table), 0)
         self.app.radio(key="comparison_source").set_value("Kendi sorularım").run()
         self.assertFalse(self.app.exception)
         self.assertEqual(self.app.table[0].value["Soru metni"].tolist(), ["Kendi sorum"])
+        self.app.radio(key="comparison_source").set_value("Hazır deney paketleri").run()
+        self.assertEqual(self.app.session_state["experiment_count"], 1000)
+        self.assertFalse(self.app.exception)

@@ -42,6 +42,13 @@ def render_header() -> None:
         background:#0f766e; color:#fff; border-color:#0f766e;
     }
     button[kind="primary"]:hover, button[kind="primaryFormSubmit"]:hover {background:#115e59; border-color:#115e59; color:#fff;}
+    .st-key-experiment_packages button {
+        min-height:7rem; border:2px solid #cbdde0; border-radius:18px;
+        box-shadow:0 4px 12px rgba(18,44,68,.04); transition:background .15s,border-color .15s;
+    }
+    .st-key-experiment_packages button p {font-size:1.4rem; font-weight:700;}
+    .st-key-experiment_packages button[kind="primary"] {border-color:#0f766e;}
+    .st-key-experiment_packages button:focus-visible {outline:3px solid #38bdf8; outline-offset:3px;}
     [data-testid="stTable"] {background:#fff; border-radius:12px; overflow:hidden;}
     h2,h3 {letter-spacing:-.02em;}
     @media(max-width:640px) {

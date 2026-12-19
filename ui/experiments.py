@@ -12,11 +12,22 @@ from ui.results import render_results
 
 def render_experiments(user_id: int) -> None:
     st.write("Bir paket seçip iki algoritmayı aynı yapay sorularla deneyin.")
-    count_column, time_column = st.columns(2)
-    count = count_column.selectbox(
-        "Hazır deney paketi", PACKAGE_SIZES,
-        format_func=lambda value: f"{value:,} soru".replace(",", "."), key="experiment_count",
-    )
+    count = st.session_state.setdefault("experiment_count", PACKAGE_SIZES[0])
+
+    def select_package(size: int) -> None:
+        st.session_state["experiment_count"] = size
+
+    st.write("**Hazır deney paketini seç**")
+    with st.container(key="experiment_packages"):
+        for column, size in zip(st.columns(3), PACKAGE_SIZES):
+            column.button(
+                f"{size:,} soru".replace(",", "."),
+                key=f"experiment_package_{size}",
+                type="primary" if count == size else "secondary",
+                width="stretch", on_click=select_package, args=(size,),
+            )
+    st.caption(f"Seçili paket: {count:,} soru".replace(",", "."))
+    time_column, _ = st.columns([1, 2])
     time_limit = time_column.number_input(
         "Deney sınav süresi (dakika)", min_value=0, max_value=MAX_TIME,
         value=60, step=1, key="experiment_time",
