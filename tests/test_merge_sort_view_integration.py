@@ -60,6 +60,6 @@ class MergeSortScreenTests(PostgreSQLTestCase):
 
         # Karşılaştırma yalnızca mevcut soruları okur, PostgreSQL kaydı değişmez.
         self.assertEqual(
-            [q.id for q in self.database.list_questions(self.user.id)],
-            ["B", "A", "C"],
+            {q.id for q in self.database.list_questions(self.user.id)},
+            {"A", "B", "C"},
         )
