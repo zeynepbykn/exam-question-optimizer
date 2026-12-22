@@ -1,0 +1,13 @@
+{
+  "checked_at": "2026-12-22T22:17:44+03:00",
+  "python": "3.13.5",
+  "platform": "Windows-11-10.0.26300-SP0",
+  "tests_run": 48,
+  "failures": 0,
+  "errors": 0,
+  "skipped": 0,
+  "passed": true,
+  "syntax_files_checked": 32,
+  "test_database": "Separate PostgreSQL test database",
+  "scope": "Complete unit and Streamlit integration suite; real user accounts are not test fixtures"
+}

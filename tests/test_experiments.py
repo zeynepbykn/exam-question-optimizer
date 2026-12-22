@@ -3,9 +3,11 @@ import unittest
 
 from streamlit.testing.v1 import AppTest
 
+from algorithms.merge_sort import merge_sort
 from experiments.compare import experiment_questions, measure_comparison
 from models import Question
 from tests.postgres_support import PostgreSQLTestCase
+from ui.merge_sort_view import PREVIEW_LIMIT, preview_rows
 
 
 class MeasurementTests(unittest.TestCase):
@@ -47,7 +49,16 @@ class ExperimentScreenTests(PostgreSQLTestCase):
             with self.subTest(size=size):
                 self.app.button(key=f"experiment_package_{size}").click().run()
                 self.run_experiment()
-                table = self.app.table[0].value
+                questions = experiment_questions(size)
+                self.assertEqual(
+                    self.app.table[0].value.to_dict("records"),
+                    preview_rows(questions[:PREVIEW_LIMIT]),
+                )
+                self.assertEqual(
+                    self.app.table[1].value.to_dict("records"),
+                    preview_rows(merge_sort(questions)[:PREVIEW_LIMIT]),
+                )
+                table = self.app.table[2].value
                 self.assertEqual(table["Algoritma"].tolist(), ["Greedy", "0/1 Knapsack"])
                 self.assertTrue((table["Ortanca çalışma süresi (ms)"] >= 0).all())
                 self.assertTrue((table["Tepe Python belleği (KiB)"] > 0).all())
@@ -63,7 +74,7 @@ class ExperimentScreenTests(PostgreSQLTestCase):
         self.app.session_state[f"chosen_questions_{self.user.id}"] = ["personal"]
         self.app.number_input(key="experiment_time").set_value(0).run()
         self.run_experiment()
-        self.assertEqual(self.app.table[0].value["Toplam eğitsel değer"].tolist(), [0, 0])
+        self.assertEqual(self.app.table[2].value["Toplam eğitsel değer"].tolist(), [0, 0])
         self.app.button(key="experiment_package_1000").click().run()
         self.assertEqual(len(self.app.table), 0)
         self.app.number_input(key="experiment_time").set_value(60).run()

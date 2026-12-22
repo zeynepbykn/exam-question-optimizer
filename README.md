@@ -2,7 +2,20 @@
 
 ![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white)
 ![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?logo=streamlit&logoColor=white)
-![Status](https://img.shields.io/badge/Status-In%20Development-orange)
+![Status](https://img.shields.io/badge/Status-Teslim%20S%C3%BCr%C3%BCm%C3%BC-green)
+
+
+## Teslim sürümünü açma
+
+1. Python 3.13 ve PostgreSQL kurulumunu tamamlayın.
+2. Aşağıdaki Kurulum ve Çalıştırma bölümündeki komutlarla `.venv` ortamını ve veritabanını hazırlayın.
+3. `.streamlit/secrets.toml.example` dosyasını `.streamlit/secrets.toml` adıyla kopyalayıp kendi PostgreSQL bağlantınızı yazın.
+4. `calistir.bat` dosyasını açın veya `.venv\Scripts\python -m streamlit run app.py` komutunu çalıştırın.
+5. Giriş ekranında Kayıt ol ile hesap oluşturun. Her hesabın kişisel havuzu başlangıçta boştur. **Karşılaştır → Hazır deney paketleri** ile veritabanına soru eklemeden 100, 1.000 veya 10.000 soruluk demo çalıştırılabilir.
+
+Mevcut bir bilgisayara ait `.venv` klasörü taşınmaz; yeni bilgisayarda yeniden oluşturulur.
+`requirements-lock.txt`, son kontrolde kullanılan paket sürümlerini kaydeder.
+`requirements.txt` ise doğrudan bağımlılıkların desteklenen sürüm aralıklarını içerir.
 
 ## 📌 Proje Hakkında
 
@@ -17,10 +30,10 @@ paketi oluşturmaktır.
 Greedy (Açgözlü) ve Dynamic Programming (Dinamik Programlama)
 yaklaşımları aynı problem üzerinde uygulanarak çalışma
 süresi, bellek kullanımı ve çözüm kalitesi açısından
-karşılaştırılacaktır.
+karşılaştırılmaktadır.
 
 Uygulama, Python programlama dili ve Streamlit kullanıcı
-arayüzü kullanılarak geliştirilecektir.
+arayüzü kullanılarak geliştirilmiştir.
 
 ## 🎯 Projenin Amaçları
 
@@ -61,10 +74,10 @@ oluşturulması hedeflenmektedir.
 ### 1. Merge Sort
 
 Sorular, eğitsel değer / çözüm süresi oranına göre
-büyükten küçüğe sıralanacaktır.
+büyükten küçüğe sıralanır.
 
 Sıralama algoritması hazır sıralama fonksiyonları
-kullanılmadan geliştirilecektir.
+kullanılmadan kodlanmıştır.
 
 - Zaman karmaşıklığı: O(n log n)
 - Ek bellek karmaşıklığı: O(n)
@@ -72,10 +85,9 @@ kullanılmadan geliştirilecektir.
 ### 2. Greedy Algorithm
 
 Merge Sort ile sıralanan sorular sırayla incelenerek
-kalan sınav süresine sığan sorular seçilecektir.
+kalan sınav süresine sığan sorular seçilir.
 
-Süre sınırına sığmayan bir soru atlanacak ve diğer
-soruların incelenmesine devam edilecektir.
+Süre sınırına sığmayan soru atlanır ve diğer sorular incelenmeye devam edilir.
 
 - Seçim aşamasının zaman karmaşıklığı: O(n)
 - Sıralama dahil zaman karmaşıklığı: O(n log n)
@@ -87,10 +99,9 @@ Greedy yaklaşımı her durumda optimal sonucu garanti etmez.
 
 Dinamik programlama yaklaşımı kullanılarak sınav süresi
 sınırını aşmadan toplam eğitsel değeri maksimum yapan
-soru paketi bulunacaktır.
+soru paketi bulunur.
 
-Dinamik programlama tablosu oluşturulacak ve geri izleme
-(backtracking) yöntemiyle seçilen sorular belirlenecektir.
+Dinamik programlama tablosu oluşturulur ve geri izleme (backtracking) yöntemiyle seçilen sorular belirlenir.
 
 - Zaman karmaşıklığı: O(nT)
 - Bellek karmaşıklığı: O(nT)
@@ -114,15 +125,15 @@ garanti edilmektedir.
 
 ## 🖥️ Kullanıcı Arayüzü
 
-Streamlit kullanılarak geliştirilecek arayüzde kullanıcı:
+Streamlit arayüzünde kullanıcı:
 
-- Soru havuzu oluşturabilecek.
-- Soru bilgilerini girebilecek.
-- Eklenen soruları görüntüleyebilecek.
-- Sınav süresini belirleyebilecek.
-- Her iki algoritmayı çalıştırabilecek.
-- Oluşturulan soru paketlerini karşılaştırabilecek.
-- Seçilen soruları ve performans metriklerini inceleyebilecek.
+- Soru havuzu oluşturabilir.
+- Soru bilgilerini girebilir.
+- Eklenen soruları görüntüleyebilir.
+- Sınav süresini belirleyebilir.
+- Her iki algoritmayı çalıştırabilir.
+- Oluşturulan soru paketlerini karşılaştırabilir.
+- Seçilen soruları ve performans metriklerini inceleyebilir.
 
 ## 🔄 Uygulama Akışı
 
@@ -142,7 +153,7 @@ flowchart TD
 ## 📈 Deneysel Performans Analizi
 
 Algoritmalar farklı büyüklüklerdeki aynı soru havuzları
-ve aynı sınav süresi sınırları kullanılarak test edilecektir.
+ve aynı sınav süresi sınırları kullanılarak test edilmiştir.
 
 Karşılaştırma kriterleri:
 
@@ -155,10 +166,9 @@ Karşılaştırma kriterleri:
 
 Greedy algoritmasının çalışma süresine Merge Sort,
 Knapsack algoritmasının çalışma süresine ise geri izleme
-işlemi dahil edilecektir.
+işlemi dahildir.
 
-Deneyler tekrarlı olarak gerçekleştirilecek ve elde edilen
-sonuçlar tablo ve grafiklerle sunulacaktır.
+Deneyler tekrarlı olarak gerçekleştirilmiş, sonuçlar tablo ve grafiklerle sunulmuştur.
 
 ### Soru havuzları ve deney koşulları
 
@@ -223,7 +233,7 @@ deney sonuçlarıyla birlikte kaydedilmelidir. Yapay verilerdeki çözüm kalite
 verilen sayısal değerlerin ne kadar iyi optimize edildiğini gösterir.
 Gerçek soru havuzunun eğitsel değerlendirmesi 4+3+3 ölçeğine dayanır.
 
-## 🛠️ Kullanılacak Teknolojiler
+## 🛠️ Kullanılan Teknolojiler
 
 | Teknoloji | Kullanım Amacı |
 |---|---|
@@ -337,12 +347,12 @@ exam-question-optimizer/
 
 ## ⚙️ Kurulum ve Çalıştırma
 
-Python 3.10 veya üzeri ve çalışan bir PostgreSQL sunucusu gerekir.
+Teslim sürümü Python 3.13.5 ile doğrulanmıştır. Python 3.13 ve çalışan bir PostgreSQL sunucusu önerilir.
 Proje klasöründe Python ortamını hazırlayın.
 
 ```shell
 python -m venv .venv
-.venv\Scripts\python -m pip install -r requirements.txt
+.venv\Scripts\python -m pip install -r requirements-lock.txt
 ```
 
 Yeni kurulumda PostgreSQL yöneticisiyle uygulamaya ait bir kullanıcı ve veritabanı oluşturun.
@@ -443,13 +453,39 @@ $env:TEST_DATABASE_URL = "host=127.0.0.1 port=5432 dbname=exam_question_optimize
 .venv\Scripts\python -m unittest discover -s tests -v
 ```
 
+
+### Arayüzde Merge Sort görünümü
+
+**Kendi sorularım** ve **Hazır deney paketleri** modlarında karşılaştırma
+çalıştırıldığında, sonuçların üstünde başlangıç sırası ve Merge Sort sırası
+yan yana gösterilir. Tabloların her birinde ilk 10 kayıt görünür; algoritma
+havuzun tamamını sıralar. Sağdaki ilk 10 kayıt, havuzun en yüksek oranlı
+sorularıdır; soldaki ilk 10 kaydın kendi içinde sıralanmış hali değildir.
+Sorular değer/süre oranına göre büyükten küçüğe sıralanır. Merge Sort sıra
+üretir, Greedy ise bu sırayla süreye sığan soruları seçer.
+
+Sıralama önizlemesi performans ölçümlerinden sonra hazırlanır. Önizleme
+çizimi ve bu görünüm için yapılan ek sıralama, raporlanan süre/bellek
+ölçümlerine dahil değildir. Greedy'nin kendi içindeki Merge Sort ölçüme dahildir.
+
+### Hazır işlevlerin kullanım gerekçesi
+
+Merge Sort'un bölme/birleştirme mantığı, Greedy seçimi ve Knapsack'ın DP
+tablosu ile geri izlemesi proje kodunda uygulanmıştır. Soru sıralaması için
+hazır `sorted` veya `list.sort` kullanılmaz. Streamlit ekranı oluşturur;
+Psycopg PostgreSQL erişimini, Argon2id parola saklamayı sağlar. Standart
+`random.Random` deney verisini üretir, `perf_counter` süreyi ölçer,
+`tracemalloc` Python bellek ayırmalarını izler, `statistics.median` beş
+tekrarın ortancasını alır. `csv`, `json` ve veri sınıfları dosya/veri
+taşıma işlerini yapar. Bu yardımcılar soru seçme algoritmalarının yerine geçmez.
+
 ## 📌 Proje Durumu
 
-🚧 Geliştirme aşamasında (In Development)
+Teslim sürümü hazırlanmıştır. Son kontrolün kapsamı ve sonuçları `docs/teslim_kontrolu.json` dosyasındadır.
 
-- Proje tamamlanma hedefi: 21 Aralık 2026
-- Son kontroller ve prova: 22–23 Aralık 2026
-- Proje sunumu: 24 Aralık 2026
+- Güncel kaynak kodu, testler, deney verileri, grafikler ve Colab defteri birlikte teslim edilir.
+- Kişisel PostgreSQL bağlantı dosyası ve Python ortamı teslim paketine dahil değildir.
+- Rapor ve varsa sunum dosyası, kodların yanında ayrıca teslim edilmelidir.
 
 ---
 

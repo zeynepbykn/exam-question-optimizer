@@ -8,6 +8,7 @@ from experiments.compare import (
     MAX_TIME, PACKAGE_SIZES, REPEATS, SEED, experiment_questions, measure_comparison,
 )
 from ui.results import render_results
+from ui.merge_sort_view import render_merge_sort_view
 
 
 def render_experiments(user_id: int) -> None:
@@ -62,6 +63,8 @@ def render_experiments(user_id: int) -> None:
         st.info("Paket veya süre değişti. Yeni sonuçlar için deneyi tekrar çalıştırın.")
         return
     _, measurements, rows = saved
+    # Önizleme aynı sabit tohumlu havuzu kullanır; süre ve bellek ölçümüne girmez.
+    render_merge_sort_view(experiment_questions(count))
     greedy_measurement, optimal_measurement = measurements
     greedy_result, optimal_result = greedy_measurement.result, optimal_measurement.result
     difference = optimal_result.total_value - greedy_result.total_value

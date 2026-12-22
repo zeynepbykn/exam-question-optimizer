@@ -44,26 +44,3 @@ def render_merge_sort_view(questions: list[Question]) -> None:
         with after_column:
             st.markdown("**Sonra · Merge Sort sıralaması**")
             st.table(preview_rows(sorted_questions[:PREVIEW_LIMIT]), hide_index=True)
-
-        if len(questions) > PREVIEW_LIMIT:
-            st.caption(
-                f"Tablolarda ilk {PREVIEW_LIMIT} soru gösteriliyor. "
-                f"Merge Sort toplam {len(questions)} sorunun tamamını sıralar."
-            )
-
-        with st.expander("Böl ve Yönet mantığı"):
-            st.write("**Divide (Böl):** Soru listesi tek elemanlı parçalara ayrılır.")
-            st.write("**Conquer (Çöz):** Alt parçalar özyinelemeli olarak sıralanır.")
-            st.write(
-                "**Combine (Birleştir):** Sıralı parçalar değer/süre oranı "
-                "karşılaştırılarak birleştirilir."
-            )
-            st.caption(
-                "Bölünme derinliği yaklaşık log₂(n), her birleştirme "
-                "seviyesindeki iş O(n) olduğu için toplam süre O(n log n)'dir."
-            )
-
-        st.info(
-            "Merge Sort soru seçmez; yalnızca öncelik sırasını üretir. "
-            "Süre sınırına uygun soruları sonraki aşamada Greedy seçer."
-        )
