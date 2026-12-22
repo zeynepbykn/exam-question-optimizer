@@ -11,6 +11,7 @@ from ui.question_pool import render_question_pool, selected_questions, question_
 from algorithms.greedy import greedy
 from algorithms.knapsack import knapsack
 from ui.results import render_results
+from ui.merge_sort_view import render_merge_sort_view
 from ui.theme import render_header
 from ui.experiments import render_experiments
 from ui.navigation import render_navigation
@@ -69,6 +70,7 @@ def main() -> None:
                     key="time_limit", on_change=save_time,
                 )
                 if st.button("Algoritmaları karşılaştır", disabled=not chosen):
+                    render_merge_sort_view(chosen)
                     render_results(greedy(chosen, time_limit), knapsack(chosen, time_limit), time_limit)
     except psycopg.Error:
         st.error("Veritabanına ulaşılamadı veya işlem tamamlanamadı. Lütfen tekrar deneyin.")
